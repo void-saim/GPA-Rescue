@@ -62,12 +62,24 @@ class UniversalQuizApp {
     if (!selector) return;
 
     const subjects = await window.quizDataManager.getSubjects();
-    selector.innerHTML = `
-      <option value="All" ${this.selectedSubject === 'All' ? 'selected' : ''}>⚡ All Subjects</option>
-      ${subjects.map(s => `
-        <option value="${s}" ${this.selectedSubject === s ? 'selected' : ''}>${s}</option>
-      `).join('')}
-    `;
+
+    if (subjects.length === 0) {
+      selector.innerHTML = `<option value="">No Subjects Uploaded Yet</option>`;
+      this.selectedSubject = '';
+      this.mcqs = [];
+      this.filteredMcqs = [];
+      return;
+    }
+
+    // Set default selected subject if not set or invalid
+    if (!this.selectedSubject || !subjects.includes(this.selectedSubject)) {
+      this.selectedSubject = subjects[0];
+      localStorage.setItem('quiz_selected_subject', this.selectedSubject);
+    }
+
+    selector.innerHTML = subjects.map(s => `
+      <option value="${s}" ${this.selectedSubject === s ? 'selected' : ''}>${s}</option>
+    `).join('');
 
     selector.onchange = async (e) => {
       this.selectedSubject = e.target.value;

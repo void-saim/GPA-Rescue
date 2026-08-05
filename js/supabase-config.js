@@ -36,7 +36,7 @@ class QuizDataManager {
 
   // Get list of available subjects
   async getSubjects() {
-    let subjectsSet = new Set(['C++']);
+    let subjectsSet = new Set();
 
     // Check LocalStorage custom questions
     try {
@@ -72,15 +72,7 @@ class QuizDataManager {
   async getQuestions(subject = 'All') {
     let questions = [];
 
-    // 1. Check bundled default mcqsData (C++)
-    if (typeof mcqsData !== 'undefined' && Array.isArray(mcqsData)) {
-      questions = mcqsData.map(q => ({
-        ...q,
-        subject: q.subject || 'C++'
-      }));
-    }
-
-    // 2. Check local storage questions
+    // 1. Check local storage questions
     try {
       const localCustom = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
       questions = [...questions, ...localCustom];
@@ -88,7 +80,7 @@ class QuizDataManager {
       console.warn('Error loading local custom questions:', e);
     }
 
-    // 3. Check Supabase if available
+    // 2. Check Supabase if available
     if (this.isSupabaseConnected()) {
       try {
         let query = this.supabase.from('questions').select('*');
@@ -110,7 +102,6 @@ class QuizDataManager {
             explanation: q.explanation || ''
           }));
           
-          // Combine or overwrite based on preference
           questions = [...questions, ...supabaseQuestions];
         }
       } catch (e) {
@@ -179,16 +170,24 @@ class QuizDataManager {
   async clearSubjectQuestions(subject) {
     if (this.isSupabaseConnected()) {
       try {
-        await this.supabase.from('questions').delete().eq('subject', subject);
+        if (!subject || subject.toLowerCase() === 'all') {
+          await this.supabase.from('questions').delete().neq('id', -1);
+        } else {
+          await this.supabase.from('questions').delete().ilike('subject', subject);
+        }
       } catch (e) {
         console.warn('Supabase delete error:', e);
       }
     }
 
     try {
-      const existing = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
-      const filtered = existing.filter(q => q.subject.toLowerCase() !== subject.toLowerCase());
-      localStorage.setItem('universal_mcqs', JSON.stringify(filtered));
+      if (!subject || subject.toLowerCase() === 'all') {
+        localStorage.removeItem('universal_mcqs');
+      } else {
+        const existing = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
+        const filtered = existing.filter(q => q.subject.toLowerCase() !== subject.toLowerCase());
+        localStorage.setItem('universal_mcqs', JSON.stringify(filtered));
+      }
     } catch (e) {
       console.warn('LocalStorage clear error:', e);
     }

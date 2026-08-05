@@ -154,14 +154,14 @@ class AdminPortal {
 
     // Delete Category Button
     document.getElementById('btn-clear-subject')?.addEventListener('click', async () => {
-      if (this.currentSubjectFilter === 'All') {
-        alert('Please select a specific subject to clear.');
-        return;
-      }
-      if (confirm(`Are you sure you want to delete ALL questions for subject "${this.currentSubjectFilter}"?`)) {
-        await window.quizDataManager.clearSubjectQuestions(this.currentSubjectFilter);
-        alert(`Cleared all questions for ${this.currentSubjectFilter}`);
-        this.loadExistingQuestions();
+      const targetSubj = this.currentSubjectFilter;
+      const targetDesc = targetSubj === 'All' ? 'ALL questions in the database' : `questions for subject "${targetSubj}"`;
+
+      if (confirm(`⚠️ Are you sure you want to delete ${targetDesc}?`)) {
+        await window.quizDataManager.clearSubjectQuestions(targetSubj);
+        alert(`Cleared ${targetDesc}!`);
+        this.currentSubjectFilter = 'All';
+        await this.loadExistingQuestions();
       }
     });
   }
