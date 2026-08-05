@@ -1,11 +1,18 @@
 /**
  * Universal Quiz App - Supabase & Data Persistence Handler
  */
-const RAW_URL = localStorage.getItem('quiz_supabase_url');
-const RAW_KEY = localStorage.getItem('quiz_supabase_key');
+if (RAW_KEY && !RAW_KEY.startsWith('eyJ')) {
+  localStorage.removeItem('quiz_supabase_key');
+}
+if (RAW_URL && !RAW_URL.startsWith('http')) {
+  localStorage.removeItem('quiz_supabase_url');
+}
 
-const DEFAULT_SUPABASE_URL = (RAW_URL && RAW_URL.startsWith('http')) ? RAW_URL : 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
-const DEFAULT_SUPABASE_KEY = (RAW_KEY && RAW_KEY.startsWith('eyJ')) ? RAW_KEY : 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFweGZhcWt2ZHd4enV5YXpzbm5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDAwNzYsImV4cCI6MjEwMTQ3NjA3Nn0.ie2GzwkjDIx4tG7cTY2pS1sd_vjZy6SBFjqRNxJHQ9A';
+const VALID_URL = localStorage.getItem('quiz_supabase_url');
+const VALID_KEY = localStorage.getItem('quiz_supabase_key');
+
+const DEFAULT_SUPABASE_URL = (VALID_URL && VALID_URL.startsWith('http')) ? VALID_URL : 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
+const DEFAULT_SUPABASE_KEY = (VALID_KEY && VALID_KEY.startsWith('eyJ')) ? VALID_KEY : 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFweGZhcWt2ZHd4enV5YXpzbm5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDAwNzYsImV4cCI6MjEwMTQ3NjA3Nn0.ie2GzwkjDIx4tG7cTY2pS1sd_vjZy6SBFjqRNxJHQ9A';
 
 class QuizDataManager {
   constructor() {
