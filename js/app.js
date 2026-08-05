@@ -83,12 +83,42 @@ class UniversalQuizApp {
   }
 
   async loadQuestionsForSubject(subj) {
-    this.mcqs = await window.quizDataManager.getQuestions(subj);
+    let allQuestions = await window.quizDataManager.getQuestions(subj);
+
+    // Shuffle questions randomly
+    allQuestions = this.shuffleArray(allQuestions);
+
+    // Filter by selected quiz length (20, 50, 100, or All)
+    const countSelector = document.getElementById('question-count-selector');
+    const selectedCountVal = countSelector ? countSelector.value : 'All';
+
+    if (selectedCountVal !== 'All') {
+      const targetCount = parseInt(selectedCountVal, 10);
+      if (!isNaN(targetCount) && targetCount > 0) {
+        allQuestions = allQuestions.slice(0, targetCount);
+      }
+    }
+
+    // Renumber display IDs sequentially
+    this.mcqs = allQuestions.map((q, idx) => ({
+      ...q,
+      displayId: idx + 1
+    }));
+
     this.filteredMcqs = [...this.mcqs];
     this.currentIndex = 0;
     
     const totalEl = document.getElementById('stat-total-mcqs');
     if (totalEl) totalEl.textContent = this.mcqs.length;
+  }
+
+  shuffleArray(arr) {
+    const shuffled = [...arr];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
+    return shuffled;
   }
 
   filterQuestions(sectionKey) {
@@ -610,6 +640,14 @@ class UniversalQuizApp {
     document.getElementById('audio-toggle')?.addEventListener('click', (e) => {
       const isMuted = quizAudio.toggleMute();
       e.currentTarget.textContent = isMuted ? '🔇' : '🔊';
+    });
+
+    document.getElementById('question-count-selector')?.addEventListener('change', async () => {
+      this.userAnswers = {};
+      this.bookmarks.clear();
+      await this.loadQuestionsForSubject(this.selectedSubject);
+      this.renderSectionChips();
+      this.filterQuestions('all');
     });
 
     // Secret Admin Shortcut: Ctrl + Shift + A or 3 Clicks on Brand Icon

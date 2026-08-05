@@ -81,10 +81,16 @@
 
       <!-- Grid Row 2: TXT Upload & Parsing -->
       <section class="glass-panel admin-card" style="margin-bottom: 24px;">
-        <h2 class="admin-section-title">📁 Upload Questions via TXT File</h2>
-        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;">
-          Select or drag-and-drop a structured <code>.txt</code> file to import questions in bulk.
-        </p>
+        <!-- Subject Assignment Input -->
+        <div style="margin-bottom: 16px;">
+          <label style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">
+            📚 Assign Subject Name (Optional Override):
+          </label>
+          <input type="text" id="override-subject-input" class="admin-input" placeholder="e.g. Calculus, Physics, Python, Web Dev, C++..." style="max-width: 450px;">
+          <div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 4px;">
+            Assign a subject name here so students can choose it in the Subject Selector dropdown.
+          </div>
+        </div>
 
         <!-- Dropzone -->
         <div id="dropzone" class="dropzone">

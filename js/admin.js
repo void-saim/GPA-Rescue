@@ -191,7 +191,8 @@ class AdminPortal {
    */
   parseTxtContent(rawText) {
     const lines = rawText.split('\n');
-    let currentSubject = 'General';
+    const overrideSubject = document.getElementById('override-subject-input')?.value?.trim();
+    let currentSubject = overrideSubject || 'General';
     let currentSection = 'General';
     
     const parsed = [];
@@ -202,9 +203,11 @@ class AdminPortal {
 
       if (!line || line.startsWith('#')) continue; // Skip empty lines and comments
 
-      // Subject header: [Subject]: ... or Subject: ...
+      // Subject header: [Subject]: ... or Subject: ... (only if not manually overridden)
       if (line.match(/^\[?subject\]?\s*:/i)) {
-        currentSubject = line.substring(line.indexOf(':') + 1).trim();
+        if (!overrideSubject) {
+          currentSubject = line.substring(line.indexOf(':') + 1).trim();
+        }
         continue;
       }
 
