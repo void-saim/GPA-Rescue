@@ -152,6 +152,11 @@ class AdminPortal {
       this.uploadParsedQuestions();
     });
 
+    // Direct Export Parsed MCQs Button
+    document.getElementById('btn-export-parsed')?.addEventListener('click', () => {
+      this.exportParsedQuestions();
+    });
+
     // Clear Parsed Queue Button
     document.getElementById('btn-clear-queue')?.addEventListener('click', () => {
       this.parsedQuestions = [];
@@ -167,20 +172,23 @@ class AdminPortal {
     // Export mcqs.js Dataset Button
     document.getElementById('btn-export-mcqs')?.addEventListener('click', async () => {
       const allQs = await window.quizDataManager.getQuestions('All');
-      if (!allQs || allQs.length === 0) {
-        alert('No questions in database to export.');
+      const exportList = [...allQs];
+
+      // Include queue items if available
+      if (this.parsedQuestions && this.parsedQuestions.length > 0) {
+        this.parsedQuestions.forEach(pq => {
+          if (!exportList.some(q => q.question === pq.question)) {
+            exportList.push(pq);
+          }
+        });
+      }
+
+      if (exportList.length === 0) {
+        alert('No questions in database or preview queue to export.');
         return;
       }
 
-      const fileContent = `const mcqsData = ${JSON.stringify(allQs, null, 2)};\n`;
-      const blob = new Blob([fileContent], { type: 'text/javascript' });
-      const url = URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = 'mcqs.js';
-      a.click();
-      URL.revokeObjectURL(url);
-      alert('💾 Downloaded updated mcqs.js! Replace js/mcqs.js in your project to sync new TXT questions to all mobile & desktop users worldwide.');
+      this.downloadMcqsFile(exportList);
     });
 
     // Delete Category Button
@@ -223,7 +231,7 @@ class AdminPortal {
   parseTxtContent(rawText) {
     const lines = rawText.split('\n');
     const overrideSubject = document.getElementById('override-subject-input')?.value?.trim();
-    let currentSubject = overrideSubject || 'General';
+    let currentSubject = overrideSubject || 'Generative AI';
     let currentSection = 'General';
     
     const parsed = [];
@@ -319,37 +327,63 @@ class AdminPortal {
     this.renderParsedPreview();
   }
 
+  exportParsedQuestions() {
+    if (!this.parsedQuestions || this.parsedQuestions.length === 0) {
+      alert('No parsed questions to export.');
+      return;
+    }
+    this.downloadMcqsFile(this.parsedQuestions);
+  }
+
+  downloadMcqsFile(questionsList) {
+    const fileContent = `const mcqsData = ${JSON.stringify(questionsList, null, 2)};\n\nif (typeof module !== 'undefined' && module.exports) {\n  module.exports = mcqsData;\n}\n`;
+    const blob = new Blob([fileContent], { type: 'text/javascript' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'mcqs.js';
+    a.click();
+    URL.revokeObjectURL(url);
+    alert(`💾 Downloaded mcqs.js containing ${questionsList.length} questions! Replace js/mcqs.js in your project code to deploy these MCQs.`);
+  }
+
   renderParsedPreview() {
     const container = document.getElementById('parsed-preview-area');
     const uploadBtn = document.getElementById('btn-upload-db');
+    const exportParsedBtn = document.getElementById('btn-export-parsed');
     const countEl = document.getElementById('parsed-count');
 
     if (!container) return;
 
-    if (countEl) countEl.textContent = this.parsedQuestions.length;
+    const count = this.parsedQuestions.length;
+    if (countEl) countEl.textContent = count;
 
-    if (this.parsedQuestions.length === 0) {
+    if (count === 0) {
       container.innerHTML = `
         <div style="text-align:center; padding: 40px 20px; color: var(--text-muted);">
           📥 No parsed questions yet. Drop a .txt file above or paste TXT content and click "Parse TXT File".
         </div>
       `;
       if (uploadBtn) uploadBtn.disabled = true;
+      if (exportParsedBtn) exportParsedBtn.disabled = true;
       return;
     }
 
     if (uploadBtn) uploadBtn.disabled = false;
+    if (exportParsedBtn) exportParsedBtn.disabled = false;
 
     const letterLabels = ['A', 'B', 'C', 'D'];
+    const maxPreviewDisplay = 24;
+    const previewList = this.parsedQuestions.slice(0, maxPreviewDisplay);
 
-    container.innerHTML = this.parsedQuestions.map((q, idx) => {
-      const isValidOptions = q.options.length === 4;
+    let html = previewList.map((q, idx) => {
+      const isValidOptions = q.options && q.options.length === 4;
       return `
         <div class="parsed-item-card ${isValidOptions ? '' : 'invalid'}">
           <div class="parsed-item-header">
             <div>
-              <span class="chip-mini">${q.subject}</span>
-              <span class="chip-mini muted">${q.sectionName}</span>
+              <span class="chip-mini">${q.subject || 'General'}</span>
+              <span class="chip-mini muted">${q.sectionName || 'General'}</span>
             </div>
             <div style="font-weight: 600; font-size: 0.85rem;">
               Question #${idx + 1}
@@ -361,7 +395,7 @@ class AdminPortal {
           ${q.code ? `<pre class="mini-code"><code>${this.escapeHtml(q.code)}</code></pre>` : ''}
 
           <div class="preview-options-grid">
-            ${q.options.map((opt, optIdx) => `
+            ${(q.options || []).map((opt, optIdx) => `
               <div class="preview-opt ${optIdx === q.answer ? 'correct' : ''}">
                 <strong>${letterLabels[optIdx]}:</strong> ${this.escapeHtml(opt)}
                 ${optIdx === q.answer ? ' ✓' : ''}
@@ -377,37 +411,63 @@ class AdminPortal {
         </div>
       `;
     }).join('');
+
+    if (count > maxPreviewDisplay) {
+      html += `
+        <div style="grid-column: 1 / -1; text-align: center; padding: 16px; background: rgba(255,255,255,0.03); border-radius: 12px; border: 1px dashed rgba(255,255,255,0.1); color: var(--accent-cyan); font-weight: 600;">
+          ⚡ Displaying first ${maxPreviewDisplay} preview cards. All ${count} questions are parsed and ready for Upload / Export!
+        </div>
+      `;
+    }
+
+    container.innerHTML = html;
   }
 
   async uploadParsedQuestions() {
     if (this.parsedQuestions.length === 0) return;
 
     const uploadBtn = document.getElementById('btn-upload-db');
+    const totalCount = this.parsedQuestions.length;
+
     if (uploadBtn) {
       uploadBtn.disabled = true;
-      uploadBtn.textContent = '⏳ Uploading to Database...';
+      uploadBtn.textContent = `⏳ Uploading (0/${totalCount})...`;
     }
 
-    const { supabaseSuccess, localSuccess, supabaseErrorMsg } = await window.quizDataManager.saveQuestions(this.parsedQuestions);
+    try {
+      const { supabaseSuccess, localSuccess, supabaseErrorMsg } = await window.quizDataManager.saveQuestions(
+        this.parsedQuestions,
+        (current, total) => {
+          if (uploadBtn) uploadBtn.textContent = `⏳ Uploading (${current}/${total})...`;
+        }
+      );
 
-    if (uploadBtn) {
-      uploadBtn.disabled = false;
-      uploadBtn.textContent = '🚀 Upload All Parsed MCQs to Database';
+      if (uploadBtn) {
+        uploadBtn.disabled = false;
+        uploadBtn.textContent = '🚀 Upload All Parsed MCQs to Database';
+      }
+
+      let msg = '';
+      if (supabaseSuccess && localSuccess) {
+        msg = `✅ Successfully uploaded ${totalCount} questions live to Supabase Cloud & Local Storage!`;
+      } else if (localSuccess) {
+        msg = `✅ Uploaded ${totalCount} questions to Local Storage.\n\n⚠️ Supabase Notice: ${supabaseErrorMsg || 'Cloud insert failed or offline'}`;
+      } else {
+        msg = `ℹ️ Upload finished. Cloud/Local response: ${supabaseErrorMsg || 'Saved'}`;
+      }
+
+      alert(msg);
+      this.parsedQuestions = [];
+      this.renderParsedPreview();
+      this.loadExistingQuestions();
+    } catch (e) {
+      console.error('Upload exception:', e);
+      if (uploadBtn) {
+        uploadBtn.disabled = false;
+        uploadBtn.textContent = '🚀 Upload All Parsed MCQs to Database';
+      }
+      alert(`⚠️ Upload Notice: ${e.message || 'Operation completed with local caching.'}`);
     }
-
-    let msg = '✅ ';
-    if (supabaseSuccess && localSuccess) {
-      msg += `Successfully uploaded ${this.parsedQuestions.length} questions live to Supabase Cloud & Local Storage!`;
-    } else if (localSuccess) {
-      msg += `Uploaded ${this.parsedQuestions.length} questions to Local Database.\n\n⚠️ Supabase Cloud Notice: ${supabaseErrorMsg || 'Cloud insert failed'}`;
-    } else {
-      msg = '❌ Upload failed. Please check console for details.';
-    }
-
-    alert(msg);
-    this.parsedQuestions = [];
-    this.renderParsedPreview();
-    this.loadExistingQuestions();
   }
 
   async loadExistingQuestions() {

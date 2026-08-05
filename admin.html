@@ -165,9 +165,14 @@ Explanation: Brief explanation of why this answer is correct.
               Review parsed items before committing to database (<span id="parsed-count">0</span> items)
             </div>
           </div>
-          <button id="btn-upload-db" class="btn-primary" disabled style="background: linear-gradient(135deg, #10b981, #059669);">
-            🚀 Upload All Parsed MCQs to Database
-          </button>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <button id="btn-export-parsed" class="btn-secondary" disabled style="font-size: 0.85rem; border-color: rgba(59,130,246,0.4); color: #60a5fa;">
+              💾 Export mcqs.js Directly
+            </button>
+            <button id="btn-upload-db" class="btn-primary" disabled style="background: linear-gradient(135deg, #10b981, #059669);">
+              🚀 Upload All Parsed MCQs to Database
+            </button>
+          </div>
         </div>
 
         <div id="parsed-preview-area" class="parsed-preview-grid">

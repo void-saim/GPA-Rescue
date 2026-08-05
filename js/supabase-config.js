@@ -1,6 +1,9 @@
 /**
  * Universal Quiz App - Supabase & Data Persistence Handler
  */
+const RAW_KEY = typeof localStorage !== 'undefined' ? localStorage.getItem('quiz_supabase_key') : null;
+const RAW_URL = typeof localStorage !== 'undefined' ? localStorage.getItem('quiz_supabase_url') : null;
+
 if (RAW_KEY && !RAW_KEY.startsWith('eyJ')) {
   localStorage.removeItem('quiz_supabase_key');
 }
@@ -8,8 +11,8 @@ if (RAW_URL && !RAW_URL.startsWith('http')) {
   localStorage.removeItem('quiz_supabase_url');
 }
 
-const VALID_URL = localStorage.getItem('quiz_supabase_url');
-const VALID_KEY = localStorage.getItem('quiz_supabase_key');
+const VALID_URL = typeof localStorage !== 'undefined' ? localStorage.getItem('quiz_supabase_url') : null;
+const VALID_KEY = typeof localStorage !== 'undefined' ? localStorage.getItem('quiz_supabase_key') : null;
 
 const DEFAULT_SUPABASE_URL = (VALID_URL && VALID_URL.startsWith('http')) ? VALID_URL : 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
 const DEFAULT_SUPABASE_KEY = (VALID_KEY && VALID_KEY.startsWith('eyJ')) ? VALID_KEY : 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFweGZhcWt2ZHd4enV5YXpzbm5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDAwNzYsImV4cCI6MjEwMTQ3NjA3Nn0.ie2GzwkjDIx4tG7cTY2pS1sd_vjZy6SBFjqRNxJHQ9A';
@@ -159,7 +162,7 @@ class QuizDataManager {
   }
 
   // Save new questions (bulk insert)
-  async saveQuestions(newQuestions) {
+  async saveQuestions(newQuestions, onProgress = null) {
     let supabaseSuccess = false;
     let localSuccess = false;
     let supabaseErrorMsg = '';
@@ -182,6 +185,9 @@ class QuizDataManager {
         let hasError = false;
 
         for (let i = 0; i < payload.length; i += chunkSize) {
+          if (onProgress) {
+            onProgress(Math.min(i + chunkSize, payload.length), payload.length);
+          }
           const chunk = payload.slice(i, i + chunkSize);
           const { error } = await this.supabase
             .from('questions')
