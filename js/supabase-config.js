@@ -2,7 +2,7 @@
  * Universal Quiz App - Supabase & Data Persistence Handler
  */
 const DEFAULT_SUPABASE_URL = localStorage.getItem('quiz_supabase_url') || 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
-const DEFAULT_SUPABASE_KEY = localStorage.getItem('quiz_supabase_key') || 'sb_publishable_9wAeRNmADcYlfvRJyxG0iQ_PiPSCY-x';
+const DEFAULT_SUPABASE_KEY = localStorage.getItem('quiz_supabase_key') || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFweGZhcWt2ZHd4enV5YXpzbm5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDAwNzYsImV4cCI6MjEwMTQ3NjA3Nn0.ie2GzwkjDIx4tG7cTY2pS1sd_vjZy6SBFjqRNxJHQ9A';
 
 class QuizDataManager {
   constructor() {
