@@ -99,6 +99,21 @@ body {
   box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
 }
 
+.brand-logo-img {
+  height: 48px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: transform 0.25s ease, filter 0.25s ease;
+  filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.5));
+}
+
+.brand-logo-img:hover {
+  transform: scale(1.06);
+  filter: drop-shadow(0 0 18px rgba(56, 189, 248, 0.85));
+}
+
 .brand-title {
   font-size: 1.35rem;
   font-weight: 700;
