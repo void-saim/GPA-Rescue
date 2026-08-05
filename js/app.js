@@ -662,16 +662,7 @@ class UniversalQuizApp {
       this.filterQuestions('all');
     });
 
-    // Secret Admin Shortcut: Ctrl + Shift + A or 3 Clicks on Brand Icon
-    let logoClicks = 0;
-    document.getElementById('brand-icon-el')?.addEventListener('click', () => {
-      logoClicks++;
-      if (logoClicks >= 3) {
-        logoClicks = 0;
-        this.promptAdminAccess();
-      }
-    });
-
+    // Secret Admin Shortcut: Ctrl + Shift + A
     document.addEventListener('keydown', (e) => {
       if ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
         e.preventDefault();
