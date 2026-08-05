@@ -100,15 +100,13 @@ class UniversalQuizApp {
     // Shuffle questions randomly
     allQuestions = this.shuffleArray(allQuestions);
 
-    // Filter by selected quiz length (20, 50, 100, or All)
+    // Filter by selected quiz length (20, 50, or 100)
     const countSelector = document.getElementById('question-count-selector');
-    const selectedCountVal = countSelector ? countSelector.value : 'All';
+    const selectedCountVal = countSelector ? countSelector.value : '20';
 
-    if (selectedCountVal !== 'All') {
-      const targetCount = parseInt(selectedCountVal, 10);
-      if (!isNaN(targetCount) && targetCount > 0) {
-        allQuestions = allQuestions.slice(0, targetCount);
-      }
+    const targetCount = parseInt(selectedCountVal, 10);
+    if (!isNaN(targetCount) && targetCount > 0) {
+      allQuestions = allQuestions.slice(0, targetCount);
     }
 
     // Shuffle option choices for EVERY question so correct answer isn't always Option A
