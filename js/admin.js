@@ -182,8 +182,12 @@ class AdminPortal {
   }
 
   /**
-   * TXT Parsing Engine
-   * Supports [Subject]: ..., [Section]: ..., Q: ..., A) ..., B) ..., C) ..., D) ..., Correct: ..., Explanation: ...
+   * Universal TXT Parsing Engine
+   * Supports flexible formats:
+   * 1) Plain questions or Q: Question text
+   * 2) A. / A) / (A) / A - Option text
+   * 3) ANSWER: A / Correct: A / Ans: A
+   * 4) [Subject]: ... & [Section]: ...
    */
   parseTxtContent(rawText) {
     const lines = rawText.split('\n');
@@ -198,70 +202,73 @@ class AdminPortal {
 
       if (!line || line.startsWith('#')) continue; // Skip empty lines and comments
 
-      // Check Subject header
-      if (line.toLowerCase().startsWith('[subject]:')) {
+      // Subject header: [Subject]: ... or Subject: ...
+      if (line.match(/^\[?subject\]?\s*:/i)) {
         currentSubject = line.substring(line.indexOf(':') + 1).trim();
         continue;
       }
 
-      // Check Section header
-      if (line.toLowerCase().startsWith('[section]:')) {
+      // Section header: [Section]: ... or Section: ...
+      if (line.match(/^\[?section\]?\s*:/i)) {
         currentSection = line.substring(line.indexOf(':') + 1).trim();
         continue;
       }
 
-      // Check delimiter between questions
+      // Delimiter between questions
       if (line === '---') {
-        if (currentQ) {
+        if (currentQ && currentQ.question && currentQ.options.length > 0) {
           parsed.push(currentQ);
           currentQ = null;
         }
         continue;
       }
 
-      // Question start
-      if (line.match(/^Q\d*[:.]/i)) {
-        if (currentQ) {
-          parsed.push(currentQ);
-        }
-        const qText = line.replace(/^Q\d*[:.]/i, '').trim();
+      // Answer line: ANSWER: A, Answer: A, Correct: A, ANS: A
+      if (currentQ && line.match(/^(correct|answer|ans)(\s+answer)?\s*:/i)) {
+        const ansVal = line.substring(line.indexOf(':') + 1).trim().toUpperCase();
+        if (ansVal.startsWith('A') || ansVal === '1') currentQ.answer = 0;
+        else if (ansVal.startsWith('B') || ansVal === '2') currentQ.answer = 1;
+        else if (ansVal.startsWith('C') || ansVal === '3') currentQ.answer = 2;
+        else if (ansVal.startsWith('D') || ansVal === '4') currentQ.answer = 3;
+        
+        parsed.push(currentQ);
+        currentQ = null;
+        continue;
+      }
+
+      // Explanation line
+      if (currentQ && line.match(/^explain(ation)?\s*:/i)) {
+        currentQ.explanation = line.substring(line.indexOf(':') + 1).trim();
+        continue;
+      }
+
+      // Option line: A. Option, A) Option, (A) Option, A - Option
+      const optMatch = line.match(/^(\(?([A-D1-4])\)?[\)\.-])\s*(.+)/i);
+      if (currentQ && optMatch) {
+        const optionText = optMatch[3].trim();
+        currentQ.options.push(optionText);
+        continue;
+      }
+
+      // If current question already has 4 options, push it and start fresh
+      if (currentQ && currentQ.options.length >= 4) {
+        parsed.push(currentQ);
+        currentQ = null;
+      }
+
+      // Question line or continuation
+      if (!currentQ) {
+        const cleanedQ = line.replace(/^(Q\d*[:.]|\d+[\).])\s*/i, '').trim();
         currentQ = {
           subject: currentSubject,
           sectionName: currentSection,
-          question: qText,
+          question: cleanedQ,
           options: [],
           answer: 0,
           explanation: '',
           code: ''
         };
-        continue;
-      }
-
-      // Options (A), B), C), D) or 1), 2), 3), 4))
-      if (currentQ && line.match(/^[A-D1-4][\)\.-]/i)) {
-        const optionText = line.replace(/^[A-D1-4][\)\.-]/i, '').trim();
-        currentQ.options.push(optionText);
-        continue;
-      }
-
-      // Correct answer
-      if (currentQ && (line.toLowerCase().startsWith('correct:') || line.toLowerCase().startsWith('answer:'))) {
-        const ansVal = line.substring(line.indexOf(':') + 1).trim().toUpperCase();
-        if (ansVal === 'A' || ansVal === '1') currentQ.answer = 0;
-        else if (ansVal === 'B' || ansVal === '2') currentQ.answer = 1;
-        else if (ansVal === 'C' || ansVal === '3') currentQ.answer = 2;
-        else if (ansVal === 'D' || ansVal === '4') currentQ.answer = 3;
-        continue;
-      }
-
-      // Explanation
-      if (currentQ && line.toLowerCase().startsWith('explanation:')) {
-        currentQ.explanation = line.substring(line.indexOf(':') + 1).trim();
-        continue;
-      }
-
-      // Code line or multiline question continuation
-      if (currentQ) {
+      } else if (currentQ.options.length === 0) {
         if (line.startsWith('```') || currentQ.code || line.includes(';') || line.includes('{')) {
           currentQ.code = (currentQ.code ? currentQ.code + '\n' : '') + line.replace(/```[a-z]*/g, '');
         } else {
@@ -270,7 +277,7 @@ class AdminPortal {
       }
     }
 
-    if (currentQ) {
+    if (currentQ && currentQ.question && currentQ.options.length > 0) {
       parsed.push(currentQ);
     }
 
