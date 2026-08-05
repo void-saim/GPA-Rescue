@@ -65,6 +65,13 @@ class QuizDataManager {
       }
     }
 
+    // Fallback: If empty (fresh mobile device), load default bundled subjects
+    if (subjectsSet.size === 0 && typeof mcqsData !== 'undefined' && Array.isArray(mcqsData)) {
+      mcqsData.forEach(q => {
+        subjectsSet.add(q.subject || 'C++');
+      });
+    }
+
     return Array.from(subjectsSet);
   }
 
@@ -107,6 +114,14 @@ class QuizDataManager {
       } catch (e) {
         console.warn('Error fetching questions from Supabase:', e);
       }
+    }
+
+    // 3. Fallback: If no custom questions on this device, use bundled mcqsData
+    if (questions.length === 0 && typeof mcqsData !== 'undefined' && Array.isArray(mcqsData)) {
+      questions = mcqsData.map(q => ({
+        ...q,
+        subject: q.subject || 'C++'
+      }));
     }
 
     // Filter by subject if specified
