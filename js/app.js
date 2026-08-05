@@ -166,13 +166,27 @@ class UniversalQuizApp {
     this.updateProgress();
   }
 
+  getExamTimerDuration() {
+    const totalMcqs = this.mcqs ? this.mcqs.length : 20;
+    if (totalMcqs <= 25) {
+      return 8 * 60; // 8 minutes for 20 MCQs
+    } else if (totalMcqs <= 60) {
+      return 20 * 60; // 20 minutes for 50 MCQs
+    } else {
+      return 35 * 60; // 35 minutes for 100+ MCQs
+    }
+  }
+
   toggleMode() {
     this.mode = (this.mode === 'practice') ? 'exam' : 'practice';
     quizAudio.playClick();
     this.saveState();
     
-    if (this.mode === 'exam' && !this.timerInterval && !this.isExamSubmitted) {
-      this.startTimer();
+    if (this.mode === 'exam') {
+      if (!this.timerInterval && !this.isExamSubmitted) {
+        this.timerSeconds = this.getExamTimerDuration();
+        this.startTimer();
+      }
     } else if (this.mode === 'practice') {
       this.stopTimer();
     }
@@ -184,6 +198,10 @@ class UniversalQuizApp {
 
   startTimer() {
     if (this.timerInterval) clearInterval(this.timerInterval);
+    if (!this.timerSeconds || this.timerSeconds <= 0) {
+      this.timerSeconds = this.getExamTimerDuration();
+    }
+    this.updateTimerDisplay();
     this.timerInterval = setInterval(() => {
       if (this.timerSeconds > 0) {
         this.timerSeconds--;
@@ -696,6 +714,8 @@ class UniversalQuizApp {
       this.userAnswers = {};
       this.bookmarks.clear();
       await this.loadQuestionsForSubject(this.selectedSubject);
+      this.timerSeconds = this.getExamTimerDuration();
+      this.updateTimerDisplay();
       this.renderSectionChips();
       this.filterQuestions('all');
     });
