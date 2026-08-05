@@ -1,8 +1,11 @@
 /**
  * Universal Quiz App - Supabase & Data Persistence Handler
  */
-const DEFAULT_SUPABASE_URL = localStorage.getItem('quiz_supabase_url') || 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
-const DEFAULT_SUPABASE_KEY = localStorage.getItem('quiz_supabase_key') || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFweGZhcWt2ZHd4enV5YXpzbm5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDAwNzYsImV4cCI6MjEwMTQ3NjA3Nn0.ie2GzwkjDIx4tG7cTY2pS1sd_vjZy6SBFjqRNxJHQ9A';
+const RAW_URL = localStorage.getItem('quiz_supabase_url');
+const RAW_KEY = localStorage.getItem('quiz_supabase_key');
+
+const DEFAULT_SUPABASE_URL = (RAW_URL && RAW_URL.startsWith('http')) ? RAW_URL : 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
+const DEFAULT_SUPABASE_KEY = (RAW_KEY && RAW_KEY.startsWith('eyJ')) ? RAW_KEY : 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFweGZhcWt2ZHd4enV5YXpzbm5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDAwNzYsImV4cCI6MjEwMTQ3NjA3Nn0.ie2GzwkjDIx4tG7cTY2pS1sd_vjZy6SBFjqRNxJHQ9A';
 
 class QuizDataManager {
   constructor() {
