@@ -111,6 +111,9 @@ class UniversalQuizApp {
       }
     }
 
+    // Shuffle option choices for EVERY question so correct answer isn't always Option A
+    allQuestions = allQuestions.map(q => this.shuffleQuestionOptions(q));
+
     // Renumber display IDs sequentially
     this.mcqs = allQuestions.map((q, idx) => ({
       ...q,
@@ -122,6 +125,20 @@ class UniversalQuizApp {
     
     const totalEl = document.getElementById('stat-total-mcqs');
     if (totalEl) totalEl.textContent = this.mcqs.length;
+  }
+
+  shuffleQuestionOptions(q) {
+    if (!q.options || !Array.isArray(q.options) || q.options.length < 2) return q;
+
+    const correctText = q.options[q.answer !== undefined ? q.answer : 0];
+    const shuffledOpts = this.shuffleArray(q.options);
+    const newAnswerIndex = shuffledOpts.indexOf(correctText);
+
+    return {
+      ...q,
+      options: shuffledOpts,
+      answer: newAnswerIndex >= 0 ? newAnswerIndex : 0
+    };
   }
 
   shuffleArray(arr) {
@@ -558,9 +575,16 @@ class UniversalQuizApp {
               : 'Review your missed topics below and take another attempt to boost your score.'}
           </p>
 
+          <div style="margin-top: 18px; max-width: 360px; margin-left: auto; margin-right: auto; text-align: left;">
+            <label style="font-size: 0.85rem; font-weight: 600; color: var(--text-muted); display: block; margin-bottom: 6px; text-align: center;">
+              🎓 Student Full Name for Certificate:
+            </label>
+            <input type="text" id="cert-student-name" class="admin-input" placeholder="Enter your name..." value="${localStorage.getItem('student_name') || ''}" style="text-align: center; font-weight: 700; font-size: 1.05rem; padding: 10px 14px; border-radius: 10px;">
+          </div>
+
           <div style="display:flex; justify-content:center; gap:16px; margin-top:20px;">
             <button class="btn-primary" id="btn-cert" ${percent < 70 ? 'style="display:none;"' : ''}>
-              🎓 View Official Certificate
+              📜 View / Claim Official Certificate
             </button>
             <button class="btn-secondary" id="btn-restart">
               🔄 Retake Quiz
@@ -621,13 +645,27 @@ class UniversalQuizApp {
     const certModal = document.getElementById('cert-modal');
     if (!certModal) return;
 
+    let studentName = document.getElementById('cert-student-name')?.value?.trim();
+    if (!studentName) {
+      studentName = prompt('📜 Enter your full name to print on your Official Certificate:', localStorage.getItem('student_name') || '');
+    }
+
+    if (!studentName || !studentName.trim()) {
+      studentName = 'Master Candidate';
+    } else {
+      localStorage.setItem('student_name', studentName.trim());
+    }
+
+    const nameEl = document.getElementById('cert-name-display');
+    if (nameEl) nameEl.textContent = studentName.trim();
+
     certModal.style.display = 'flex';
     document.getElementById('cert-score-display').textContent = `${percent}%`;
     document.getElementById('cert-date-display').textContent = new Date().toLocaleDateString('en-US', {
       year: 'numeric', month: 'long', day: 'numeric'
     });
 
-    const subjName = this.selectedSubject === 'All' ? 'Universal Programming' : `${this.selectedSubject} Programming`;
+    const subjName = this.selectedSubject === 'All' ? 'Universal Academic' : `${this.selectedSubject}`;
     const certSubjText = document.getElementById('cert-subject-text');
     const certSubText = document.getElementById('cert-subject-sub');
     if (certSubjText) certSubjText.textContent = subjName;
