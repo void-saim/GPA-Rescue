@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>C++ Comprehensive Master Test (100 MCQs) - Interactive Quiz App</title>
+  <meta name="description" content="Master C++ programming with 100 comprehensive MCQs covering translators, pointers, arrays, loops, functions, logic, and data structures.">
+  
+  <!-- Modern Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="app">
+    <!-- Header Bar -->
+    <header class="glass-panel header-bar">
+      <div class="brand">
+        <div class="brand-icon" id="brand-icon-el">⚡</div>
+        <div>
+          <h1 class="brand-title" id="brand-title-el">Universal Quiz Master</h1>
+          <div class="brand-subtitle" id="brand-subtitle-el">Interactive Practice & Assessment</div>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div class="subject-select-wrapper">
+          <label style="font-size: 0.75rem; color: var(--text-muted); font-weight: 600;">SUBJECT:</label>
+          <select id="subject-selector" class="subject-dropdown">
+            <option value="All">⚡ All Subjects</option>
+            <option value="C++" selected>C++ Programming</option>
+          </select>
+        </div>
+
+        <div id="mode-badge" class="badge-mode practice" title="Click to toggle Practice/Exam mode">
+          💡 Practice Mode
+        </div>
+
+        <div id="timer-pill" class="timer-pill" style="display: none;">
+          ⏱️ <span id="timer-display">60:00</span>
+        </div>
+
+        <button id="audio-toggle" class="icon-btn" title="Toggle Sound">🔊</button>
+        
+        <a href="admin.html" class="btn-secondary" style="text-decoration: none; padding: 8px 14px; font-size: 0.85rem;" title="Admin Upload & DB Portal">
+          ⚙️ Admin
+        </a>
+
+        <button id="btn-submit-exam" class="btn-primary" style="padding: 8px 18px; font-size: 0.88rem;">
+          Submit Exam
+        </button>
+      </div>
+    </header>
+
+    <!-- Quiz View Screen -->
+    <main id="quiz-view">
+      <!-- Section Chips & Progress Bar -->
+      <div class="quiz-top-info">
+        <div class="section-chips" id="section-chips">
+          <!-- Dynamically generated section chips -->
+        </div>
+
+        <div class="progress-container">
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+          <div id="progress-text" class="progress-text">0 / 100 (0%)</div>
+        </div>
+      </div>
+
+      <!-- Main 2-Column Grid -->
+      <div class="main-grid">
+        <!-- Question Card -->
+        <div id="question-area" class="glass-panel">
+          <!-- Dynamically populated question card -->
+        </div>
+
+        <!-- Sidebar Drawer - Navigation Grid -->
+        <aside class="glass-panel sidebar-panel">
+          <div class="sidebar-title">
+            <span>Question Matrix</span>
+            <div class="grid-status-legend">
+              <span class="legend-item"><span class="dot current"></span> Current</span>
+              <span class="legend-item"><span class="dot answered"></span> Done</span>
+            </div>
+          </div>
+
+          <div id="nav-grid" class="nav-grid">
+            <!-- Dynamically populated 100 question matrix cells -->
+          </div>
+
+          <div class="sidebar-stats">
+            <div>
+              <div id="stat-answered" class="stat-num">0</div>
+              <div class="stat-label">Answered</div>
+            </div>
+            <div>
+              <div id="stat-bookmarked" class="stat-num">0</div>
+              <div class="stat-label">Bookmarked</div>
+            </div>
+            <div>
+              <div id="stat-total-mcqs" class="stat-num">100</div>
+              <div class="stat-label">Total MCQs</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- Results Analytics Screen (Hidden by Default) -->
+    <section id="results-view" style="display: none;">
+      <!-- Dynamically populated performance analytics breakdown -->
+    </section>
+  </div>
+
+  <!-- Official Certificate Modal -->
+  <div id="cert-modal" class="modal-overlay" style="display: none;">
+    <div class="certificate-card">
+      <div class="cert-header">Certificate of Achievement</div>
+      <div class="cert-sub" id="cert-subject-sub">C++ Master Assessment</div>
+      
+      <p style="font-size: 0.95rem; color: #6b7280; margin-bottom: 8px;">This is to certify that</p>
+      <div class="cert-name">Master Candidate</div>
+      <p class="cert-text">
+        has successfully completed the Master Assessment in <strong id="cert-subject-text">C++ Programming</strong> with an overall score of <strong id="cert-score-display" style="color: #007acc;">85%</strong>.
+      </p>
+
+      <div class="cert-footer">
+        <div style="text-align: left;">
+          <div style="font-size: 0.85rem; color: #6b7280;">Date Issued</div>
+          <div id="cert-date-display" style="font-weight: 600; color: #111827;">August 3, 2026</div>
+        </div>
+
+        <div class="cert-seal">PASSED</div>
+
+        <div style="display: flex; gap: 10px;">
+          <button id="btn-print-cert" class="btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">🖨️ Print / PDF</button>
+          <button id="btn-close-cert" class="btn-secondary" style="padding: 8px 16px; font-size: 0.85rem; color: #111827; border-color: #d1d5db;">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript Datasets & Application Logic -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/mcqs.js"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+/**
+ * Universal Quiz App - Admin Portal Logic & TXT Parser
+ */
+
+class AdminPortal {
+  constructor() {
+    this.parsedQuestions = [];
+    this.existingQuestions = [];
+    this.currentSubjectFilter = 'All';
+    this.init();
+  }
+
+  init() {
+    this.loadSavedConfig();
+    this.setupEventListeners();
+    this.loadExistingQuestions();
+  }
+
+  loadSavedConfig() {
+    const urlInput = document.getElementById('supabase-url');
+    const keyInput = document.getElementById('supabase-key');
+    if (urlInput) urlInput.value = localStorage.getItem('quiz_supabase_url') || '';
+    if (keyInput) keyInput.value = localStorage.getItem('quiz_supabase_key') || 'sb_publishable_9wAeRNmADcYlfvRJyxG0iQ_PiPSCY-x';
+
+    this.updateStatusBadge();
+  }
+
+  updateStatusBadge() {
+    const badge = document.getElementById('connection-status');
+    if (!badge) return;
+
+    if (window.quizDataManager && window.quizDataManager.isSupabaseConnected()) {
+      badge.className = 'status-badge online';
+      badge.innerHTML = '🟢 Supabase Connected';
+    } else {
+      badge.className = 'status-badge offline';
+      badge.innerHTML = '🟡 LocalStorage Mode (Offline)';
+    }
+  }
+
+  setupEventListeners() {
+    // Configuration Save Button
+    document.getElementById('btn-save-config')?.addEventListener('click', () => {
+      const url = document.getElementById('supabase-url').value;
+      const key = document.getElementById('supabase-key').value;
+      window.quizDataManager.saveConfig(url, key);
+      this.updateStatusBadge();
+      alert('Supabase credentials saved successfully!');
+      this.loadExistingQuestions();
+    });
+
+    // Drag and Drop Zone
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('file-input');
+
+    if (dropzone && fileInput) {
+      dropzone.addEventListener('click', () => fileInput.click());
+
+      dropzone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        dropzone.classList.add('drag-active');
+      });
+
+      dropzone.addEventListener('dragleave', () => {
+        dropzone.classList.remove('drag-active');
+      });
+
+      dropzone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('drag-active');
+        if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+          this.handleFile(e.dataTransfer.files[0]);
+        }
+      });
+
+      fileInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files[0]) {
+          this.handleFile(e.target.files[0]);
+        }
+      });
+    }
+
+    // Parse Text Area Button
+    document.getElementById('btn-parse-text')?.addEventListener('click', () => {
+      const text = document.getElementById('txt-raw-input')?.value || '';
+      if (!text.trim()) {
+        alert('Please paste TXT content or upload a file first.');
+        return;
+      }
+      this.parseTxtContent(text);
+    });
+
+    // Upload to DB Button
+    document.getElementById('btn-upload-db')?.addEventListener('click', () => {
+      this.uploadParsedQuestions();
+    });
+
+    // Clear Parsed Queue Button
+    document.getElementById('btn-clear-queue')?.addEventListener('click', () => {
+      this.parsedQuestions = [];
+      this.renderParsedPreview();
+    });
+
+    // Subject Filter in DB Manager
+    document.getElementById('db-subject-filter')?.addEventListener('change', (e) => {
+      this.currentSubjectFilter = e.target.value;
+      this.renderExistingQuestions();
+    });
+
+    // Delete Category Button
+    document.getElementById('btn-clear-subject')?.addEventListener('click', async () => {
+      if (this.currentSubjectFilter === 'All') {
+        alert('Please select a specific subject to clear.');
+        return;
+      }
+      if (confirm(`Are you sure you want to delete ALL questions for subject "${this.currentSubjectFilter}"?`)) {
+        await window.quizDataManager.clearSubjectQuestions(this.currentSubjectFilter);
+        alert(`Cleared all questions for ${this.currentSubjectFilter}`);
+        this.loadExistingQuestions();
+      }
+    });
+  }
+
+  handleFile(file) {
+    if (!file.name.endsWith('.txt')) {
+      alert('Please select a valid .txt file.');
+      return;
+    }
+
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      const content = e.target.result;
+      document.getElementById('txt-raw-input').value = content;
+      this.parseTxtContent(content);
+    };
+    reader.readAsText(file);
+  }
+
+  /**
+   * TXT Parsing Engine
+   * Supports [Subject]: ..., [Section]: ..., Q: ..., A) ..., B) ..., C) ..., D) ..., Correct: ..., Explanation: ...
+   */
+  parseTxtContent(rawText) {
+    const lines = rawText.split('\n');
+    let currentSubject = 'General';
+    let currentSection = 'General';
+    
+    const parsed = [];
+    let currentQ = null;
+
+    for (let i = 0; i < lines.length; i++) {
+      let line = lines[i].trim();
+
+      if (!line || line.startsWith('#')) continue; // Skip empty lines and comments
+
+      // Check Subject header
+      if (line.toLowerCase().startsWith('[subject]:')) {
+        currentSubject = line.substring(line.indexOf(':') + 1).trim();
+        continue;
+      }
+
+      // Check Section header
+      if (line.toLowerCase().startsWith('[section]:')) {
+        currentSection = line.substring(line.indexOf(':') + 1).trim();
+        continue;
+      }
+
+      // Check delimiter between questions
+      if (line === '---') {
+        if (currentQ) {
+          parsed.push(currentQ);
+          currentQ = null;
+        }
+        continue;
+      }
+
+      // Question start
+      if (line.match(/^Q\d*[:.]/i)) {
+        if (currentQ) {
+          parsed.push(currentQ);
+        }
+        const qText = line.replace(/^Q\d*[:.]/i, '').trim();
+        currentQ = {
+          subject: currentSubject,
+          sectionName: currentSection,
+          question: qText,
+          options: [],
+          answer: 0,
+          explanation: '',
+          code: ''
+        };
+        continue;
+      }
+
+      // Options (A), B), C), D) or 1), 2), 3), 4))
+      if (currentQ && line.match(/^[A-D1-4][\)\.-]/i)) {
+        const optionText = line.replace(/^[A-D1-4][\)\.-]/i, '').trim();
+        currentQ.options.push(optionText);
+        continue;
+      }
+
+      // Correct answer
+      if (currentQ && (line.toLowerCase().startsWith('correct:') || line.toLowerCase().startsWith('answer:'))) {
+        const ansVal = line.substring(line.indexOf(':') + 1).trim().toUpperCase();
+        if (ansVal === 'A' || ansVal === '1') currentQ.answer = 0;
+        else if (ansVal === 'B' || ansVal === '2') currentQ.answer = 1;
+        else if (ansVal === 'C' || ansVal === '3') currentQ.answer = 2;
+        else if (ansVal === 'D' || ansVal === '4') currentQ.answer = 3;
+        continue;
+      }
+
+      // Explanation
+      if (currentQ && line.toLowerCase().startsWith('explanation:')) {
+        currentQ.explanation = line.substring(line.indexOf(':') + 1).trim();
+        continue;
+      }
+
+      // Code line or multiline question continuation
+      if (currentQ) {
+        if (line.startsWith('```') || currentQ.code || line.includes(';') || line.includes('{')) {
+          currentQ.code = (currentQ.code ? currentQ.code + '\n' : '') + line.replace(/```[a-z]*/g, '');
+        } else {
+          currentQ.question += ' ' + line;
+        }
+      }
+    }
+
+    if (currentQ) {
+      parsed.push(currentQ);
+    }
+
+    this.parsedQuestions = parsed;
+    this.renderParsedPreview();
+  }
+
+  renderParsedPreview() {
+    const container = document.getElementById('parsed-preview-area');
+    const uploadBtn = document.getElementById('btn-upload-db');
+    const countEl = document.getElementById('parsed-count');
+
+    if (!container) return;
+
+    if (countEl) countEl.textContent = this.parsedQuestions.length;
+
+    if (this.parsedQuestions.length === 0) {
+      container.innerHTML = `
+        <div style="text-align:center; padding: 40px 20px; color: var(--text-muted);">
+          📥 No parsed questions yet. Drop a .txt file above or paste TXT content and click "Parse TXT File".
+        </div>
+      `;
+      if (uploadBtn) uploadBtn.disabled = true;
+      return;
+    }
+
+    if (uploadBtn) uploadBtn.disabled = false;
+
+    const letterLabels = ['A', 'B', 'C', 'D'];
+
+    container.innerHTML = this.parsedQuestions.map((q, idx) => {
+      const isValidOptions = q.options.length === 4;
+      return `
+        <div class="parsed-item-card ${isValidOptions ? '' : 'invalid'}">
+          <div class="parsed-item-header">
+            <div>
+              <span class="chip-mini">${q.subject}</span>
+              <span class="chip-mini muted">${q.sectionName}</span>
+            </div>
+            <div style="font-weight: 600; font-size: 0.85rem;">
+              Question #${idx + 1}
+            </div>
+          </div>
+
+          <div style="font-weight: 600; margin-bottom: 8px;">${this.escapeHtml(q.question)}</div>
+
+          ${q.code ? `<pre class="mini-code"><code>${this.escapeHtml(q.code)}</code></pre>` : ''}
+
+          <div class="preview-options-grid">
+            ${q.options.map((opt, optIdx) => `
+              <div class="preview-opt ${optIdx === q.answer ? 'correct' : ''}">
+                <strong>${letterLabels[optIdx]}:</strong> ${this.escapeHtml(opt)}
+                ${optIdx === q.answer ? ' ✓' : ''}
+              </div>
+            `).join('')}
+          </div>
+
+          ${q.explanation ? `
+            <div style="font-size: 0.82rem; color: var(--text-muted); margin-top: 8px;">
+              <strong>Explanation:</strong> ${this.escapeHtml(q.explanation)}
+            </div>
+          ` : ''}
+        </div>
+      `;
+    }).join('');
+  }
+
+  async uploadParsedQuestions() {
+    if (this.parsedQuestions.length === 0) return;
+
+    const uploadBtn = document.getElementById('btn-upload-db');
+    if (uploadBtn) {
+      uploadBtn.disabled = true;
+      uploadBtn.textContent = '⏳ Uploading to Database...';
+    }
+
+    const { supabaseSuccess, localSuccess } = await window.quizDataManager.saveQuestions(this.parsedQuestions);
+
+    if (uploadBtn) {
+      uploadBtn.disabled = false;
+      uploadBtn.textContent = '🚀 Upload All Parsed MCQs to Database';
+    }
+
+    let msg = '✅ ';
+    if (supabaseSuccess && localSuccess) {
+      msg += `Successfully uploaded ${this.parsedQuestions.length} questions to Supabase and LocalStorage!`;
+    } else if (localSuccess) {
+      msg += `Uploaded ${this.parsedQuestions.length} questions to LocalStorage! (Note: Connect Supabase in Settings for live backend storage)`;
+    } else {
+      msg = '❌ Upload failed. Please check console for details.';
+    }
+
+    alert(msg);
+    this.parsedQuestions = [];
+    this.renderParsedPreview();
+    this.loadExistingQuestions();
+  }
+
+  async loadExistingQuestions() {
+    this.existingQuestions = await window.quizDataManager.getQuestions('All');
+    
+    // Update subject filter dropdown options
+    const subjects = await window.quizDataManager.getSubjects();
+    const filterSelect = document.getElementById('db-subject-filter');
+    if (filterSelect) {
+      filterSelect.innerHTML = `<option value="All">All Subjects (${this.existingQuestions.length})</option>` +
+        subjects.map(s => `<option value="${s}">${s}</option>`).join('');
+      filterSelect.value = this.currentSubjectFilter;
+    }
+
+    this.renderExistingQuestions();
+  }
+
+  renderExistingQuestions() {
+    const container = document.getElementById('db-questions-list');
+    const totalBadge = document.getElementById('db-total-count');
+
+    if (!container) return;
+
+    let filtered = this.existingQuestions;
+    if (this.currentSubjectFilter !== 'All') {
+      filtered = filtered.filter(q => q.subject.toLowerCase() === this.currentSubjectFilter.toLowerCase());
+    }
+
+    if (totalBadge) totalBadge.textContent = `${filtered.length} MCQs`;
+
+    if (filtered.length === 0) {
+      container.innerHTML = `
+        <div style="text-align: center; padding: 40px; color: var(--text-muted);">
+          No questions found in database for selected subject.
+        </div>
+      `;
+      return;
+    }
+
+    container.innerHTML = `
+      <table class="admin-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Subject</th>
+            <th>Section</th>
+            <th>Question</th>
+            <th>Options</th>
+            <th>Correct</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${filtered.slice(0, 100).map((q, idx) => `
+            <tr>
+              <td>${idx + 1}</td>
+              <td><span class="chip-mini">${q.subject}</span></td>
+              <td style="font-size: 0.85rem; color: var(--text-muted);">${q.sectionName}</td>
+              <td style="max-width: 300px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">
+                ${this.escapeHtml(q.question)}
+              </td>
+              <td>${q.options.length} options</td>
+              <td><strong style="color: var(--accent-green);">Opt ${['A','B','C','D'][q.answer]}</strong></td>
+            </tr>
+          `).join('')}
+        </tbody>
+      </table>
+    `;
+  }
+
+  escapeHtml(str) {
+    if (!str) return '';
+    return str
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+}
+
+// Bootstrap Admin Portal
+document.addEventListener('DOMContentLoaded', () => {
+  window.adminPortal = new AdminPortal();
+});

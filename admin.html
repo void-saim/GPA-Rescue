@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Portal - Universal Quiz MCQ Manager</title>
+  <meta name="description" content="Admin Dashboard to upload and manage quiz MCQs via TXT files for Supabase and LocalStorage.">
+  
+  <!-- Modern Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <div id="app">
+    <!-- Header Bar -->
+    <header class="glass-panel header-bar">
+      <div class="brand">
+        <div class="brand-icon" style="background: linear-gradient(135deg, #10b981, #059669);">⚙️</div>
+        <div>
+          <h1 class="brand-title">Quiz Admin Portal</h1>
+          <div class="brand-subtitle">Bulk MCQ TXT File Uploader & Database Manager</div>
+        </div>
+      </div>
+
+      <div class="header-controls">
+        <div id="connection-status" class="status-badge offline">
+          🟡 Checking Supabase...
+        </div>
+
+        <a href="index.html" class="btn-secondary" style="text-decoration: none; padding: 8px 16px; font-size: 0.88rem;">
+          ← Back to Quiz
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Admin Container -->
+    <main style="padding: 24px 0;">
+      <!-- Grid Row 1: Supabase Credentials Settings -->
+      <section class="glass-panel admin-card" style="margin-bottom: 24px;">
+        <h2 class="admin-section-title">🔑 Supabase Connection Settings</h2>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;">
+          Connect your live Supabase database to sync questions cloud-wide. If left empty, MCQs save to browser LocalStorage.
+        </p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr auto; gap: 16px; align-items: flex-end;">
+          <div>
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">Supabase Project URL</label>
+            <input type="text" id="supabase-url" placeholder="https://xyz.supabase.co" class="admin-input">
+          </div>
+          <div>
+            <label style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">Supabase Anon Key</label>
+            <input type="password" id="supabase-key" placeholder="eyJhbGciOi..." class="admin-input">
+          </div>
+          <button id="btn-save-config" class="btn-primary" style="height: 44px; padding: 0 20px;">
+            Save & Connect
+          </button>
+        </div>
+      </section>
+
+      <!-- Grid Row 2: TXT Upload & Parsing -->
+      <section class="glass-panel admin-card" style="margin-bottom: 24px;">
+        <h2 class="admin-section-title">📁 Upload Questions via TXT File</h2>
+        <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 16px;">
+          Select or drag-and-drop a structured <code>.txt</code> file to import questions in bulk.
+        </p>
+
+        <!-- Dropzone -->
+        <div id="dropzone" class="dropzone">
+          <div style="font-size: 2.5rem; margin-bottom: 8px;">📄</div>
+          <div style="font-weight: 600; font-size: 1.05rem;">Click to browse or Drag & Drop .txt file here</div>
+          <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">
+            Supports single or multi-subject TXT files (e.g. <code>sample_questions.txt</code>)
+          </div>
+          <input type="file" id="file-input" accept=".txt" style="display: none;">
+        </div>
+
+        <!-- Raw Text Box Fallback -->
+        <div style="margin-top: 20px;">
+          <label style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px;">
+            Or Paste TXT Format Directly:
+          </label>
+          <textarea id="txt-raw-input" class="admin-textarea" placeholder="[Subject]: Python Programming
+[Section]: Fundamentals
+
+Q: What is the file extension for Python?
+A) .py
+B) .python
+C) .pt
+D) .pyt
+Correct: A
+Explanation: Python files use .py extension.
+---"></textarea>
+        </div>
+
+        <!-- TXT Format Guide Box -->
+        <details style="margin-top: 16px; background: rgba(255,255,255,0.03); border: 1px solid var(--border-glass); border-radius: 8px; padding: 12px 16px;">
+          <summary style="font-weight: 600; cursor: pointer; color: var(--accent-blue);">
+            ℹ️ View TXT Formatting Guidelines
+          </summary>
+          <pre style="margin-top: 12px; font-size: 0.82rem; color: var(--text-muted); font-family: 'Fira Code', monospace; line-height: 1.5;">
+[Subject]: Subject Name (e.g. C++, Python, JavaScript)
+[Section]: Topic / Chapter Title
+
+Q: Question text here?
+A) Option 1
+B) Option 2
+C) Option 3
+D) Option 4
+Correct: A (or B, C, D)
+Explanation: Brief explanation of why this answer is correct.
+---
+          </pre>
+        </details>
+
+        <div style="margin-top: 20px; display: flex; gap: 12px;">
+          <button id="btn-parse-text" class="btn-primary">
+            🔍 Parse TXT Content
+          </button>
+          <button id="btn-clear-queue" class="btn-secondary" style="color: var(--accent-red); border-color: rgba(248,113,113,0.3);">
+            🗑️ Clear Queue
+          </button>
+        </div>
+      </section>
+
+      <!-- Grid Row 3: Parsed Questions Preview -->
+      <section class="glass-panel admin-card" style="margin-bottom: 24px;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+          <div>
+            <h2 class="admin-section-title" style="margin-bottom: 4px;">✨ Parsed Questions Preview</h2>
+            <div style="font-size: 0.85rem; color: var(--text-muted);">
+              Review parsed items before committing to database (<span id="parsed-count">0</span> items)
+            </div>
+          </div>
+          <button id="btn-upload-db" class="btn-primary" disabled style="background: linear-gradient(135deg, #10b981, #059669);">
+            🚀 Upload All Parsed MCQs to Database
+          </button>
+        </div>
+
+        <div id="parsed-preview-area" class="parsed-preview-grid">
+          <!-- Dynamically populated parsed cards -->
+        </div>
+      </section>
+
+      <!-- Grid Row 4: Database Question Manager -->
+      <section class="glass-panel admin-card">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 12px;">
+          <div>
+            <h2 class="admin-section-title" style="margin-bottom: 4px;">📊 Database Question Manager</h2>
+            <div style="font-size: 0.85rem; color: var(--text-muted);">
+              Total Questions: <span id="db-total-count">0</span>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 12px; align-items: center;">
+            <select id="db-subject-filter" class="admin-select">
+              <option value="All">All Subjects</option>
+            </select>
+
+            <button id="btn-clear-subject" class="btn-secondary" style="color: var(--accent-red); border-color: rgba(248,113,113,0.3); font-size: 0.85rem;">
+              ⚠️ Clear Subject
+            </button>
+          </div>
+        </div>
+
+        <div id="db-questions-list" style="overflow-x: auto;">
+          <!-- Dynamically populated table -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- JavaScript Datasets & Application Logic -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/mcqs.js"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

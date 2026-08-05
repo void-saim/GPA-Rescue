@@ -1,0 +1,199 @@
+/**
+ * Universal Quiz App - Supabase & Data Persistence Handler
+ */
+const DEFAULT_SUPABASE_URL = localStorage.getItem('quiz_supabase_url') || '';
+const DEFAULT_SUPABASE_KEY = localStorage.getItem('quiz_supabase_key') || 'sb_publishable_9wAeRNmADcYlfvRJyxG0iQ_PiPSCY-x';
+
+class QuizDataManager {
+  constructor() {
+    this.supabase = null;
+    this.initSupabase(DEFAULT_SUPABASE_URL, DEFAULT_SUPABASE_KEY);
+  }
+
+  initSupabase(url, key) {
+    if (url && key && window.supabase) {
+      try {
+        this.supabase = window.supabase.createClient(url, key);
+        console.log('Supabase client initialized successfully.');
+      } catch (e) {
+        console.error('Failed to initialize Supabase client:', e);
+        this.supabase = null;
+      }
+    } else {
+      this.supabase = null;
+    }
+  }
+
+  saveConfig(url, key) {
+    localStorage.setItem('quiz_supabase_url', url.trim());
+    localStorage.setItem('quiz_supabase_key', key.trim());
+    this.initSupabase(url.trim(), key.trim());
+  }
+
+  isSupabaseConnected() {
+    return this.supabase !== null;
+  }
+
+  // Get list of available subjects
+  async getSubjects() {
+    let subjectsSet = new Set(['C++']);
+
+    // Check LocalStorage custom questions
+    try {
+      const localQuestions = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
+      localQuestions.forEach(q => {
+        if (q.subject) subjectsSet.add(q.subject);
+      });
+    } catch (e) {
+      console.warn('Error reading local questions:', e);
+    }
+
+    // Check Supabase if connected
+    if (this.isSupabaseConnected()) {
+      try {
+        const { data, error } = await this.supabase
+          .from('questions')
+          .select('subject');
+        
+        if (!error && data) {
+          data.forEach(item => {
+            if (item.subject) subjectsSet.add(item.subject);
+          });
+        }
+      } catch (e) {
+        console.warn('Error fetching subjects from Supabase:', e);
+      }
+    }
+
+    return Array.from(subjectsSet);
+  }
+
+  // Fetch questions for a subject
+  async getQuestions(subject = 'All') {
+    let questions = [];
+
+    // 1. Check bundled default mcqsData (C++)
+    if (typeof mcqsData !== 'undefined' && Array.isArray(mcqsData)) {
+      questions = mcqsData.map(q => ({
+        ...q,
+        subject: q.subject || 'C++'
+      }));
+    }
+
+    // 2. Check local storage questions
+    try {
+      const localCustom = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
+      questions = [...questions, ...localCustom];
+    } catch (e) {
+      console.warn('Error loading local custom questions:', e);
+    }
+
+    // 3. Check Supabase if available
+    if (this.isSupabaseConnected()) {
+      try {
+        let query = this.supabase.from('questions').select('*');
+        if (subject && subject !== 'All') {
+          query = query.eq('subject', subject);
+        }
+        const { data, error } = await query;
+        if (!error && data && data.length > 0) {
+          // Normalize Supabase format to app question format
+          const supabaseQuestions = data.map((q, idx) => ({
+            id: q.id || (1000 + idx),
+            subject: q.subject || 'General',
+            sectionId: q.section_id || 1,
+            sectionName: q.section || 'General',
+            question: q.question,
+            code: q.code || '',
+            options: Array.isArray(q.options) ? q.options : JSON.parse(q.options || '[]'),
+            answer: q.correct_index,
+            explanation: q.explanation || ''
+          }));
+          
+          // Combine or overwrite based on preference
+          questions = [...questions, ...supabaseQuestions];
+        }
+      } catch (e) {
+        console.warn('Error fetching questions from Supabase:', e);
+      }
+    }
+
+    // Filter by subject if specified
+    if (subject && subject !== 'All') {
+      questions = questions.filter(q => q.subject.toLowerCase() === subject.toLowerCase());
+    }
+
+    // Ensure IDs are unique and sequential
+    return questions.map((q, idx) => ({
+      ...q,
+      displayId: idx + 1
+    }));
+  }
+
+  // Save new questions (bulk insert)
+  async saveQuestions(newQuestions) {
+    let supabaseSuccess = false;
+    let localSuccess = false;
+
+    // 1. Save to Supabase if connected
+    if (this.isSupabaseConnected()) {
+      try {
+        const payload = newQuestions.map(q => ({
+          subject: q.subject || 'General',
+          section: q.sectionName || 'General',
+          question: q.question,
+          code: q.code || '',
+          options: q.options,
+          correct_index: q.answer,
+          explanation: q.explanation || ''
+        }));
+
+        const { data, error } = await this.supabase
+          .from('questions')
+          .insert(payload);
+
+        if (!error) {
+          supabaseSuccess = true;
+        } else {
+          console.error('Supabase save error:', error);
+        }
+      } catch (e) {
+        console.error('Supabase exception:', e);
+      }
+    }
+
+    // 2. Always backup/save to LocalStorage so app works instantly
+    try {
+      const existing = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
+      const updated = [...existing, ...newQuestions];
+      localStorage.setItem('universal_mcqs', JSON.stringify(updated));
+      localSuccess = true;
+    } catch (e) {
+      console.error('LocalStorage save error:', e);
+    }
+
+    return { supabaseSuccess, localSuccess };
+  }
+
+  // Clear questions for a subject
+  async clearSubjectQuestions(subject) {
+    if (this.isSupabaseConnected()) {
+      try {
+        await this.supabase.from('questions').delete().eq('subject', subject);
+      } catch (e) {
+        console.warn('Supabase delete error:', e);
+      }
+    }
+
+    try {
+      const existing = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
+      const filtered = existing.filter(q => q.subject.toLowerCase() !== subject.toLowerCase());
+      localStorage.setItem('universal_mcqs', JSON.stringify(filtered));
+    } catch (e) {
+      console.warn('LocalStorage clear error:', e);
+    }
+  }
+}
+
+// Global Singleton Data Manager
+window.quizDataManager = new QuizDataManager();

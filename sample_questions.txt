@@ -1,0 +1,86 @@
+# Universal Quiz App - Sample Question Batch TXT File
+# Upload this file directly in the Admin Portal to import questions into the database.
+
+[Subject]: Python Programming
+[Section]: Python Fundamentals
+
+Q: What is the correct file extension for Python files?
+A) .python
+B) .pt
+C) .py
+D) .pyt
+Correct: C
+Explanation: Python source files standardly use the .py file extension.
+---
+Q: Which operator is used for exponentiation (power) in Python?
+A) ^
+B) **
+C) pow
+D) ^^
+Correct: B
+Explanation: In Python, ** is used to raise a number to a power (e.g., 2**3 equals 8).
+---
+Q: What will be the output of print(type([]))?
+A) <class 'list'>
+B) <class 'tuple'>
+C) <class 'array'>
+D) <class 'dict'>
+Correct: A
+Explanation: Square brackets [] define a list literal in Python.
+---
+Q: Which built-in function returns the length of a list or string in Python?
+A) count()
+B) size()
+C) length()
+D) len()
+Correct: D
+Explanation: The len() function returns the number of items in an object like a string, list, or tuple.
+---
+
+[Subject]: JavaScript
+[Section]: ES6 Modern Features
+
+Q: Which keyword declares a block-scoped variable in modern JavaScript?
+A) var
+B) let
+C) global
+D) static
+Correct: B
+Explanation: 'let' and 'const' introduce block-scoped variables in modern JavaScript (ES6+).
+---
+Q: What will typeof NaN evaluate to in JavaScript?
+A) "nan"
+B) "undefined"
+C) "number"
+D) "object"
+Correct: C
+Explanation: Surprisingly, in JavaScript NaN (Not-a-Number) is a special numeric value, so typeof NaN is "number".
+---
+Q: Which method converts a JSON string into a JavaScript object?
+A) JSON.parse()
+B) JSON.stringify()
+C) JSON.toObject()
+D) JSON.convert()
+Correct: A
+Explanation: JSON.parse() parses a JSON string and constructs the JavaScript value or object defined by the string.
+---
+
+[Subject]: Web Development
+[Section]: HTML5 & CSS3
+
+Q: Which HTML element is used to specify a footer for a document or section?
+A) <bottom>
+B) <footer>
+C) <section>
+D) <aside>
+Correct: B
+Explanation: The <footer> semantic tag represents a footer for its nearest sectioning content or sectioning root.
+---
+Q: In CSS flexbox, which property defines the alignment along the main axis?
+A) align-items
+B) align-content
+C) justify-content
+D) flex-align
+Correct: C
+Explanation: justify-content aligns flex items along the main axis of the current line of the flex container.
+---

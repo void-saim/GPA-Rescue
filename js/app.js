@@ -1,0 +1,631 @@
+// Universal Multi-Subject Quiz Master App Logic
+
+class UniversalQuizApp {
+  constructor() {
+    this.mcqs = [];
+    this.filteredMcqs = [];
+    this.currentIndex = 0;
+    this.selectedSubject = localStorage.getItem('quiz_selected_subject') || 'C++';
+    
+    // User state
+    this.userAnswers = {}; // { questionId: selectedOptionIndex }
+    this.bookmarks = new Set();
+    this.mode = 'practice'; // 'practice' or 'exam'
+    this.currentSection = 'all'; // 'all', section title, or 'bookmarked'
+    
+    // Exam Timer (60 minutes)
+    this.timerSeconds = 60 * 60;
+    this.timerInterval = null;
+    this.isExamSubmitted = false;
+
+    this.initLocalStorage();
+  }
+
+  initLocalStorage() {
+    try {
+      const savedAnswers = localStorage.getItem('quiz_answers_' + this.selectedSubject);
+      if (savedAnswers) this.userAnswers = JSON.parse(savedAnswers);
+
+      const savedBookmarks = localStorage.getItem('quiz_bookmarks_' + this.selectedSubject);
+      if (savedBookmarks) this.bookmarks = new Set(JSON.parse(savedBookmarks));
+
+      const savedMode = localStorage.getItem('quiz_mode');
+      if (savedMode) this.mode = savedMode;
+    } catch (e) {
+      console.warn('LocalStorage error:', e);
+    }
+  }
+
+  saveState() {
+    try {
+      localStorage.setItem('quiz_answers_' + this.selectedSubject, JSON.stringify(this.userAnswers));
+      localStorage.setItem('quiz_bookmarks_' + this.selectedSubject, JSON.stringify([...this.bookmarks]));
+      localStorage.setItem('quiz_mode', this.mode);
+    } catch (e) {
+      console.warn('LocalStorage save error:', e);
+    }
+  }
+
+  async init() {
+    await this.populateSubjectDropdown();
+    await this.loadQuestionsForSubject(this.selectedSubject);
+    this.renderHeader();
+    this.renderSectionChips();
+    this.filterQuestions('all');
+    this.setupEventListeners();
+    this.renderCurrentQuestion();
+    this.renderNavGrid();
+  }
+
+  async populateSubjectDropdown() {
+    const selector = document.getElementById('subject-selector');
+    if (!selector) return;
+
+    const subjects = await window.quizDataManager.getSubjects();
+    selector.innerHTML = `
+      <option value="All" ${this.selectedSubject === 'All' ? 'selected' : ''}>⚡ All Subjects</option>
+      ${subjects.map(s => `
+        <option value="${s}" ${this.selectedSubject === s ? 'selected' : ''}>${s}</option>
+      `).join('')}
+    `;
+
+    selector.onchange = async (e) => {
+      this.selectedSubject = e.target.value;
+      localStorage.setItem('quiz_selected_subject', this.selectedSubject);
+      this.userAnswers = {};
+      this.bookmarks.clear();
+      this.initLocalStorage();
+      await this.loadQuestionsForSubject(this.selectedSubject);
+      this.renderHeader();
+      this.renderSectionChips();
+      this.filterQuestions('all');
+    };
+  }
+
+  async loadQuestionsForSubject(subj) {
+    this.mcqs = await window.quizDataManager.getQuestions(subj);
+    this.filteredMcqs = [...this.mcqs];
+    this.currentIndex = 0;
+    
+    const totalEl = document.getElementById('stat-total-mcqs');
+    if (totalEl) totalEl.textContent = this.mcqs.length;
+  }
+
+  filterQuestions(sectionKey) {
+    this.currentSection = sectionKey;
+    if (sectionKey === 'all') {
+      this.filteredMcqs = [...this.mcqs];
+    } else if (sectionKey === 'bookmarked') {
+      this.filteredMcqs = this.mcqs.filter(q => this.bookmarks.has(q.displayId || q.id));
+    } else {
+      this.filteredMcqs = this.mcqs.filter(q => q.sectionName === sectionKey || q.sectionId == sectionKey);
+    }
+    
+    this.currentIndex = 0;
+    this.renderCurrentQuestion();
+    this.renderNavGrid();
+    this.updateProgress();
+  }
+
+  toggleMode() {
+    this.mode = (this.mode === 'practice') ? 'exam' : 'practice';
+    quizAudio.playClick();
+    this.saveState();
+    
+    if (this.mode === 'exam' && !this.timerInterval && !this.isExamSubmitted) {
+      this.startTimer();
+    } else if (this.mode === 'practice') {
+      this.stopTimer();
+    }
+
+    this.renderHeader();
+    this.renderCurrentQuestion();
+    this.renderNavGrid();
+  }
+
+  startTimer() {
+    if (this.timerInterval) clearInterval(this.timerInterval);
+    this.timerInterval = setInterval(() => {
+      if (this.timerSeconds > 0) {
+        this.timerSeconds--;
+        this.updateTimerDisplay();
+      } else {
+        this.stopTimer();
+        this.submitExam(true);
+      }
+    }, 1000);
+  }
+
+  stopTimer() {
+    if (this.timerInterval) {
+      clearInterval(this.timerInterval);
+      this.timerInterval = null;
+    }
+  }
+
+  updateTimerDisplay() {
+    const el = document.getElementById('timer-display');
+    if (!el) return;
+    const mins = Math.floor(this.timerSeconds / 60);
+    const secs = this.timerSeconds % 60;
+    el.textContent = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
+  }
+
+  toggleBookmark(questionId) {
+    quizAudio.playClick();
+    if (this.bookmarks.has(questionId)) {
+      this.bookmarks.delete(questionId);
+    } else {
+      this.bookmarks.add(questionId);
+    }
+    this.saveState();
+    this.renderCurrentQuestion();
+    this.renderNavGrid();
+  }
+
+  selectOption(optIdx) {
+    const currentQ = this.filteredMcqs[this.currentIndex];
+    if (!currentQ) return;
+
+    const qId = currentQ.displayId || currentQ.id;
+
+    // Save answer
+    this.userAnswers[qId] = optIdx;
+    this.saveState();
+
+    // Play sound based on mode
+    if (this.mode === 'practice') {
+      if (optIdx === currentQ.answer) {
+        quizAudio.playCorrect();
+      } else {
+        quizAudio.playIncorrect();
+      }
+    } else {
+      quizAudio.playClick();
+    }
+
+    this.renderCurrentQuestion();
+    this.renderNavGrid();
+    this.updateProgress();
+  }
+
+  nextQuestion() {
+    if (this.currentIndex < this.filteredMcqs.length - 1) {
+      quizAudio.playClick();
+      this.currentIndex++;
+      this.renderCurrentQuestion();
+      this.renderNavGrid();
+    }
+  }
+
+  prevQuestion() {
+    if (this.currentIndex > 0) {
+      quizAudio.playClick();
+      this.currentIndex--;
+      this.renderCurrentQuestion();
+      this.renderNavGrid();
+    }
+  }
+
+  jumpToQuestion(idx) {
+    if (idx >= 0 && idx < this.filteredMcqs.length) {
+      quizAudio.playClick();
+      this.currentIndex = idx;
+      this.renderCurrentQuestion();
+      this.renderNavGrid();
+    }
+  }
+
+  updateProgress() {
+    const total = this.filteredMcqs.length;
+    if (total === 0) return;
+    const answeredCount = this.filteredMcqs.filter(q => this.userAnswers[q.displayId || q.id] !== undefined).length;
+    const pct = Math.round((answeredCount / total) * 100);
+
+    const fill = document.getElementById('progress-fill');
+    const text = document.getElementById('progress-text');
+    if (fill) fill.style.width = `${pct}%`;
+    if (text) text.textContent = `${answeredCount} / ${total} (${pct}%)`;
+  }
+
+  renderHeader() {
+    const modeBadge = document.getElementById('mode-badge');
+    if (modeBadge) {
+      modeBadge.className = `badge-mode ${this.mode}`;
+      modeBadge.innerHTML = this.mode === 'practice' 
+        ? '💡 Practice Mode' 
+        : '⏱️ Exam Mode';
+    }
+
+    const timerPill = document.getElementById('timer-pill');
+    if (timerPill) {
+      timerPill.style.display = this.mode === 'exam' ? 'flex' : 'none';
+    }
+
+    const brandTitle = document.getElementById('brand-title-el');
+    const brandSub = document.getElementById('brand-subtitle-el');
+    const brandIcon = document.getElementById('brand-icon-el');
+    if (brandTitle) {
+      brandTitle.textContent = this.selectedSubject === 'All' ? 'Universal Quiz Master' : `${this.selectedSubject} Master Test`;
+    }
+    if (brandSub) {
+      brandSub.textContent = `${this.mcqs.length} MCQs Assessment`;
+    }
+    if (brandIcon) {
+      if (this.selectedSubject.includes('C++')) brandIcon.textContent = 'C++';
+      else if (this.selectedSubject.includes('Python')) brandIcon.textContent = '🐍';
+      else if (this.selectedSubject.includes('JavaScript')) brandIcon.textContent = 'JS';
+      else if (this.selectedSubject.includes('Web')) brandIcon.textContent = '🌐';
+      else brandIcon.textContent = '⚡';
+    }
+  }
+
+  renderSectionChips() {
+    const container = document.getElementById('section-chips');
+    if (!container) return;
+
+    const uniqueSections = new Set();
+    this.mcqs.forEach(q => {
+      if (q.sectionName) uniqueSections.add(q.sectionName);
+    });
+
+    const sections = [
+      { id: 'all', name: `⚡ All ${this.mcqs.length} Questions` },
+      ...Array.from(uniqueSections).map((sec, idx) => ({
+        id: sec,
+        name: `${idx + 1}. ${sec}`
+      })),
+      { id: 'bookmarked', name: '⭐ Bookmarked' }
+    ];
+
+    container.innerHTML = sections.map(sec => `
+      <div class="chip ${this.currentSection === sec.id ? 'active' : ''}" data-section="${sec.id}">
+        ${sec.name}
+      </div>
+    `).join('');
+
+    container.querySelectorAll('.chip').forEach(chip => {
+      chip.addEventListener('click', (e) => {
+        const secId = e.currentTarget.dataset.section;
+        quizAudio.playClick();
+        this.filterQuestions(secId);
+        this.renderSectionChips();
+      });
+    });
+  }
+
+  renderCurrentQuestion() {
+    const container = document.getElementById('question-area');
+    if (!container) return;
+
+    if (this.filteredMcqs.length === 0) {
+      container.innerHTML = `
+        <div style="text-align: center; padding: 60px 20px;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">⭐</div>
+          <h2>No Questions Available</h2>
+          <p style="color: var(--text-muted); margin-top: 8px;">
+            ${this.currentSection === 'bookmarked' ? 'Click the star icon on any question to bookmark it.' : 'Use the Admin panel to upload MCQs for this subject.'}
+          </p>
+        </div>
+      `;
+      return;
+    }
+
+    const q = this.filteredMcqs[this.currentIndex];
+    const qId = q.displayId || q.id;
+    const isBookmarked = this.bookmarks.has(qId);
+    const selectedOpt = this.userAnswers[qId];
+    const hasAnswered = selectedOpt !== undefined;
+
+    const letterLabels = ['A', 'B', 'C', 'D'];
+
+    let codeSnippetHtml = '';
+    if (q.code) {
+      codeSnippetHtml = `
+        <div class="code-block-wrapper">
+          <div class="code-header">
+            <span>Code Snippet (${q.subject || 'Code'})</span>
+          </div>
+          <pre><code>${this.escapeHtml(q.code)}</code></pre>
+        </div>
+      `;
+    }
+
+    let explanationHtml = '';
+    if (this.mode === 'practice' && hasAnswered) {
+      const isCorrect = selectedOpt === q.answer;
+      explanationHtml = `
+        <div class="explanation-box fade-in" style="${!isCorrect ? 'background: rgba(248, 113, 113, 0.08); border-color: rgba(248, 113, 113, 0.25);' : ''}">
+          <div class="explanation-title" style="color: ${isCorrect ? 'var(--accent-green)' : 'var(--accent-red)'}">
+            ${isCorrect ? '✅ Correct Answer!' : '❌ Incorrect Choice'}
+          </div>
+          <div class="explanation-text">
+            <strong>Explanation:</strong> ${this.escapeHtml(q.explanation || 'No explanation provided.')}
+          </div>
+        </div>
+      `;
+    }
+
+    container.innerHTML = `
+      <div class="question-card fade-in">
+        <div>
+          <div class="q-header">
+            <div class="q-meta">
+              <span class="q-number">Q${qId} / ${this.mcqs.length}</span>
+              <span class="q-section-title">${q.subject || 'General'} • ${q.sectionName || 'General'}</span>
+            </div>
+            <button class="bookmark-btn ${isBookmarked ? 'active' : ''}" id="btn-bookmark" title="Bookmark Question">
+              ★
+            </button>
+          </div>
+
+          <div class="q-text">${this.escapeHtml(q.question)}</div>
+          
+          ${codeSnippetHtml}
+
+          <div class="options-grid">
+            ${q.options.map((opt, idx) => {
+              let optClass = 'option-btn';
+              if (selectedOpt === idx) optClass += ' selected';
+
+              if (this.mode === 'practice' && hasAnswered) {
+                optClass += ' disabled';
+                if (idx === q.answer) optClass += ' correct';
+                else if (selectedOpt === idx) optClass += ' wrong';
+              }
+
+              return `
+                <button class="${optClass}" data-opt="${idx}">
+                  <span class="option-letter">${letterLabels[idx]}</span>
+                  <span>${this.escapeHtml(opt)}</span>
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          ${explanationHtml}
+        </div>
+
+        <div class="q-footer">
+          <button class="btn-secondary" id="btn-prev" ${this.currentIndex === 0 ? 'disabled style="opacity:0.4; cursor:default;"' : ''}>
+            ← Previous
+          </button>
+
+          <span style="font-size:0.85rem; color:var(--text-muted);">
+            Item ${this.currentIndex + 1} of ${this.filteredMcqs.length}
+          </span>
+
+          <button class="btn-primary" id="btn-next">
+            ${this.currentIndex === this.filteredMcqs.length - 1 ? 'Finish / Review →' : 'Next Question →'}
+          </button>
+        </div>
+      </div>
+    `;
+
+    document.getElementById('btn-bookmark')?.addEventListener('click', () => this.toggleBookmark(qId));
+    document.getElementById('btn-prev')?.addEventListener('click', () => this.prevQuestion());
+    document.getElementById('btn-next')?.addEventListener('click', () => {
+      if (this.currentIndex === this.filteredMcqs.length - 1) {
+        this.renderResultsScreen();
+      } else {
+        this.nextQuestion();
+      }
+    });
+
+    container.querySelectorAll('.option-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const optIdx = parseInt(e.currentTarget.dataset.opt, 10);
+        this.selectOption(optIdx);
+      });
+    });
+  }
+
+  renderNavGrid() {
+    const gridEl = document.getElementById('nav-grid');
+    const answeredCountEl = document.getElementById('stat-answered');
+    const bookmarkedCountEl = document.getElementById('stat-bookmarked');
+    if (!gridEl) return;
+
+    if (answeredCountEl) answeredCountEl.textContent = Object.keys(this.userAnswers).length;
+    if (bookmarkedCountEl) bookmarkedCountEl.textContent = this.bookmarks.size;
+
+    gridEl.innerHTML = this.filteredMcqs.map((q, idx) => {
+      const qId = q.displayId || q.id;
+      const isCurrent = idx === this.currentIndex;
+      const isAnswered = this.userAnswers[qId] !== undefined;
+      const isBookmarked = this.bookmarks.has(qId);
+
+      let cellClass = 'grid-cell';
+      if (isCurrent) cellClass += ' active';
+      if (isAnswered) cellClass += ' answered';
+
+      if (this.mode === 'practice' && isAnswered) {
+        if (this.userAnswers[qId] === q.answer) cellClass += ' correct-ans';
+        else cellClass += ' wrong-ans';
+      }
+
+      return `
+        <div class="${cellClass}" data-idx="${idx}" title="Question ${qId}">
+          ${qId}
+          ${isBookmarked ? '<span class="bookmark-dot"></span>' : ''}
+        </div>
+      `;
+    }).join('');
+
+    gridEl.querySelectorAll('.grid-cell').forEach(cell => {
+      cell.addEventListener('click', (e) => {
+        const idx = parseInt(e.currentTarget.dataset.idx, 10);
+        this.jumpToQuestion(idx);
+      });
+    });
+  }
+
+  renderResultsScreen() {
+    this.stopTimer();
+    const mainContainer = document.getElementById('quiz-view');
+    const resultsContainer = document.getElementById('results-view');
+    if (!mainContainer || !resultsContainer) return;
+
+    mainContainer.style.display = 'none';
+    resultsContainer.style.display = 'block';
+
+    const total = this.mcqs.length;
+    let correctCount = 0;
+    let wrongCount = 0;
+    let unattemptedCount = 0;
+
+    const sectionStats = {};
+
+    this.mcqs.forEach(q => {
+      const secName = q.sectionName || 'General';
+      if (!sectionStats[secName]) {
+        sectionStats[secName] = { total: 0, correct: 0 };
+      }
+      sectionStats[secName].total++;
+
+      const qId = q.displayId || q.id;
+      const userAns = this.userAnswers[qId];
+      if (userAns === undefined) {
+        unattemptedCount++;
+      } else if (userAns === q.answer) {
+        correctCount++;
+        sectionStats[secName].correct++;
+      } else {
+        wrongCount++;
+      }
+    });
+
+    const percent = total > 0 ? Math.round((correctCount / total) * 100) : 0;
+
+    if (percent >= 70) {
+      quizAudio.playFanfare();
+    }
+
+    resultsContainer.innerHTML = `
+      <div class="results-container">
+        <div class="glass-panel results-hero">
+          <div class="score-badge-circle">
+            <span class="score-percent">${percent}%</span>
+            <span class="score-subtitle">${correctCount} / ${total} Correct</span>
+          </div>
+
+          <h2 class="results-title">${percent >= 70 ? '🎉 Congratulations! Master Passed' : '💪 Good Effort! Keep Practicing'}</h2>
+          <p class="results-desc">
+            ${percent >= 70 
+              ? `You have demonstrated solid conceptual knowledge in ${this.selectedSubject}!`
+              : 'Review your missed topics below and take another attempt to boost your score.'}
+          </p>
+
+          <div style="display:flex; justify-content:center; gap:16px; margin-top:20px;">
+            <button class="btn-primary" id="btn-cert" ${percent < 70 ? 'style="display:none;"' : ''}>
+              🎓 View Official Certificate
+            </button>
+            <button class="btn-secondary" id="btn-restart">
+              🔄 Retake Quiz
+            </button>
+          </div>
+        </div>
+
+        <div class="summary-cards-row">
+          <div class="summary-card">
+            <div class="summary-val green">${correctCount}</div>
+            <div class="summary-lbl">Correct Answers</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-val red">${wrongCount}</div>
+            <div class="summary-lbl">Incorrect Answers</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-val yellow">${unattemptedCount}</div>
+            <div class="summary-lbl">Unattempted</div>
+          </div>
+          <div class="summary-card">
+            <div class="summary-val blue">${percent}%</div>
+            <div class="summary-lbl">Overall Accuracy</div>
+          </div>
+        </div>
+
+        <div class="glass-panel breakdown-panel">
+          <h3 style="font-size:1.2rem; font-weight:700; margin-bottom:20px;">Topic-wise Accuracy Breakdown</h3>
+          ${Object.entries(sectionStats).map(([secTitle, data]) => {
+            const secPct = data.total > 0 ? Math.round((data.correct / data.total) * 100) : 0;
+            return `
+              <div class="section-bar-item">
+                <div class="section-bar-header">
+                  <span>${secTitle}</span>
+                  <span>${data.correct} / ${data.total} (${secPct}%)</span>
+                </div>
+                <div class="mini-progress-track">
+                  <div class="mini-progress-fill" style="width: ${secPct}%;"></div>
+                </div>
+              </div>
+            `;
+          }).join('')}
+        </div>
+      </div>
+    `;
+
+    document.getElementById('btn-cert')?.addEventListener('click', () => this.showCertificate(percent));
+    document.getElementById('btn-restart')?.addEventListener('click', () => {
+      this.userAnswers = {};
+      this.saveState();
+      mainContainer.style.display = 'block';
+      resultsContainer.style.display = 'none';
+      this.init();
+    });
+  }
+
+  showCertificate(percent) {
+    const certModal = document.getElementById('cert-modal');
+    if (!certModal) return;
+
+    certModal.style.display = 'flex';
+    document.getElementById('cert-score-display').textContent = `${percent}%`;
+    document.getElementById('cert-date-display').textContent = new Date().toLocaleDateString('en-US', {
+      year: 'numeric', month: 'long', day: 'numeric'
+    });
+
+    const subjName = this.selectedSubject === 'All' ? 'Universal Programming' : `${this.selectedSubject} Programming`;
+    const certSubjText = document.getElementById('cert-subject-text');
+    const certSubText = document.getElementById('cert-subject-sub');
+    if (certSubjText) certSubjText.textContent = subjName;
+    if (certSubText) certSubText.textContent = `${subjName} Master Assessment`;
+
+    document.getElementById('btn-close-cert')?.addEventListener('click', () => {
+      certModal.style.display = 'none';
+    });
+
+    document.getElementById('btn-print-cert')?.addEventListener('click', () => {
+      window.print();
+    });
+  }
+
+  setupEventListeners() {
+    document.getElementById('mode-badge')?.addEventListener('click', () => this.toggleMode());
+    document.getElementById('btn-submit-exam')?.addEventListener('click', () => {
+      if (confirm('Are you sure you want to finish and submit the quiz?')) {
+        this.renderResultsScreen();
+      }
+    });
+    document.getElementById('audio-toggle')?.addEventListener('click', (e) => {
+      const isMuted = quizAudio.toggleMute();
+      e.currentTarget.textContent = isMuted ? '🔇' : '🔊';
+    });
+  }
+
+  escapeHtml(str) {
+    if (!str) return '';
+    return str
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+}
+
+// Bootstrap on DOM Ready
+document.addEventListener('DOMContentLoaded', () => {
+  window.app = new UniversalQuizApp();
+  window.app.init();
+});
