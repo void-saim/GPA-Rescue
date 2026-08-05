@@ -31,8 +31,14 @@ class AdminPortal {
   loadSavedConfig() {
     const urlInput = document.getElementById('supabase-url');
     const keyInput = document.getElementById('supabase-key');
-    if (urlInput) urlInput.value = localStorage.getItem('quiz_supabase_url') || '';
-    if (keyInput) keyInput.value = localStorage.getItem('quiz_supabase_key') || 'sb_publishable_9wAeRNmADcYlfvRJyxG0iQ_PiPSCY-x';
+    const defaultUrl = 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
+    const defaultKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFweGZhcWt2ZHd4enV5YXpzbm5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDAwNzYsImV4cCI6MjEwMTQ3NjA3Nn0.ie2GzwkjDIx4tG7cTY2pS1sd_vjZy6SBFjqRNxJHQ9A';
+
+    const savedUrl = localStorage.getItem('quiz_supabase_url');
+    const savedKey = localStorage.getItem('quiz_supabase_key');
+
+    if (urlInput) urlInput.value = (savedUrl && savedUrl.startsWith('http')) ? savedUrl : defaultUrl;
+    if (keyInput) keyInput.value = (savedKey && savedKey.startsWith('eyJ')) ? savedKey : defaultKey;
 
     this.updateStatusBadge();
   }
