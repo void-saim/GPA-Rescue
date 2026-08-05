@@ -376,7 +376,7 @@ class AdminPortal {
       uploadBtn.textContent = '⏳ Uploading to Database...';
     }
 
-    const { supabaseSuccess, localSuccess } = await window.quizDataManager.saveQuestions(this.parsedQuestions);
+    const { supabaseSuccess, localSuccess, supabaseErrorMsg } = await window.quizDataManager.saveQuestions(this.parsedQuestions);
 
     if (uploadBtn) {
       uploadBtn.disabled = false;
@@ -385,9 +385,9 @@ class AdminPortal {
 
     let msg = '✅ ';
     if (supabaseSuccess && localSuccess) {
-      msg += `Successfully uploaded ${this.parsedQuestions.length} questions to Supabase cloud and LocalStorage!`;
+      msg += `Successfully uploaded ${this.parsedQuestions.length} questions live to Supabase Cloud & Local Storage!`;
     } else if (localSuccess) {
-      msg += `Uploaded ${this.parsedQuestions.length} questions to your Local Database!\n\n💡 To sync this subject live to ALL mobile users worldwide:\n1. Click "💾 Export mcqs.js" in the Database Manager below and replace js/mcqs.js in your repository, OR\n2. Enter your Supabase URL & Key in Settings.`;
+      msg += `Uploaded ${this.parsedQuestions.length} questions to Local Database.\n\n⚠️ Supabase Cloud Notice: ${supabaseErrorMsg || 'Cloud insert failed'}`;
     } else {
       msg = '❌ Upload failed. Please check console for details.';
     }

@@ -1,7 +1,7 @@
 /**
  * Universal Quiz App - Supabase & Data Persistence Handler
  */
-const DEFAULT_SUPABASE_URL = localStorage.getItem('quiz_supabase_url') || '';
+const DEFAULT_SUPABASE_URL = localStorage.getItem('quiz_supabase_url') || 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
 const DEFAULT_SUPABASE_KEY = localStorage.getItem('quiz_supabase_key') || 'sb_publishable_9wAeRNmADcYlfvRJyxG0iQ_PiPSCY-x';
 
 class QuizDataManager {
@@ -140,6 +140,7 @@ class QuizDataManager {
   async saveQuestions(newQuestions) {
     let supabaseSuccess = false;
     let localSuccess = false;
+    let supabaseErrorMsg = '';
 
     // 1. Save to Supabase if connected
     if (this.isSupabaseConnected()) {
@@ -162,9 +163,11 @@ class QuizDataManager {
           supabaseSuccess = true;
         } else {
           console.error('Supabase save error:', error);
+          supabaseErrorMsg = error.message || JSON.stringify(error);
         }
       } catch (e) {
         console.error('Supabase exception:', e);
+        supabaseErrorMsg = e.message || 'Supabase exception';
       }
     }
 
@@ -178,7 +181,7 @@ class QuizDataManager {
       console.error('LocalStorage save error:', e);
     }
 
-    return { supabaseSuccess, localSuccess };
+    return { supabaseSuccess, localSuccess, supabaseErrorMsg };
   }
 
   // Clear questions for a subject
