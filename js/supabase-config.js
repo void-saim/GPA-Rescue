@@ -155,15 +155,26 @@ class QuizDataManager {
           explanation: q.explanation || ''
         }));
 
-        const { data, error } = await this.supabase
-          .from('questions')
-          .insert(payload);
+        // Insert in chunks of 50 to prevent size limits
+        const chunkSize = 50;
+        let hasError = false;
 
-        if (!error) {
+        for (let i = 0; i < payload.length; i += chunkSize) {
+          const chunk = payload.slice(i, i + chunkSize);
+          const { error } = await this.supabase
+            .from('questions')
+            .insert(chunk);
+
+          if (error) {
+            console.error('Supabase save error:', error);
+            supabaseErrorMsg = error.message || JSON.stringify(error);
+            hasError = true;
+            break;
+          }
+        }
+
+        if (!hasError) {
           supabaseSuccess = true;
-        } else {
-          console.error('Supabase save error:', error);
-          supabaseErrorMsg = error.message || JSON.stringify(error);
         }
       } catch (e) {
         console.error('Supabase exception:', e);
