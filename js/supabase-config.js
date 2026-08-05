@@ -36,16 +36,22 @@ class QuizDataManager {
   }
 
   saveConfig(url, key) {
-    localStorage.setItem('quiz_supabase_url', url.trim());
-    localStorage.setItem('quiz_supabase_key', key.trim());
-    this.initSupabase(url.trim(), key.trim());
+    const validUrl = (url && url.trim().startsWith('http')) ? url.trim() : DEFAULT_SUPABASE_URL;
+    const validKey = (key && key.trim().startsWith('eyJ')) ? key.trim() : DEFAULT_SUPABASE_KEY;
+
+    localStorage.setItem('quiz_supabase_url', validUrl);
+    localStorage.setItem('quiz_supabase_key', validKey);
+    this.initSupabase(validUrl, validKey);
   }
 
   isSupabaseConnected() {
-    if (!this.supabase && window.supabase && typeof window.supabase.createClient === 'function') {
-      const url = localStorage.getItem('quiz_supabase_url');
-      const key = localStorage.getItem('quiz_supabase_key');
-      this.initSupabase(url, key);
+    if (!this.supabase && (window.supabase || window.supabaseClient)) {
+      const lib = window.supabase || window.supabaseClient;
+      if (lib && typeof lib.createClient === 'function') {
+        const url = localStorage.getItem('quiz_supabase_url') || DEFAULT_SUPABASE_URL;
+        const key = localStorage.getItem('quiz_supabase_key') || DEFAULT_SUPABASE_KEY;
+        this.initSupabase(url, key);
+      }
     }
     return this.supabase !== null;
   }

@@ -92,11 +92,17 @@ class AdminPortal {
 
     // Configuration Save Button
     document.getElementById('btn-save-config')?.addEventListener('click', () => {
-      const url = document.getElementById('supabase-url').value;
-      const key = document.getElementById('supabase-key').value;
+      const url = document.getElementById('supabase-url')?.value || '';
+      const key = document.getElementById('supabase-key')?.value || '';
+      
       window.quizDataManager.saveConfig(url, key);
       this.updateStatusBadge();
-      alert('Supabase credentials saved successfully!');
+      
+      if (window.quizDataManager.isSupabaseConnected()) {
+        alert('🟢 Supabase Cloud connected successfully!');
+      } else {
+        alert('⚠️ Supabase connection pending. Please check credentials or refresh the page.');
+      }
       this.loadExistingQuestions();
     });
 
