@@ -611,6 +611,36 @@ class UniversalQuizApp {
       const isMuted = quizAudio.toggleMute();
       e.currentTarget.textContent = isMuted ? '🔇' : '🔊';
     });
+
+    // Secret Admin Shortcut: Ctrl + Shift + A or 3 Clicks on Brand Icon
+    let logoClicks = 0;
+    document.getElementById('brand-icon-el')?.addEventListener('click', () => {
+      logoClicks++;
+      if (logoClicks >= 3) {
+        logoClicks = 0;
+        this.promptAdminAccess();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
+        e.preventDefault();
+        this.promptAdminAccess();
+      }
+    });
+  }
+
+  promptAdminAccess() {
+    const savedPasskey = localStorage.getItem('admin_passkey') || 'admin123';
+    const input = prompt('🔒 Admin Access Required. Enter Passkey:');
+    if (input === null) return;
+    
+    if (input === savedPasskey) {
+      sessionStorage.setItem('admin_authenticated', 'true');
+      window.location.href = 'admin.html';
+    } else {
+      alert('❌ Invalid passkey.');
+    }
   }
 
   escapeHtml(str) {

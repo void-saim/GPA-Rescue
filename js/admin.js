@@ -11,9 +11,21 @@ class AdminPortal {
   }
 
   init() {
+    this.checkPasskeyAuth();
     this.loadSavedConfig();
     this.setupEventListeners();
     this.loadExistingQuestions();
+  }
+
+  checkPasskeyAuth() {
+    const overlay = document.getElementById('admin-auth-overlay');
+    if (!overlay) return;
+
+    if (sessionStorage.getItem('admin_authenticated') === 'true') {
+      overlay.style.display = 'none';
+    } else {
+      overlay.style.display = 'flex';
+    }
   }
 
   loadSavedConfig() {
@@ -39,6 +51,39 @@ class AdminPortal {
   }
 
   setupEventListeners() {
+    // Passkey Unlock Button & Enter Key
+    const unlockBtn = document.getElementById('btn-unlock-admin');
+    const passkeyInput = document.getElementById('admin-passkey-input');
+    const errorMsg = document.getElementById('passkey-error-msg');
+
+    const handleUnlock = () => {
+      const savedPasskey = localStorage.getItem('admin_passkey') || 'admin123';
+      if (passkeyInput && passkeyInput.value === savedPasskey) {
+        sessionStorage.setItem('admin_authenticated', 'true');
+        document.getElementById('admin-auth-overlay').style.display = 'none';
+        if (errorMsg) errorMsg.style.display = 'none';
+      } else {
+        if (errorMsg) errorMsg.style.display = 'block';
+      }
+    };
+
+    unlockBtn?.addEventListener('click', handleUnlock);
+    passkeyInput?.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') handleUnlock();
+    });
+
+    // Change Admin Passkey Button
+    document.getElementById('btn-change-passkey')?.addEventListener('click', () => {
+      const newKey = document.getElementById('new-admin-passkey')?.value || '';
+      if (!newKey.trim()) {
+        alert('Please enter a valid non-empty passkey.');
+        return;
+      }
+      localStorage.setItem('admin_passkey', newKey.trim());
+      alert('🔒 Admin passkey updated successfully!');
+      document.getElementById('new-admin-passkey').value = '';
+    });
+
     // Configuration Save Button
     document.getElementById('btn-save-config')?.addEventListener('click', () => {
       const url = document.getElementById('supabase-url').value;
