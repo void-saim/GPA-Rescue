@@ -1126,37 +1126,47 @@ pre {
 }
 
 /* Mobile Responsiveness Improvements */
-@media (max-width: 768px) {
-  .header-content {
+@media (max-width: 868px) {
+  #app {
+    padding: 10px;
+  }
+
+  .header-bar {
     flex-direction: column;
     align-items: stretch;
-    gap: 12px;
-    padding: 12px;
+    gap: 14px;
+    padding: 14px 16px;
   }
 
-  .nav-left {
+  .brand {
     justify-content: center;
-  }
-
-  .nav-right {
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 8px;
+    text-align: center;
   }
 
   .brand-logo-img {
-    height: 38px;
-    max-width: 180px;
+    height: 42px;
+    max-width: 160px;
+  }
+
+  .header-controls {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 10px;
   }
 
   .subject-select-wrapper {
-    flex: 1 1 auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
   }
 
   .subject-dropdown {
     width: 100%;
-    font-size: 0.82rem;
-    padding: 6px 10px;
+    font-size: 0.9rem;
+    padding: 10px 14px;
+    border-radius: 10px;
   }
 
   .main-grid {
@@ -1165,13 +1175,26 @@ pre {
   }
 
   .question-card {
-    padding: 18px;
+    padding: 18px 16px;
     min-height: auto;
+  }
+
+  .q-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .q-meta {
+    flex-wrap: wrap;
+    gap: 6px;
   }
 
   .q-text {
     font-size: 1.05rem;
     line-height: 1.45;
+    word-break: break-word;
   }
 
   .options-grid {
@@ -1180,8 +1203,10 @@ pre {
   }
 
   .option-btn {
-    padding: 12px;
-    font-size: 0.9rem;
+    padding: 12px 14px;
+    font-size: 0.92rem;
+    text-align: left;
+    word-break: break-word;
   }
 
   .q-footer {
@@ -1193,11 +1218,12 @@ pre {
   .q-footer .btn-primary, .q-footer .btn-secondary {
     width: 100%;
     justify-content: center;
+    padding: 12px;
   }
 
   .nav-grid {
     grid-template-columns: repeat(6, 1fr);
-    max-height: 240px;
+    max-height: 220px;
   }
 
   .summary-cards-row {
@@ -1211,7 +1237,7 @@ pre {
   }
 
   .cert-name {
-    font-size: 1.4rem;
+    font-size: 1.3rem;
   }
 }
 
@@ -1222,6 +1248,10 @@ pre {
 
   .summary-cards-row {
     grid-template-columns: 1fr !important;
+  }
+
+  .q-meta {
+    font-size: 0.8rem;
   }
 }
 

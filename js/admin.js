@@ -152,6 +152,25 @@ class AdminPortal {
       this.renderExistingQuestions();
     });
 
+    // Export mcqs.js Dataset Button
+    document.getElementById('btn-export-mcqs')?.addEventListener('click', async () => {
+      const allQs = await window.quizDataManager.getQuestions('All');
+      if (!allQs || allQs.length === 0) {
+        alert('No questions in database to export.');
+        return;
+      }
+
+      const fileContent = `const mcqsData = ${JSON.stringify(allQs, null, 2)};\n`;
+      const blob = new Blob([fileContent], { type: 'text/javascript' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'mcqs.js';
+      a.click();
+      URL.revokeObjectURL(url);
+      alert('💾 Downloaded updated mcqs.js! Replace js/mcqs.js in your project to sync new TXT questions to all mobile & desktop users worldwide.');
+    });
+
     // Delete Category Button
     document.getElementById('btn-clear-subject')?.addEventListener('click', async () => {
       const targetSubj = this.currentSubjectFilter;
@@ -366,9 +385,9 @@ class AdminPortal {
 
     let msg = '✅ ';
     if (supabaseSuccess && localSuccess) {
-      msg += `Successfully uploaded ${this.parsedQuestions.length} questions to Supabase and LocalStorage!`;
+      msg += `Successfully uploaded ${this.parsedQuestions.length} questions to Supabase cloud and LocalStorage!`;
     } else if (localSuccess) {
-      msg += `Uploaded ${this.parsedQuestions.length} questions to LocalStorage! (Note: Connect Supabase in Settings for live backend storage)`;
+      msg += `Uploaded ${this.parsedQuestions.length} questions to your Local Database!\n\n💡 To sync this subject live to ALL mobile users worldwide:\n1. Click "💾 Export mcqs.js" in the Database Manager below and replace js/mcqs.js in your repository, OR\n2. Enter your Supabase URL & Key in Settings.`;
     } else {
       msg = '❌ Upload failed. Please check console for details.';
     }

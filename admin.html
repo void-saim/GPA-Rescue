@@ -185,10 +185,14 @@ Explanation: Brief explanation of why this answer is correct.
             </div>
           </div>
 
-          <div style="display: flex; gap: 12px; align-items: center;">
-            <select id="db-subject-filter" class="admin-select">
+          <div style="display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+            <select id="db-subject-filter" class="admin-select" style="min-width: 140px;">
               <option value="All">All Subjects</option>
             </select>
+
+            <button id="btn-export-mcqs" class="btn-primary" style="font-size: 0.85rem; padding: 8px 14px;">
+              💾 Export mcqs.js
+            </button>
 
             <button id="btn-clear-subject" class="btn-secondary" style="color: var(--accent-red); border-color: rgba(248,113,113,0.3); font-size: 0.85rem;">
               ⚠️ Clear Subject
