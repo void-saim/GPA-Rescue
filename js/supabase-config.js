@@ -63,38 +63,39 @@ class QuizDataManager {
   async getSubjects() {
     let subjectsSet = new Set();
 
-    // Check LocalStorage custom questions
+    // 1. Always load bundled subjects from mcqsData if present
+    if (typeof mcqsData !== 'undefined' && Array.isArray(mcqsData)) {
+      mcqsData.forEach(q => {
+        if (q.subject && q.subject !== 'General') subjectsSet.add(q.subject);
+      });
+    }
+
+    // 2. Check LocalStorage custom questions
     try {
       const localQuestions = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
       localQuestions.forEach(q => {
-        if (q.subject) subjectsSet.add(q.subject);
+        if (q.subject && q.subject !== 'General') subjectsSet.add(q.subject);
       });
     } catch (e) {
       console.warn('Error reading local questions:', e);
     }
 
-    // Check Supabase if connected
+    // 3. Check Supabase if connected
     if (this.isSupabaseConnected()) {
       try {
         const { data, error } = await this.supabase
           .from('questions')
-          .select('subject');
+          .select('subject')
+          .range(0, 5000);
         
         if (!error && data) {
           data.forEach(item => {
-            if (item.subject) subjectsSet.add(item.subject);
+            if (item.subject && item.subject !== 'General') subjectsSet.add(item.subject);
           });
         }
       } catch (e) {
         console.warn('Error fetching subjects from Supabase:', e);
       }
-    }
-
-    // Fallback: If empty (fresh mobile device), load default bundled subjects
-    if (subjectsSet.size === 0 && typeof mcqsData !== 'undefined' && Array.isArray(mcqsData)) {
-      mcqsData.forEach(q => {
-        subjectsSet.add(q.subject || 'Generative AI');
-      });
     }
 
     return Array.from(subjectsSet);
