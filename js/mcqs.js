@@ -26368,6 +26368,2406 @@ const mcqsData = [
     ],
     "answer": 0,
     "explanation": "The correct answer is Option A: Yes."
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "Quartiles divide data into how many equal parts?",
+    "code": "",
+    "options": [
+      "2",
+      "4",
+      "10",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 4.",
+    "id": 1749
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "Q1 is also called the quartile.",
+    "code": "",
+    "options": [
+      "Upper",
+      "Middle",
+      "Lower",
+      "Last"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Lower.",
+    "id": 1750
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "Q2 is equal to which value?",
+    "code": "",
+    "options": [
+      "Mean",
+      "Mode",
+      "Median",
+      "Range"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Median.",
+    "id": 1751
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "Q3 is also called the quartile.",
+    "code": "",
+    "options": [
+      "Lower",
+      "Middle",
+      "First",
+      "Upper"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Upper.",
+    "id": 1752
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "IQR stands for:",
+    "code": "",
+    "options": [
+      "Inter Quartile Range",
+      "Inner Quality Range",
+      "Inter Quality Ratio",
+      "None"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Inter Quartile Range.",
+    "id": 1753
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "IQR = ?",
+    "code": "",
+    "options": [
+      "Q2 - Q1",
+      "Q3 - Q2",
+      "Q3 - Q1",
+      "Q1 + Q3"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Q3 - Q1.",
+    "id": 1754
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "If Q1 = 10 and Q3 = 30, then IQR = ?",
+    "code": "",
+    "options": [
+      "40",
+      "10",
+      "20",
+      "15"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 20.",
+    "id": 1755
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "Which quartile has 75% data below it?",
+    "code": "",
+    "options": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Q3.",
+    "id": 1756
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "Which quartile has 25% data below it?",
+    "code": "",
+    "options": [
+      "Q3",
+      "Q2",
+      "Q4",
+      "Q1"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Q1.",
+    "id": 1757
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "Semi-interquartile range = ?",
+    "code": "",
+    "options": [
+      "IQR x 2",
+      "IQR / 2",
+      "Q1 / Q3",
+      "Q3 x 2"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: IQR / 2.",
+    "id": 1758
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "IQR is not affected by which values?",
+    "code": "",
+    "options": [
+      "Middle values",
+      "All values",
+      "Extreme values",
+      "Small values"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Extreme values.",
+    "id": 1759
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "QUARTILES",
+    "question": "Q2 divides the data into how many equal halves?",
+    "code": "",
+    "options": [
+      "4",
+      "3",
+      "10",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: 2.",
+    "id": 1760
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "Deciles divide data into how many equal parts?",
+    "code": "",
+    "options": [
+      "4",
+      "5",
+      "10",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 10.",
+    "id": 1761
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "D5 is equal to which common value?",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Median.",
+    "id": 1762
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "D1 means % of data is below it.",
+    "code": "",
+    "options": [
+      "1",
+      "100",
+      "10",
+      "50"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: 1.",
+    "id": 1763
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "D9 means % of data is below it.",
+    "code": "",
+    "options": [
+      "9",
+      "19",
+      "90",
+      "99"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: 9.",
+    "id": 1764
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "Deciles are a type of values.",
+    "code": "",
+    "options": [
+      "Central",
+      "Partition",
+      "Mean",
+      "Variance"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Partition.",
+    "id": 1765
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "D7 means % of data is below it.",
+    "code": "",
+    "options": [
+      "7",
+      "70",
+      "17",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: 7.",
+    "id": 1766
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "Which of these is NOT a partition value?",
+    "code": "",
+    "options": [
+      "Quartile",
+      "Decile",
+      "Percentile",
+      "Standard Deviation"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Standard Deviation.",
+    "id": 1767
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "D5 = Q ?",
+    "code": "",
+    "options": [
+      "Q1",
+      "Q2",
+      "Q3",
+      "Q4"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Q2.",
+    "id": 1768
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "Deciles are found using which method for grouped data?",
+    "code": "",
+    "options": [
+      "Direct method",
+      "Interpolation",
+      "Division",
+      "Subtraction"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Interpolation.",
+    "id": 1769
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "DECILES",
+    "question": "D3 means % of data is below it.",
+    "code": "",
+    "options": [
+      "3",
+      "13",
+      "30",
+      "33"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: 3.",
+    "id": 1770
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "Percentiles divide data into how many equal parts?",
+    "code": "",
+    "options": [
+      "10",
+      "4",
+      "50",
+      "100"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: 10.",
+    "id": 1771
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "P50 is equal to which common value?",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Median.",
+    "id": 1772
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "P25 is equal to which quartile?",
+    "code": "",
+    "options": [
+      "Q3",
+      "Q2",
+      "Q1",
+      "Q4"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Q1.",
+    "id": 1773
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "P75 is equal to which quartile?",
+    "code": "",
+    "options": [
+      "Q1",
+      "Q2",
+      "Q4",
+      "Q3"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Q3.",
+    "id": 1774
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "If a student is at P80, the student is better than % of students.",
+    "code": "",
+    "options": [
+      "20",
+      "8",
+      "80",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 8.",
+    "id": 1775
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "P100 represents which value in data?",
+    "code": "",
+    "options": [
+      "Minimum",
+      "Mean",
+      "Maximum",
+      "Median"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Maximum.",
+    "id": 1776
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "P0 represents which value in data?",
+    "code": "",
+    "options": [
+      "Maximum",
+      "Minimum",
+      "Mean",
+      "Mode"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Minimum.",
+    "id": 1777
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "P90 means % of data is below it.",
+    "code": "",
+    "options": [
+      "9",
+      "10",
+      "19",
+      "90"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: 9.",
+    "id": 1778
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "Percentile rank tells us the of a value.",
+    "code": "",
+    "options": [
+      "Exact number",
+      "Position relative to others",
+      "Variance",
+      "Mean"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Position relative to others.",
+    "id": 1779
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PERCENTILES",
+    "question": "Which percentile equals D7 (7th decile)?",
+    "code": "",
+    "options": [
+      "P7",
+      "P17",
+      "P70",
+      "P77"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: P7.",
+    "id": 1780
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "Mean deviation is also called deviation.",
+    "code": "",
+    "options": [
+      "Standard",
+      "Average",
+      "Variance",
+      "Range"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Average.",
+    "id": 1781
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "In mean deviation, we use values to avoid negatives.",
+    "code": "",
+    "options": [
+      "Squared",
+      "Cube",
+      "Absolute",
+      "Root"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Absolute.",
+    "id": 1782
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "Mean deviation from mean formula: MD = ?",
+    "code": "",
+    "options": [
+      "\u03a3(X - X\u0304) / n",
+      "\u03a3|X - X\u0304| / n",
+      "\u03a3(X - X\u0304)\u00b2 / n",
+      "\u03a3X / n"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: \u03a3|X - X\u0304| / n.",
+    "id": 1783
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "Mean deviation is a measure of:",
+    "code": "",
+    "options": [
+      "Central tendency",
+      "Skewness",
+      "Dispersion",
+      "Kurtosis"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Dispersion.",
+    "id": 1784
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "MD is smallest when calculated from the:",
+    "code": "",
+    "options": [
+      "Mean",
+      "Mode",
+      "Range",
+      "Median"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Median.",
+    "id": 1785
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "If data is: 2, 4, 6 \u2014 the mean is:",
+    "code": "",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 4.",
+    "id": 1786
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "Absolute value of -5 is:",
+    "code": "",
+    "options": [
+      "-5",
+      "0",
+      "25",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: -5.",
+    "id": 1787
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "Coefficient of mean deviation = ?",
+    "code": "",
+    "options": [
+      "MD \u00d7 Mean",
+      "MD / Mean",
+      "Mean / MD",
+      "MD + Mean"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: MD / Mean.",
+    "id": 1788
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "Mean deviation from mode is used when data is:",
+    "code": "",
+    "options": [
+      "Normal",
+      "Symmetric",
+      "Highly skewed",
+      "Small"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Highly skewed.",
+    "id": 1789
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "MD ignores the of deviations.",
+    "code": "",
+    "options": [
+      "Value",
+      "Size",
+      "Sign",
+      "Mean"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Sign.",
+    "id": 1790
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "For values 5, 5, 5, 5 \u2014 what is the mean deviation?",
+    "code": "",
+    "options": [
+      "5",
+      "1",
+      "0",
+      "20"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 0.",
+    "id": 1791
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "MEAN DEVIATION",
+    "question": "MD from mean for grouped data = ?",
+    "code": "",
+    "options": [
+      "\u03a3f|X - X\u0304| / \u03a3f",
+      "\u03a3f(X - X\u0304) / \u03a3f",
+      "\u03a3|X| / n",
+      "\u03a3f / |X|"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: \u03a3f|X - X\u0304| / \u03a3f.",
+    "id": 1792
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Variance is the average of deviations from the mean.",
+    "code": "",
+    "options": [
+      "Absolute",
+      "Squared",
+      "Cube",
+      "Simple"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Squared.",
+    "id": 1793
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Variance is always:",
+    "code": "",
+    "options": [
+      "Negative",
+      "Zero",
+      "Non-negative",
+      "Less than 1"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Negative.",
+    "id": 1794
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "If all values are same, variance = ?",
+    "code": "",
+    "options": [
+      "1",
+      "100",
+      "Undefined",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 100.",
+    "id": 1795
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Variance is denoted by:",
+    "code": "",
+    "options": [
+      "\u03c3",
+      "\u03c3\u00b2",
+      "\u03bc",
+      "\u03b2"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: \u03c3.",
+    "id": 1796
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Population variance formula: \u03c3\u00b2 = ?",
+    "code": "",
+    "options": [
+      "\u03a3(X-\u03bc) / N",
+      "\u03a3(X-\u03bc)\u00b2 / N",
+      "\u03a3|X-\u03bc| / N",
+      "\u03a3X / N"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: \u03a3(X-\u03bc)\u00b2 / N.",
+    "id": 1797
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Sample variance uses which denominator?",
+    "code": "",
+    "options": [
+      "N",
+      "N+1",
+      "N-1",
+      "N/2"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: N.",
+    "id": 1798
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "The unit of variance is:",
+    "code": "",
+    "options": [
+      "Same as data",
+      "Square of data unit",
+      "No unit",
+      "Percentage"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Square of data unit.",
+    "id": 1799
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Adding a fixed number to all values the variance.",
+    "code": "",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Does not change",
+      "Doubles"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Does not change.",
+    "id": 1800
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "If we multiply all values by 3, variance becomes:",
+    "code": "",
+    "options": [
+      "3 times",
+      "6 times",
+      "9 times",
+      "Same"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 9 times.",
+    "id": 1801
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Var(aX) = ?",
+    "code": "",
+    "options": [
+      "aVar(X)",
+      "a\u00b2Var(X)",
+      "Var(X)/a",
+      "a + Var(X)"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: a\u00b2Var(X).",
+    "id": 1802
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Variance of (2, 2, 2, 2) = ?",
+    "code": "",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: 0.",
+    "id": 1803
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "VARIANCE & ITS PROPERTIES",
+    "question": "Standard deviation is the of variance.",
+    "code": "",
+    "options": [
+      "Square",
+      "Square root",
+      "Cube",
+      "Double"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Square.",
+    "id": 1804
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "Standard deviation is shown by the symbol:",
+    "code": "",
+    "options": [
+      "\u03bc",
+      "\u03b2",
+      "\u03c3",
+      "\u03b1"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: \u03c3.",
+    "id": 1805
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "Standard deviation is always or equal to zero.",
+    "code": "",
+    "options": [
+      "Less than",
+      "Greater than",
+      "Equal to",
+      "None"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Greater than.",
+    "id": 1806
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "A small standard deviation means data is the mean.",
+    "code": "",
+    "options": [
+      "Far from",
+      "Close to",
+      "Equal to",
+      "Double of"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Close to.",
+    "id": 1807
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "A large standard deviation means data is the mean.",
+    "code": "",
+    "options": [
+      "Close to",
+      "Equal to",
+      "Spread far from",
+      "Half of"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Spread far from.",
+    "id": 1808
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "SD is expressed in as the original data.",
+    "code": "",
+    "options": [
+      "Double the unit",
+      "Square of unit",
+      "Same unit",
+      "No unit"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Same unit.",
+    "id": 1809
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "Coefficient of Variation (CV) = ?",
+    "code": "",
+    "options": [
+      "\u03c3 / X\u0304 \u00d7 100",
+      "X\u0304 / \u03c3 \u00d7 100",
+      "\u03c3 \u00d7 X\u0304",
+      "\u03c3 - X\u0304"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: \u03c3 / X\u0304 \u00d7 100.",
+    "id": 1810
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "If Mean = 20 and SD = 4, then CV = ?",
+    "code": "",
+    "options": [
+      "5%",
+      "80%",
+      "20%",
+      "24%"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 20%.",
+    "id": 1811
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "CV is used to compare the of two data sets.",
+    "code": "",
+    "options": [
+      "Mean",
+      "Size",
+      "Variability",
+      "Frequency"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Variability.",
+    "id": 1812
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "In a normal distribution, about 68% of data lies within SD of mean.",
+    "code": "",
+    "options": [
+      "3",
+      "2",
+      "0.5",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: 1.",
+    "id": 1813
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "For SD = 0, all values in the data are:",
+    "code": "",
+    "options": [
+      "Different",
+      "Same",
+      "Zero",
+      "Negative"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Same.",
+    "id": 1814
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "Population SD uses denominator:",
+    "code": "",
+    "options": [
+      "N - 1",
+      "N + 1",
+      "N",
+      "N/2"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: N - 1.",
+    "id": 1815
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "STANDARD DEVIATION",
+    "question": "Which is more reliable for measuring spread: SD or Range?",
+    "code": "",
+    "options": [
+      "Range",
+      "Both equal",
+      "Standard Deviation",
+      "Neither"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Standard Deviation.",
+    "id": 1816
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "Skewness tells us about the of a distribution.",
+    "code": "",
+    "options": [
+      "Height",
+      "Spread",
+      "Symmetry or asymmetry",
+      "Center"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Symmetry or asymmetry.",
+    "id": 1817
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "A perfectly symmetric distribution has skewness = ?",
+    "code": "",
+    "options": [
+      "1",
+      "-1",
+      "0",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 0.",
+    "id": 1818
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "Positive skewness means the tail is on the side.",
+    "code": "",
+    "options": [
+      "Left",
+      "Center",
+      "Right",
+      "Top"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Right.",
+    "id": 1819
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "Negative skewness means the tail is on the side.",
+    "code": "",
+    "options": [
+      "Right",
+      "Left",
+      "Top",
+      "Center"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Left.",
+    "id": 1820
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "In positive skewness: Mean Mode.",
+    "code": "",
+    "options": [
+      "<",
+      "=",
+      ">",
+      "\u2260 but <"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: >.",
+    "id": 1821
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "In negative skewness: Mean Mode.",
+    "code": "",
+    "options": [
+      ">",
+      "=",
+      "<",
+      "None"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: <.",
+    "id": 1822
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "In a symmetric distribution: Mean Median Mode.",
+    "code": "",
+    "options": [
+      "> , >",
+      "< , <",
+      "= , =",
+      "\u2260 , \u2260"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: = , =.",
+    "id": 1823
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "Karl Pearson's coefficient of skewness = ?",
+    "code": "",
+    "options": [
+      "(Mean - Mode) / SD",
+      "(Mode - Mean) / SD",
+      "SD / Mean",
+      "Mean \u00d7 Mode"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: (Mean - Mode) / SD.",
+    "id": 1824
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "Bowley's skewness uses to calculate.",
+    "code": "",
+    "options": [
+      "Mean and SD",
+      "Quartiles",
+      "Deciles",
+      "Percentiles"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Quartiles.",
+    "id": 1825
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "Skewness value of +2 means distribution is:",
+    "code": "",
+    "options": [
+      "Symmetric",
+      "Negatively skewed",
+      "Positively skewed",
+      "Normal"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Positively skewed.",
+    "id": 1826
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "Skewness value of -1.5 means distribution is:",
+    "code": "",
+    "options": [
+      "Symmetric",
+      "Positively skewed",
+      "Negatively skewed",
+      "Normal"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Negatively skewed.",
+    "id": 1827
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "SKEWNESS",
+    "question": "In positive skew, most data values are on the side.",
+    "code": "",
+    "options": [
+      "Right",
+      "Top",
+      "Left",
+      "Center"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Left.",
+    "id": 1828
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "Kurtosis tells us about the of a distribution.",
+    "code": "",
+    "options": [
+      "Spread",
+      "Asymmetry",
+      "Peakedness or flatness",
+      "Center"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Peakedness or flatness.",
+    "id": 1829
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "A normal distribution has kurtosis value = ?",
+    "code": "",
+    "options": [
+      "0",
+      "1",
+      "3",
+      "-1"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 3.",
+    "id": 1830
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "A very peaked distribution is called:",
+    "code": "",
+    "options": [
+      "Platykurtic",
+      "Mesokurtic",
+      "Leptokurtic",
+      "Symmetric"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Leptokurtic.",
+    "id": 1831
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "A flat distribution is called:",
+    "code": "",
+    "options": [
+      "Leptokurtic",
+      "Platykurtic",
+      "Mesokurtic",
+      "Normal"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Platykurtic.",
+    "id": 1832
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "A normal-shaped distribution is called:",
+    "code": "",
+    "options": [
+      "Leptokurtic",
+      "Platykurtic",
+      "Mesokurtic",
+      "Skewed"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Mesokurtic.",
+    "id": 1833
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "Excess kurtosis = ?",
+    "code": "",
+    "options": [
+      "Kurtosis + 3",
+      "Kurtosis - 3",
+      "Kurtosis \u00d7 3",
+      "Kurtosis / 3"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Kurtosis - 3.",
+    "id": 1834
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "For a normal distribution, excess kurtosis = ?",
+    "code": "",
+    "options": [
+      "3",
+      "-3",
+      "1",
+      "0"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: 0.",
+    "id": 1835
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "Leptokurtic distribution has excess kurtosis that is:",
+    "code": "",
+    "options": [
+      "Zero",
+      "Negative",
+      "Positive",
+      "Equal to 3"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Positive.",
+    "id": 1836
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "Platykurtic distribution has excess kurtosis that is:",
+    "code": "",
+    "options": [
+      "Positive",
+      "Zero",
+      "Negative",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Negative.",
+    "id": 1837
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "KURTOSIS",
+    "question": "Which distribution is more peaked than normal?",
+    "code": "",
+    "options": [
+      "Platykurtic",
+      "Mesokurtic",
+      "Symmetric",
+      "Leptokurtic"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Leptokurtic.",
+    "id": 1838
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "Correlation is used to find the between two variables.",
+    "code": "",
+    "options": [
+      "Difference",
+      "Sum",
+      "Relationship",
+      "Product"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Relationship.",
+    "id": 1839
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "The value of correlation coefficient r is always between:",
+    "code": "",
+    "options": [
+      "0 and 100",
+      "-1 and +1",
+      "0 and 1",
+      "-10 and 10"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: -1 and +1.",
+    "id": 1840
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "r = +1 means:",
+    "code": "",
+    "options": [
+      "No relationship",
+      "Weak positive relationship",
+      "Perfect positive relationship",
+      "Negative relationship"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Perfect positive relationship.",
+    "id": 1841
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "r = -1 means:",
+    "code": "",
+    "options": [
+      "No relationship",
+      "Perfect negative relationship",
+      "Weak relationship",
+      "Perfect positive relationship"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Perfect negative relationship.",
+    "id": 1842
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "r = 0 means:",
+    "code": "",
+    "options": [
+      "Perfect relationship",
+      "Strong relationship",
+      "No linear relationship",
+      "Negative relationship"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: No linear relationship.",
+    "id": 1843
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "When both X and Y increase together, r is:",
+    "code": "",
+    "options": [
+      "Negative",
+      "Zero",
+      "Positive",
+      "Undefined"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Positive.",
+    "id": 1844
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "When X increases and Y decreases, r is:",
+    "code": "",
+    "options": [
+      "Positive",
+      "Zero",
+      "One",
+      "Negative"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Negative.",
+    "id": 1845
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "Pearson's r is used for data.",
+    "code": "",
+    "options": [
+      "Ranked only",
+      "Qualitative only",
+      "Numerical (quantitative)",
+      "Grouped only"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Numerical (quantitative).",
+    "id": 1846
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "Spearman's correlation is used for data.",
+    "code": "",
+    "options": [
+      "Large continuous",
+      "Ranked or qualitative",
+      "Normal data only",
+      "Grouped data"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Ranked or qualitative.",
+    "id": 1847
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "Correlation does NOT tell us about:",
+    "code": "",
+    "options": [
+      "Strength of relationship",
+      "Direction of relationship",
+      "Cause and effect",
+      "Association"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Cause and effect.",
+    "id": 1848
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "r = 0.9 shows a relationship.",
+    "code": "",
+    "options": [
+      "Weak positive",
+      "No relationship",
+      "Strong positive",
+      "Strong negative"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Strong positive.",
+    "id": 1849
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "r = -0.8 shows a relationship.",
+    "code": "",
+    "options": [
+      "Weak positive",
+      "Strong negative",
+      "No relationship",
+      "Perfect positive"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Strong negative.",
+    "id": 1850
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "r\u00b2 is called the coefficient of .",
+    "code": "",
+    "options": [
+      "Variation",
+      "Determination",
+      "Skewness",
+      "Regression"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Determination.",
+    "id": 1851
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "CORRELATION",
+    "question": "A scatter diagram is used to correlation.",
+    "code": "",
+    "options": [
+      "Calculate exactly",
+      "Visualize",
+      "Remove",
+      "Square"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Visualize.",
+    "id": 1852
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "Regression is used to the value of one variable from another.",
+    "code": "",
+    "options": [
+      "Add",
+      "Remove",
+      "Predict",
+      "Divide"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Predict.",
+    "id": 1853
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "In regression, the variable being predicted is called variable.",
+    "code": "",
+    "options": [
+      "Independent",
+      "Dependent",
+      "Fixed",
+      "Simple"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Independent.",
+    "id": 1854
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "In regression, the variable used to predict is called variable.",
+    "code": "",
+    "options": [
+      "Dependent",
+      "Output",
+      "Result",
+      "Independent"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Dependent.",
+    "id": 1855
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "The regression line equation is:",
+    "code": "",
+    "options": [
+      "Y = a - bX",
+      "Y = a \u00d7 bX",
+      "Y = a + bX",
+      "Y = a / bX"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Y = a + bX.",
+    "id": 1856
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "In Y = a + bX, 'a' is the:",
+    "code": "",
+    "options": [
+      "Slope",
+      "Y-intercept",
+      "X-intercept",
+      "Mean of Y"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Y-intercept.",
+    "id": 1857
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "In Y = a + bX, 'b' is the:",
+    "code": "",
+    "options": [
+      "Y-intercept",
+      "Mean",
+      "Slope",
+      "Error"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Slope.",
+    "id": 1858
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "If b = 0, as X changes, Y:",
+    "code": "",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Does not change",
+      "Doubles"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Does not change.",
+    "id": 1859
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "The regression line always passes through the point:",
+    "code": "",
+    "options": [
+      "(0, 0)",
+      "(1, 1)",
+      "(X\u0304, \u0232)",
+      "(Max, Min)"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: (X\u0304, \u0232).",
+    "id": 1860
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "How many regression lines exist for two variables X and Y?",
+    "code": "",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 2.",
+    "id": 1861
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "When r = \u00b11, the two regression lines:",
+    "code": "",
+    "options": [
+      "Are perpendicular",
+      "Are parallel",
+      "Become the same line",
+      "Disappear"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Become the same line.",
+    "id": 1862
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "When r = 0, the two regression lines are:",
+    "code": "",
+    "options": [
+      "Same line",
+      "Parallel",
+      "Curved",
+      "Perpendicular to each other"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Perpendicular to each other.",
+    "id": 1863
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "Residual = ?",
+    "code": "",
+    "options": [
+      "Predicted - Actual",
+      "Actual - Predicted",
+      "Mean - Actual",
+      "Actual + Predicted"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Actual - Predicted.",
+    "id": 1864
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "If b > 0, it means as X increases, Y:",
+    "code": "",
+    "options": [
+      "Decreases",
+      "Stays same",
+      "Increases",
+      "Becomes zero"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Increases.",
+    "id": 1865
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "REGRESSION",
+    "question": "If b < 0, it means as X increases, Y:",
+    "code": "",
+    "options": [
+      "Increases",
+      "Decreases",
+      "Stays same",
+      "Doubles"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Decreases.",
+    "id": 1866
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "Linear regression assumes the relationship between variables is a:",
+    "code": "",
+    "options": [
+      "Curve",
+      "Circle",
+      "Straight line",
+      "Wave"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Straight line.",
+    "id": 1867
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "The least squares method finds the line that minimizes:",
+    "code": "",
+    "options": [
+      "Sum of actual values",
+      "Sum of squared errors (residuals)",
+      "Sum of means",
+      "Sum of X values"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Sum of squared errors (residuals).",
+    "id": 1868
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "In least squares, the sum of all residuals is always:",
+    "code": "",
+    "options": [
+      "1",
+      "Positive",
+      "0",
+      "Negative"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 0.",
+    "id": 1869
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "The formula for slope 'b' using least squares is:",
+    "code": "",
+    "options": [
+      "\u03a3XY / \u03a3X",
+      "(n\u03a3XY - \u03a3X\u03a3Y) / (n\u03a3X\u00b2 - (\u03a3X)\u00b2)",
+      "\u03a3Y / \u03a3X",
+      "n / \u03a3XY"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: (n\u03a3XY - \u03a3X\u03a3Y) / (n\u03a3X\u00b2 - (\u03a3X)\u00b2).",
+    "id": 1870
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "The formula for intercept 'a' is:",
+    "code": "",
+    "options": [
+      "\u03a3X / n",
+      "b - \u0232",
+      "\u0232 - bX\u0304",
+      "\u03a3Y - \u03a3X"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: \u0232 - bX\u0304.",
+    "id": 1871
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "If n=4, \u03a3X=8, then X\u0304 = ?",
+    "code": "",
+    "options": [
+      "32",
+      "4",
+      "2",
+      "0.5"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: 32.",
+    "id": 1872
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "Least squares is also called regression.",
+    "code": "",
+    "options": [
+      "Ordinary Least Squares (OLS)",
+      "Maximum Squares",
+      "Minimum Mean",
+      "Normal regression"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Ordinary Least Squares (OLS).",
+    "id": 1873
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "To find 'a' and 'b', we solve simultaneous equations.",
+    "code": "",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: 2.",
+    "id": 1874
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "First normal equation is:",
+    "code": "",
+    "options": [
+      "\u03a3Y = na + b\u03a3X",
+      "\u03a3X = na + b\u03a3Y",
+      "\u03a3XY = a + b\u03a3X",
+      "\u03a3n = a + b\u03a3XY"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: \u03a3Y = na + b\u03a3X.",
+    "id": 1875
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "Second normal equation is:",
+    "code": "",
+    "options": [
+      "\u03a3Y\u00b2 = a\u03a3X + b\u03a3Y",
+      "\u03a3XY = a\u03a3X + b\u03a3X\u00b2",
+      "\u03a3X = a\u03a3Y + b\u03a3XY",
+      "\u03a3Y = a\u03a3X + b\u03a3Y"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: \u03a3XY = a\u03a3X + b\u03a3X\u00b2.",
+    "id": 1876
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "Predicted value of Y is written as:",
+    "code": "",
+    "options": [
+      "Y",
+      "\u0176",
+      "\u0232",
+      "Y*"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: \u0176.",
+    "id": 1877
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "r\u00b2 = 1 means the regression line fits data:",
+    "code": "",
+    "options": [
+      "Poorly",
+      "Not at all",
+      "Perfectly",
+      "Moderately"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Perfectly.",
+    "id": 1878
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "r\u00b2 = 0 means the regression line fits data:",
+    "code": "",
+    "options": [
+      "Perfectly",
+      "Not at all",
+      "Well",
+      "Moderately"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Not at all.",
+    "id": 1879
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "LINEAR REGRESSION & LEAST SQUARES",
+    "question": "Goodness of fit in regression is measured by:",
+    "code": "",
+    "options": [
+      "Mean",
+      "r\u00b2 (coefficient of determination)",
+      "SD",
+      "Range"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: r\u00b2 (coefficient of determination).",
+    "id": 1880
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Both regression lines pass through the point .",
+    "code": "",
+    "options": [
+      "(0, 0)",
+      "(SD, Mean)",
+      "(X\u0304, \u0232)",
+      "(1, 1)"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: (X\u0304, \u0232).",
+    "id": 1881
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "The two regression coefficients byx and bxy have the sign as r.",
+    "code": "",
+    "options": [
+      "Opposite",
+      "Same",
+      "No relation",
+      "Always positive"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Same.",
+    "id": 1882
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "The product of the two regression coefficients = ?",
+    "code": "",
+    "options": [
+      "r",
+      "r\u00b2",
+      "1",
+      "0"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: r.",
+    "id": 1883
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "If byx = 0.6 and bxy = 0.4, then r\u00b2 = ?",
+    "code": "",
+    "options": [
+      "1",
+      "0.24",
+      "0.5",
+      "0.1"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 0.24.",
+    "id": 1884
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "The geometric mean of byx and bxy = ?",
+    "code": "",
+    "options": [
+      "r",
+      "r\u00b2",
+      "|r|",
+      "2r"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: r.",
+    "id": 1885
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Both regression coefficients cannot have signs.",
+    "code": "",
+    "options": [
+      "Same",
+      "Zero",
+      "Positive",
+      "Opposite"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Opposite.",
+    "id": 1886
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Regression coefficient byx tells us the change in for 1 unit change in X.",
+    "code": "",
+    "options": [
+      "X",
+      "Y",
+      "Mean",
+      "SD"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Y.",
+    "id": 1887
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "When r is close to 0, the two regression lines are nearly:",
+    "code": "",
+    "options": [
+      "Same",
+      "Curved",
+      "Perpendicular",
+      "Parallel"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Perpendicular.",
+    "id": 1888
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "When |r| is close to 1, the two regression lines are nearly:",
+    "code": "",
+    "options": [
+      "Perpendicular",
+      "Coincident (same)",
+      "Horizontal",
+      "Vertical"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Coincident (same).",
+    "id": 1889
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Regression is different from correlation because regression shows:",
+    "code": "",
+    "options": [
+      "Only direction",
+      "Strength only",
+      "Prediction / cause and effect",
+      "Association only"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Prediction / cause and effect.",
+    "id": 1890
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Predicting inside the observed data range is called:",
+    "code": "",
+    "options": [
+      "Extrapolation",
+      "Interpolation",
+      "Correlation",
+      "Regression"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Interpolation.",
+    "id": 1891
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Predicting outside the observed data range is called:",
+    "code": "",
+    "options": [
+      "Interpolation",
+      "Regression",
+      "Extrapolation",
+      "Correlation"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Extrapolation.",
+    "id": 1892
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "r\u00b2 always lies between:",
+    "code": "",
+    "options": [
+      "-1 and 1",
+      "0 and 1",
+      "0 and 100",
+      "-\u221e and \u221e"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 0 and 1.",
+    "id": 1893
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "If byx = 1.5, for every 1 unit increase in X, Y increases by:",
+    "code": "",
+    "options": [
+      "0.15",
+      "15",
+      "1.5",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 1.5.",
+    "id": 1894
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Multiple regression uses independent variables.",
+    "code": "",
+    "options": [
+      "Only 1",
+      "0",
+      "More than 1",
+      "Exactly 2"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: More than 1.",
+    "id": 1895
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Simple regression uses independent variable.",
+    "code": "",
+    "options": [
+      "2",
+      "3",
+      "0",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: 1.",
+    "id": 1896
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "Regression is more reliable when sample size n is:",
+    "code": "",
+    "options": [
+      "Very small",
+      "Large",
+      "Equal to 1",
+      "Zero"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Large.",
+    "id": 1897
+  },
+  {
+    "subject": "Computational Stats",
+    "sectionId": 9,
+    "sectionName": "PROPERTIES OF REGRESSION",
+    "question": "In regression, if all residuals = 0, then r\u00b2 = ?",
+    "code": "",
+    "options": [
+      "0",
+      "0.5",
+      "-1",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: -1.",
+    "id": 1898
   }
 ];
 

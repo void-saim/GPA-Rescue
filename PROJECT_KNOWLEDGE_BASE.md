@@ -13,8 +13,8 @@
 - **Live Deployment**: Hosted on Vercel / GitHub Pages (auto-deploys from `main` branch).
 - **Primary Subjects**:
   1. **Generative AI** (**1,098 MCQs**)
-  2. **Computational Stats** (**650 MCQs**)
-  - **Total Question Bank**: **1,748 MCQs**
+  2. **Computational Stats** (**800 MCQs**)
+  - **Total Question Bank**: **1,898 MCQs**
 - **Architecture**: Plain Vanilla HTML5, CSS3 (Glassmorphism Dark UI), Modern JavaScript (ES6 Modules/Classes), zero external framework dependencies for runtime speed.
 - **Data Persistence**: 100% Offline-First Local JS Dataset (`js/mcqs.js`) with zero cloud dependencies.
 
