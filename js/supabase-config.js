@@ -1,5 +1,5 @@
 /**
- * Universal Quiz App - Local Data Persistence Handler (Supabase Disabled)
+ * Universal Quiz App - Local Data Persistence Handler (Offline-First)
  */
 
 class QuizDataManager {
@@ -39,7 +39,7 @@ class QuizDataManager {
     return Array.from(subjectsSet);
   }
 
-  // Fetch questions for a subject directly from bundled mcqsData & LocalStorage
+  // Fetch questions for a subject directly from bundled mcqsData & LocalStorage without duplication
   async getQuestions(subject = 'All') {
     let questions = [];
 
@@ -48,17 +48,26 @@ class QuizDataManager {
       questions = mcqsData.map(q => ({ ...q }));
     }
 
-    // 2. Load LocalStorage custom questions if any
+    // 2. Load LocalStorage custom questions if any, avoiding duplicate questions
     try {
       const localCustom = JSON.parse(localStorage.getItem('universal_mcqs') || '[]');
-      questions = [...questions, ...localCustom];
+      const existingTexts = new Set(questions.map(q => (q.question || '').trim().toLowerCase()));
+      
+      localCustom.forEach(q => {
+        const qText = (q.question || '').trim().toLowerCase();
+        if (qText && !existingTexts.has(qText)) {
+          existingTexts.add(qText);
+          questions.push(q);
+        }
+      });
     } catch (e) {
       console.warn('Error loading local custom questions:', e);
     }
 
-    // 3. Filter by subject if specified
+    // 3. Filter strictly by subject
     if (subject && subject !== 'All') {
-      questions = questions.filter(q => (q.subject || '').toLowerCase() === subject.toLowerCase());
+      const targetSubj = subject.toLowerCase().trim();
+      questions = questions.filter(q => (q.subject || '').toLowerCase().trim() === targetSubj);
     }
 
     // Ensure IDs are unique and sequential
