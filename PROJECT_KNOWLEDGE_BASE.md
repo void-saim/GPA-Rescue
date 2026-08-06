@@ -11,7 +11,10 @@
 - **Folder Path**: `/home/saim/Desktop/cpp_quiz_app/`
 - **GitHub Repository**: `https://github.com/void-saim/GPA-Rescue.git`
 - **Live Deployment**: Hosted on Vercel / GitHub Pages (auto-deploys from `main` branch).
-- **Primary Subject**: **Generative AI** (**1,098 MCQs total**)
+- **Primary Subjects**:
+  1. **Generative AI** (**1,098 MCQs**)
+  2. **Computational Stats** (**500 MCQs**)
+  - **Total Question Bank**: **1,598 MCQs**
 - **Architecture**: Plain Vanilla HTML5, CSS3 (Glassmorphism Dark UI), Modern JavaScript (ES6 Modules/Classes), zero external framework dependencies for runtime speed.
 - **Data Persistence**: Offline-First Local Storage (`js/mcqs.js`) paired with optional Supabase Cloud Sync (`js/supabase-config.js`).
 
@@ -132,6 +135,7 @@ EXPLANATION: Computer Vision analyzes visual content.
 | **Direct JS Exporter** | Added `💾 Export mcqs.js Directly` button in admin panel and standalone converter for 0ms file creation. |
 | **Fix "Loading subjects..." Freeze** | Fixed `ReferenceError: RAW_KEY is not defined` in `js/supabase-config.js` top-level variables. |
 | **Git Deployment Sync** | Automated staging (`git add`), committing (`git commit`), and pushing (`git push origin main`) to update live production on Vercel. |
+| **Computational Stats Subject Ingestion** | Ingested and parsed 500 Computational Stats MCQs across 7 topic sections, merging with Generative AI for a total of 1,598 MCQs in `js/mcqs.js`. |
 | **Exclusive Generative AI Mode** | Filtered dataset to exclusively serve Generative AI and default to it across all app fallbacks. |
 
 ---

@@ -231,10 +231,10 @@ const mcqsData = [
     "sectionName": "General Knowledge",
     "question": "A robot recognizes a traffic sign before deciding whether to stop. Which sequence best describes the intelligent process?",
     "options": [
-      "Action → Vision → Reasoning",
-      "Vision → Reasoning → Action",
-      "Planning → Learning → Vision",
-      "Search → Vision → NLP"
+      "Action \u2192 Vision \u2192 Reasoning",
+      "Vision \u2192 Reasoning \u2192 Action",
+      "Planning \u2192 Learning \u2192 Vision",
+      "Search \u2192 Vision \u2192 NLP"
     ],
     "answer": 1,
     "explanation": ""
@@ -1341,10 +1341,10 @@ const mcqsData = [
     "sectionName": "General Knowledge",
     "question": "A self-driving vehicle identifies road signs before deciding whether to stop or continue. Which sequence correctly represents the AI process?",
     "options": [
-      "Planning → Vision",
-      "Vision → Reasoning → Action",
-      "Learning → Search",
-      "Robotics → NLP"
+      "Planning \u2192 Vision",
+      "Vision \u2192 Reasoning \u2192 Action",
+      "Learning \u2192 Search",
+      "Robotics \u2192 NLP"
     ],
     "answer": 1,
     "explanation": ""
@@ -2766,10 +2766,10 @@ const mcqsData = [
     "sectionName": "General Knowledge",
     "question": "Which comparison correctly matches the model with its primary objective?",
     "options": [
-      "Generative → Predict Labels",
-      "Discriminative → Create Stories",
-      "Generative → Create New Data",
-      "Discriminative → Generate Images"
+      "Generative \u2192 Predict Labels",
+      "Discriminative \u2192 Create Stories",
+      "Generative \u2192 Create New Data",
+      "Discriminative \u2192 Generate Images"
     ],
     "answer": 2,
     "explanation": ""
@@ -2809,7 +2809,7 @@ const mcqsData = [
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
-    "question": "A design company uses DALL·E to generate logo concepts from text descriptions. Which output type is being created?",
+    "question": "A design company uses DALL\u00b7E to generate logo concepts from text descriptions. Which output type is being created?",
     "options": [
       "Code",
       "Image",
@@ -2949,7 +2949,7 @@ const mcqsData = [
       "Midjourney",
       "GitHub Copilot",
       "ElevenLabs",
-      "DALL·E"
+      "DALL\u00b7E"
     ],
     "answer": 1,
     "explanation": ""
@@ -5121,10 +5121,10 @@ const mcqsData = [
     "sectionName": "Large Language Models",
     "question": "A researcher wants students to understand the conceptual workflow of an LLM. Which sequence is correct?",
     "options": [
-      "Prompt → Tokenization → Model Computation → Next-token Prediction → Repeated Generation",
-      "Prompt → Training → Deployment → Tokenization",
-      "Data Cleaning → Prompt → Parameter Removal",
-      "Output → Prompt → Training"
+      "Prompt \u2192 Tokenization \u2192 Model Computation \u2192 Next-token Prediction \u2192 Repeated Generation",
+      "Prompt \u2192 Training \u2192 Deployment \u2192 Tokenization",
+      "Data Cleaning \u2192 Prompt \u2192 Parameter Removal",
+      "Output \u2192 Prompt \u2192 Training"
     ],
     "answer": 0,
     "explanation": ""
@@ -5361,10 +5361,10 @@ const mcqsData = [
     "sectionName": "Large Language Models",
     "question": "Which sequence correctly represents the conceptual processing pipeline of an LLM?",
     "options": [
-      "Prompt → Tokens → Model → Output",
-      "Output → Prompt → Tokens",
-      "Model → Prompt → Output",
-      "Parameters → Output → Prompt"
+      "Prompt \u2192 Tokens \u2192 Model \u2192 Output",
+      "Output \u2192 Prompt \u2192 Tokens",
+      "Model \u2192 Prompt \u2192 Output",
+      "Parameters \u2192 Output \u2192 Prompt"
     ],
     "answer": 0,
     "explanation": ""
@@ -11961,10 +11961,10 @@ const mcqsData = [
     "sectionName": "Prompt Engineering",
     "question": "A student creates an AI-generated design, evaluates readability, improves the prompt, and generates a better version before submitting it. Which overall workflow from the lecture is being followed?",
     "options": [
-      "Prompt → Output → Check → Improve Prompt → New Output",
-      "Generate → Submit → Finish",
-      "Research → Print → Delete",
-      "Prompt → Download → Submit"
+      "Prompt \u2192 Output \u2192 Check \u2192 Improve Prompt \u2192 New Output",
+      "Generate \u2192 Submit \u2192 Finish",
+      "Research \u2192 Print \u2192 Delete",
+      "Prompt \u2192 Download \u2192 Submit"
     ],
     "answer": 0,
     "explanation": ""
@@ -16468,9 +16468,7505 @@ const mcqsData = [
     ],
     "answer": 0,
     "explanation": ""
+  },
+  {
+    "id": 1099,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A bag contains 6 red balls and 7 blue balls. If one ball is drawn at random, the probability that it is red is:",
+    "options": [
+      "6/13",
+      "13/6",
+      "7/13",
+      "6/7"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1100,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Mariam shuffles a standard 52-card deck at a game night and draws one card at random. The probability that the card is a red card is:",
+    "options": [
+      "29/52",
+      "1/2",
+      "5/13",
+      "15/26"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1101,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A bag contains 4 red balls and 5 blue balls. If one ball is drawn at random, the probability that it is red is:",
+    "options": [
+      "5/9",
+      "4/9",
+      "9/4",
+      "4/5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1102,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Sana's drawer has 7 blue socks and 5 black socks mixed together. If one item is picked at random in the dark, what is the probability it is a blue sock?",
+    "options": [
+      "7/12",
+      "7/5",
+      "5/12",
+      "12/7"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1103,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.35 and P(B) = 0.57. Then P(A \u2229 B) equals:",
+    "options": [
+      "0.614",
+      "0.92",
+      "0.7205",
+      "0.1995"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1104,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.41 and P(B) = 0.57. Then P(A \u2229 B) equals:",
+    "options": [
+      "0.7463",
+      "0.98",
+      "0.7193",
+      "0.2337"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1105,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are mutually exclusive with P(A) = 0.25 and P(B) = 0.29. Then P(A \u222a B) equals:",
+    "options": [
+      "-0.04",
+      "0.54",
+      "0.072",
+      "0.64"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1106,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If P(A) = 0.3, then P(A\u2032) (the complement of A) equals:",
+    "options": [
+      "0.3",
+      "0.7",
+      "0.15",
+      "1.3"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1107,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 6 members is to be selected from a group of 9 people. In how many ways can this be done?",
+    "options": [
+      "84",
+      "126",
+      "720",
+      "54"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1108,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A bag contains 3 red balls and 2 blue balls. If one ball is drawn at random, the probability that it is red is:",
+    "options": [
+      "5/3",
+      "2/5",
+      "3/5",
+      "3/2"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1109,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 5 members is to be selected from a group of 8 people. In how many ways can this be done?",
+    "options": [
+      "40",
+      "70",
+      "120",
+      "56"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1110,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.35 and P(B) = 0.37. Then P(A \u2229 B) equals:",
+    "options": [
+      "0.72",
+      "0.1295",
+      "0.5905",
+      "0.9459"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1111,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 5 members is to be selected from a group of 9 people. In how many ways can this be done?",
+    "options": [
+      "126",
+      "120",
+      "45",
+      "131"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1112,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Waleed shuffles a standard 52-card deck at a game night and draws one card at random. The probability that the card is a number card (2 through 10) is:",
+    "options": [
+      "4/13",
+      "9/13",
+      "10/13",
+      "15/26"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1113,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.37 and P(B) = 0.41. Then P(A \u2229 B) equals:",
+    "options": [
+      "0.78",
+      "0.6283",
+      "0.1517",
+      "0.9024"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1114,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Noor, the class coordinator, must pick 4 students from 14 volunteers to represent the class in a debate competition. In how many ways can this team be formed?",
+    "options": [
+      "1001",
+      "56",
+      "364",
+      "715"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1115,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.5 and P(B) = 0.56. Then P(A \u2229 B) equals:",
+    "options": [
+      "0.78",
+      "1.06",
+      "0.8929",
+      "0.28"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1116,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A single card is drawn from a well-shuffled standard 52-card deck. The probability that it is a jack is:",
+    "options": [
+      "1/52",
+      "1/13",
+      "4/13",
+      "1/4"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1117,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If P(A) = 0.56, then P(A\u2032) (the complement of A) equals:",
+    "options": [
+      "1.56",
+      "0.44",
+      "0.28",
+      "0.56"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1118,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A bag contains 5 red balls and 3 blue balls. If one ball is drawn at random, the probability that it is red is:",
+    "options": [
+      "5/8",
+      "3/8",
+      "5/3",
+      "8/5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1119,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If P(A) = 0.37, P(B) = 0.44, and P(A \u2229 B) = 0.19, then P(A \u222a B) equals:",
+    "options": [
+      "0.81",
+      "0.12",
+      "0.62",
+      "1.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1120,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A bag contains 4 red balls and 7 blue balls. If one ball is drawn at random, the probability that it is red is:",
+    "options": [
+      "11/4",
+      "7/11",
+      "4/11",
+      "4/7"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1121,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are mutually exclusive with P(A) = 0.21 and P(B) = 0.32. Then P(A \u222a B) equals:",
+    "options": [
+      "0.63",
+      "0.53",
+      "0.067",
+      "-0.11"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1122,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Talha is playing a board game and rolls two fair dice to move a token forward. What is the probability that the two dice show a sum of 9?",
+    "options": [
+      "1/12",
+      "2/9",
+      "1/9",
+      "1/6"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1123,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.38 and P(B) = 0.46. Then P(A \u2229 B) equals:",
+    "options": [
+      "0.6652",
+      "0.84",
+      "0.1748",
+      "0.8261"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1124,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "At a busy call center, Iqra finds a customer orders cheesecake with probability 0.3 and orders brownies with probability 0.25, but never orders both. What is the probability a customer orders cheesecake or brownies?",
+    "options": [
+      "0.45",
+      "0.075",
+      "0.05",
+      "0.55"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1125,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A single card is drawn from a well-shuffled standard 52-card deck. The probability that it is a spade is:",
+    "options": [
+      "1/13",
+      "1/2",
+      "1/4",
+      "4/52 and 1/13 but not 1/4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1126,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If 2 fair dice are rolled together, the total number of outcomes in the sample space is:",
+    "options": [
+      "12",
+      "216",
+      "35",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1127,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A single card is drawn from a well-shuffled standard 52-card deck. The probability that it is a diamond is:",
+    "options": [
+      "4/52 and 1/13 but not 1/4",
+      "1/2",
+      "1/4",
+      "1/13"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1128,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If 2 fair coins are tossed simultaneously, the total number of outcomes in the sample space is:",
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1129,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A bag contains 3 red balls and 7 blue balls. If one ball is drawn at random, the probability that it is red is:",
+    "options": [
+      "7/10",
+      "3/7",
+      "3/10",
+      "10/3"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1130,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.67 and P(B) = 0.41. Then P(A \u2229 B) equals:",
+    "options": [
+      "1.08",
+      "1.6341",
+      "0.8053",
+      "0.2747"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1131,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If P(A) = 0.44, P(B) = 0.46, and P(A \u2229 B) = 0.38, then P(A \u222a B) equals:",
+    "options": [
+      "1.28",
+      "0.52",
+      "0.36",
+      "0.9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1132,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If P(A) = 0.31, P(B) = 0.48, and P(A \u2229 B) = 0.26, then P(A \u222a B) equals:",
+    "options": [
+      "0.79",
+      "0.09",
+      "0.53",
+      "1.05"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1133,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If two fair dice are rolled, the probability that the sum of the numbers shown is 6 is:",
+    "options": [
+      "5/6",
+      "5/36",
+      "1/9",
+      "1/6"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1134,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A single card is drawn from a well-shuffled standard 52-card deck. The probability that it is a ace is:",
+    "options": [
+      "1/52",
+      "4/13",
+      "1/4",
+      "1/13"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1135,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 5 members is to be selected from a group of 11 people. In how many ways can this be done?",
+    "options": [
+      "330",
+      "55",
+      "120",
+      "462"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1136,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.4 and P(B) = 0.47. Then P(A \u2229 B) equals:",
+    "options": [
+      "0.8511",
+      "0.188",
+      "0.682",
+      "0.87"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1137,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are mutually exclusive with P(A) = 0.25 and P(B) = 0.37. Then P(A \u222a B) equals:",
+    "options": [
+      "0.72",
+      "0.62",
+      "-0.12",
+      "0.092"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1138,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "To decide who bats first, Kamran tosses 5 fair coins simultaneously. How many outcomes are there in the sample space?",
+    "options": [
+      "32",
+      "30",
+      "36",
+      "64"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1139,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are mutually exclusive with P(A) = 0.31 and P(B) = 0.34. Then P(A \u222a B) equals:",
+    "options": [
+      "0.65",
+      "-0.03",
+      "0.105",
+      "0.75"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1140,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.56 and P(B) = 0.39. Then P(A \u2229 B) equals:",
+    "options": [
+      "0.7316",
+      "0.2184",
+      "1.4359",
+      "0.95"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1141,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If P(A) = 0.34, then P(A\u2032) (the complement of A) equals:",
+    "options": [
+      "1.34",
+      "0.66",
+      "0.17",
+      "0.34"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1142,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A single card is drawn from a well-shuffled standard 52-card deck. The probability that it is a queen is:",
+    "options": [
+      "4/13",
+      "1/13",
+      "1/52",
+      "1/4"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1143,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A single card is drawn from a well-shuffled standard 52-card deck. The probability that it is a club is:",
+    "options": [
+      "4/52 and 1/13 but not 1/4",
+      "1/13",
+      "1/2",
+      "1/4"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1144,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "In Faisal's factory, Machine A runs without breakdown on a given day with probability 0.9, and Machine B (independently) runs with probability 0.85. What is the probability that both machines run on the same day?",
+    "options": [
+      "0.75",
+      "0.765",
+      "0.875",
+      "1.75"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1145,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 3 members is to be selected from a group of 8 people. In how many ways can this be done?",
+    "options": [
+      "24",
+      "6",
+      "56",
+      "28"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1146,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If two fair dice are rolled, the probability that the sum of the numbers shown is 4 is:",
+    "options": [
+      "1/2",
+      "1/9",
+      "1/18",
+      "1/12"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1147,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 5 members is to be selected from a group of 12 people. In how many ways can this be done?",
+    "options": [
+      "60",
+      "120",
+      "495",
+      "792"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1148,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.68 and P(B) = 0.57. Then P(A \u2229 B) equals:",
+    "options": [
+      "1.193",
+      "1.25",
+      "0.8624",
+      "0.3876"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1149,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If two fair dice are rolled, the probability that the sum of the numbers shown is 11 is:",
+    "options": [
+      "1/18",
+      "1/12",
+      "1/3",
+      "1/36"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1150,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If 4 fair coins are tossed simultaneously, the total number of outcomes in the sample space is:",
+    "options": [
+      "17",
+      "13",
+      "16",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1151,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Ayesha, the class coordinator, must pick 5 students from 9 volunteers to represent the class in a debate competition. In how many ways can this team be formed?",
+    "options": [
+      "136",
+      "126",
+      "45",
+      "56"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1152,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 4 members is to be selected from a group of 12 people. In how many ways can this be done?",
+    "options": [
+      "24",
+      "220",
+      "48",
+      "495"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1153,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "To decide who bats first, Junaid tosses 3 fair coins simultaneously. How many outcomes are there in the sample space?",
+    "options": [
+      "6",
+      "16",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1154,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If 3 fair dice are rolled together, the total number of outcomes in the sample space is:",
+    "options": [
+      "216",
+      "215",
+      "1296",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1155,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 3 members is to be selected from a group of 15 people. In how many ways can this be done?",
+    "options": [
+      "105",
+      "6",
+      "45",
+      "455"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1156,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Amna shuffles a standard 52-card deck at a game night and draws one card at random. The probability that the card is a face card (Jack, Queen, or King) is:",
+    "options": [
+      "4/13",
+      "3/26",
+      "3/13",
+      "10/13"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1157,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Adeel's drawer has 9 toffees and 6 chocolates mixed together. If one item is picked at random in the dark, what is the probability it is a toffee?",
+    "options": [
+      "5/3",
+      "2/5",
+      "3/2",
+      "3/5"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1158,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Laiba, the class coordinator, must pick 3 students from 10 volunteers to represent the class in a debate competition. In how many ways can this team be formed?",
+    "options": [
+      "30",
+      "120",
+      "45",
+      "84"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1159,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If 3 fair coins are tossed simultaneously, the total number of outcomes in the sample space is:",
+    "options": [
+      "4",
+      "9",
+      "6",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1160,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 6 members is to be selected from a group of 11 people. In how many ways can this be done?",
+    "options": [
+      "720",
+      "462",
+      "467",
+      "66"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1161,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are independent with P(A) = 0.5 and P(B) = 0.5. Then P(A \u2229 B) equals:",
+    "options": [
+      "1.0",
+      "0.75",
+      "-0.49",
+      "0.25"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1162,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 3 members is to be selected from a group of 11 people. In how many ways can this be done?",
+    "options": [
+      "165",
+      "6",
+      "55",
+      "33"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1163,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are mutually exclusive with P(A) = 0.31 and P(B) = 0.29. Then P(A \u222a B) equals:",
+    "options": [
+      "0.7",
+      "0.09",
+      "0.6",
+      "0.02"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1164,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A single card is drawn from a well-shuffled standard 52-card deck. The probability that it is a king is:",
+    "options": [
+      "1/52",
+      "1/4",
+      "4/13",
+      "1/13"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1165,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "If P(A) = 0.45, then P(A\u2032) (the complement of A) equals:",
+    "options": [
+      "0.45",
+      "0.55",
+      "1.45",
+      "0.23"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1166,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are mutually exclusive with P(A) = 0.44 and P(B) = 0.25. Then P(A \u222a B) equals:",
+    "options": [
+      "0.11",
+      "0.69",
+      "0.19",
+      "0.79"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1167,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Omar shuffles a standard 52-card deck at a game night and draws one card at random. The probability that the card is a black ace is:",
+    "options": [
+      "3/26",
+      "25/26",
+      "1/52",
+      "1/26"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1168,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A bag contains 5 red balls and 7 blue balls. If one ball is drawn at random, the probability that it is red is:",
+    "options": [
+      "5/12",
+      "7/12",
+      "5/7",
+      "12/5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1169,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A committee of 4 members is to be selected from a group of 11 people. In how many ways can this be done?",
+    "options": [
+      "165",
+      "44",
+      "24",
+      "330"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1170,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are mutually exclusive with P(A) = 0.31 and P(B) = 0.38. Then P(A \u222a B) equals:",
+    "options": [
+      "0.69",
+      "0.79",
+      "-0.07",
+      "0.118"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1171,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Imran is playing a board game and rolls two fair dice to move a token forward. What is the probability that the two dice show a sum of 8?",
+    "options": [
+      "1/4",
+      "7/36",
+      "5/36",
+      "1/9"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1172,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Sobia is playing a board game and rolls two fair dice to move a token forward. What is the probability that the two dice show a sum of 7?",
+    "options": [
+      "5/18",
+      "5/36",
+      "2/9",
+      "1/6"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1173,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "A single card is drawn from a well-shuffled standard 52-card deck. The probability that it is a heart is:",
+    "options": [
+      "1/4",
+      "1/13",
+      "4/52 and 1/13 but not 1/4",
+      "1/2"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1174,
+    "subject": "Computational Stats",
+    "sectionId": 1,
+    "sectionName": "Probability Fundamentals & Counting",
+    "question": "Events A and B are mutually exclusive with P(A) = 0.55 and P(B) = 0.29. Then P(A \u222a B) equals:",
+    "options": [
+      "0.26",
+      "0.84",
+      "0.94",
+      "0.16"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1175,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Danish manages a supply box with 6 working sensors and 8 faulty sensors. Two sensors are picked one after another WITHOUT replacement for testing. What is the probability that both are working sensors?",
+    "options": [
+      "3/7",
+      "9/49",
+      "4/13",
+      "15/91"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1176,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.3 and P(B\\|A) = 0.41, then P(A \u2229 B) equals:",
+    "options": [
+      "0.71",
+      "0.123",
+      "1.3667",
+      "0.7317"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1177,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A \u2229 B) = 0.38 and P(B) = 0.64, then P(A\\|B) equals:",
+    "options": [
+      "1.6842",
+      "0.5938",
+      "0.2432",
+      "1.02"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1178,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "At a delivery courier hub, Fatima notes that the probability a customer is a first-time visitor is 0.55. Given that a customer is a first-time visitor, the probability they make a purchase is 0.3. What is the probability that a customer is a first-time visitor AND makes a purchase?",
+    "options": [
+      "0.165",
+      "0.85",
+      "0.25",
+      "0.5455"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1179,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.33 and P(B\\|A) = 0.22, then P(A \u2229 B) equals:",
+    "options": [
+      "0.0726",
+      "0.6667",
+      "0.55",
+      "1.5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1180,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "At a neighborhood clinic, Bilal notes that the probability a customer is a first-time visitor is 0.4. Given that a customer is a first-time visitor, the probability they make a purchase is 0.6. What is the probability that a customer is a first-time visitor AND makes a purchase?",
+    "options": [
+      "0.24",
+      "1.0",
+      "1.5",
+      "-0.2"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1181,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 7 red and 5 blue balls. Two balls are drawn one after another WITH replacement. The probability that both are red is:",
+    "options": [
+      "49/144",
+      "49/12",
+      "7/22",
+      "7/12"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1182,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.55 and P(B\\|A) = 0.63, then P(A \u2229 B) equals:",
+    "options": [
+      "0.3465",
+      "1.1455",
+      "1.18",
+      "0.873"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1183,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 8 red and 3 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "28/55",
+      "64/121",
+      "56/121",
+      "8/11"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1184,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Omar runs a clinic with two branches. Branch 1 sees 40% of patients and Branch 2 sees 60%. The recovery rate at Branch 1 is 0.2 and at Branch 2 is 0.35. Using the law of total probability, what is the overall recovery probability for a random patient?",
+    "options": [
+      "0.55",
+      "0.275",
+      "0.29",
+      "0.26"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1185,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.52 and P(B\\|A) = 0.34, then P(A \u2229 B) equals:",
+    "options": [
+      "0.1768",
+      "0.6538",
+      "0.86",
+      "1.5294"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1186,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 7 red and 6 blue balls. Two balls are drawn one after another WITH replacement. The probability that both are red is:",
+    "options": [
+      "49/13",
+      "7/26",
+      "49/169",
+      "7/13"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1187,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A diagnostic test has sensitivity 92% and specificity 98%. If 3.1% of the population has the disease, the probability that a randomly chosen person tests positive is approximately:",
+    "options": [
+      "0.0285",
+      "0.0679",
+      "0.0194",
+      "0.0479"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1188,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.58 and P(B\\|A) = 0.46, then P(A \u2229 B) equals:",
+    "options": [
+      "0.2668",
+      "0.7931",
+      "1.2609",
+      "1.04"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1189,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 6 red and 6 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "5/22",
+      "1/2",
+      "5/24",
+      "1/4"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1190,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Imran tracks that 33% of all customers at a bank branch both browse the sale rack AND buy something, while 55% of all customers buy something. Given that a customer buys something, what is the probability they also browsed the sale rack?",
+    "options": [
+      "0.1815",
+      "1.6667",
+      "0.22",
+      "0.6"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1191,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "At a software startup, Sadia notes that the probability a customer is a first-time visitor is 0.45. Given that a customer is a first-time visitor, the probability they make a purchase is 0.5. What is the probability that a customer is a first-time visitor AND makes a purchase?",
+    "options": [
+      "-0.05",
+      "0.95",
+      "1.1111",
+      "0.225"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1192,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 7 red and 4 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "21/55",
+      "49/121",
+      "7/11",
+      "42/121"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1193,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A sample space is partitioned into B\u2081 and B\u2082 with P(B\u2081) = 0.29 and P(B\u2082) = 0.71. If P(A\\|B\u2081) = 0.12 and P(A\\|B\u2082) = 0.31, then by the law of total probability, P(A) equals:",
+    "options": [
+      "0.2549",
+      "0.43",
+      "0.215",
+      "0.3049"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1194,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A sample space is partitioned into B\u2081 and B\u2082 with P(B\u2081) = 0.3 and P(B\u2082) = 0.7. If P(A\\|B\u2081) = 0.2 and P(A\\|B\u2082) = 0.28, then by the law of total probability, P(A) equals:",
+    "options": [
+      "0.306",
+      "0.48",
+      "0.256",
+      "0.24"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1195,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Waleed runs a clinic with two branches. Branch 1 sees 30% of patients and Branch 2 sees 70%. The recovery rate at Branch 1 is 0.15 and at Branch 2 is 0.25. Using the law of total probability, what is the overall recovery probability for a random patient?",
+    "options": [
+      "0.4",
+      "0.18",
+      "0.22",
+      "0.2"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1196,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 8 red and 6 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "4/13",
+      "2/7",
+      "4/7",
+      "16/49"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1197,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.46 and P(B\\|A) = 0.29, then P(A \u2229 B) equals:",
+    "options": [
+      "0.75",
+      "0.6304",
+      "1.5862",
+      "0.1334"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1198,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 7 red and 4 blue balls. Two balls are drawn one after another WITH replacement. The probability that both are red is:",
+    "options": [
+      "49/11",
+      "7/11",
+      "21/55",
+      "49/121"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1199,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 7 red and 6 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "7/26",
+      "49/169",
+      "42/169",
+      "7/13"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1200,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "At a city hospital, Hassan notes that the probability a customer is a first-time visitor is 0.6. Given that a customer is a first-time visitor, the probability they make a purchase is 0.35. What is the probability that a customer is a first-time visitor AND makes a purchase?",
+    "options": [
+      "0.5833",
+      "0.21",
+      "0.95",
+      "0.25"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1201,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 6 red and 7 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "36/169",
+      "30/169",
+      "5/26",
+      "6/13"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1202,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 8 red and 4 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "7/18",
+      "4/9",
+      "2/3",
+      "14/33"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1203,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.4 and P(B\\|A) = 0.53, then P(A \u2229 B) equals:",
+    "options": [
+      "1.325",
+      "0.93",
+      "0.212",
+      "0.7547"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1204,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A sample space is partitioned into B\u2081 and B\u2082 with P(B\u2081) = 0.21 and P(B\u2082) = 0.79. If P(A\\|B\u2081) = 0.26 and P(A\\|B\u2082) = 0.33, then by the law of total probability, P(A) equals:",
+    "options": [
+      "0.295",
+      "0.59",
+      "0.3653",
+      "0.3153"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1205,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A \u2229 B) = 0.16 and P(B) = 0.53, then P(A\\|B) equals:",
+    "options": [
+      "0.3019",
+      "0.69",
+      "0.0848",
+      "3.3125"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1206,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A sample space is partitioned into B\u2081 and B\u2082 with P(B\u2081) = 0.24 and P(B\u2082) = 0.76. If P(A\\|B\u2081) = 0.16 and P(A\\|B\u2082) = 0.21, then by the law of total probability, P(A) equals:",
+    "options": [
+      "0.248",
+      "0.185",
+      "0.198",
+      "0.37"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1207,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 5 red and 4 blue balls. Two balls are drawn one after another WITH replacement. The probability that both are red is:",
+    "options": [
+      "5/18",
+      "5/9",
+      "25/9",
+      "25/81"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1208,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.66 and P(B\\|A) = 0.38, then P(A \u2229 B) equals:",
+    "options": [
+      "1.04",
+      "0.2508",
+      "0.5758",
+      "1.7368"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1209,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Junaid draws two raffle tickets one after another WITH replacement from a box holding 8 winning tickets and 5 non-winning tickets. What is the probability that both draws are winning tickets?",
+    "options": [
+      "64/169",
+      "14/39",
+      "25/169",
+      "8/13"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1210,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A sample space is partitioned into B\u2081 and B\u2082 with P(B\u2081) = 0.21 and P(B\u2082) = 0.79. If P(A\\|B\u2081) = 0.14 and P(A\\|B\u2082) = 0.2, then by the law of total probability, P(A) equals:",
+    "options": [
+      "0.17",
+      "0.2374",
+      "0.34",
+      "0.1874"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1211,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Three machines A, B, and C produce 22%, 37%, and 41% of a factory\\'s output with defect rates 2.7%, 5.2%, and 5.1% respectively. The overall probability that a randomly chosen item is defective is approximately:",
+    "options": [
+      "0.0691",
+      "0.052",
+      "0.0433",
+      "0.0461"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1212,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A diagnostic test has sensitivity 92% and specificity 94%. If 3.9% of the population has the disease, the probability that a randomly chosen person tests positive is approximately:",
+    "options": [
+      "0.0359",
+      "0.1135",
+      "0.0935",
+      "0.0577"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1213,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 4 red and 7 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "6/55",
+      "12/121",
+      "16/121",
+      "4/11"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1214,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Talha draws two raffle tickets one after another WITH replacement from a box holding 7 winning tickets and 6 non-winning tickets. What is the probability that both draws are winning tickets?",
+    "options": [
+      "49/169",
+      "7/13",
+      "7/26",
+      "36/169"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1215,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 5 red and 4 blue balls. Two balls are drawn one after another WITHOUT replacement. The probability that both are red is:",
+    "options": [
+      "25/81",
+      "5/18",
+      "20/81",
+      "5/9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1216,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Three machines A, B, and C produce 26%, 42%, and 32% of a factory\\'s output with defect rates 1.4%, 1.8%, and 2.9% respectively. The overall probability that a randomly chosen item is defective is approximately:",
+    "options": [
+      "0.0307",
+      "0.0205",
+      "0.029",
+      "0.0203"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1217,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.47 and P(B\\|A) = 0.58, then P(A \u2229 B) equals:",
+    "options": [
+      "0.2726",
+      "0.8103",
+      "1.05",
+      "1.234"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1218,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.48 and P(B\\|A) = 0.61, then P(A \u2229 B) equals:",
+    "options": [
+      "1.2708",
+      "0.2928",
+      "1.09",
+      "0.7869"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1219,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A \u2229 B) = 0.33 and P(B) = 0.78, then P(A\\|B) equals:",
+    "options": [
+      "1.11",
+      "2.3636",
+      "0.4231",
+      "0.2574"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1220,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A diagnostic test has sensitivity 91% and specificity 95%. If 3.3% of the population has the disease, the probability that a randomly chosen person tests positive is approximately:",
+    "options": [
+      "0.0784",
+      "0.0484",
+      "0.0984",
+      "0.03"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1221,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.39 and P(B\\|A) = 0.46, then P(A \u2229 B) equals:",
+    "options": [
+      "0.8478",
+      "0.85",
+      "1.1795",
+      "0.1794"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1222,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Three machines A, B, and C produce 20%, 34%, and 46% of a factory\\'s output with defect rates 2.6%, 3.4%, and 2.8% respectively. The overall probability that a randomly chosen item is defective is approximately:",
+    "options": [
+      "0.0296",
+      "0.0445",
+      "0.0293",
+      "0.034"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1223,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Usman manages a supply box with 5 working sensors and 9 faulty sensors. Two sensors are picked one after another WITHOUT replacement for testing. What is the probability that both are working sensors?",
+    "options": [
+      "25/196",
+      "10/91",
+      "5/14",
+      "36/91"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1224,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Three machines A, B, and C produce 40%, 33%, and 27% of a factory\\'s output with defect rates 2.5%, 2.2%, and 4.6% respectively. The overall probability that a randomly chosen item is defective is approximately:",
+    "options": [
+      "0.031",
+      "0.0445",
+      "0.0297",
+      "0.046"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1225,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A \u2229 B) = 0.33 and P(B) = 0.45, then P(A\\|B) equals:",
+    "options": [
+      "1.3636",
+      "0.7333",
+      "0.1485",
+      "0.78"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1226,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A \u2229 B) = 0.27 and P(B) = 0.65, then P(A\\|B) equals:",
+    "options": [
+      "0.4154",
+      "0.92",
+      "2.4074",
+      "0.1755"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1227,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 6 red and 7 blue balls. Two balls are drawn one after another WITH replacement. The probability that both are red is:",
+    "options": [
+      "36/13",
+      "36/169",
+      "5/26",
+      "6/13"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1228,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "At a downtown bakery, Hina notes that the probability a customer is a first-time visitor is 0.5. Given that a customer is a first-time visitor, the probability they make a purchase is 0.4. What is the probability that a customer is a first-time visitor AND makes a purchase?",
+    "options": [
+      "0.8",
+      "0.2",
+      "0.1",
+      "0.9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1229,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Sobia tracks that 28% of all customers at a college library both browse the sale rack AND buy something, while 60% of all customers buy something. Given that a customer buys something, what is the probability they also browsed the sale rack?",
+    "options": [
+      "0.4667",
+      "0.168",
+      "2.1429",
+      "0.32"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1230,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Three machines A, B, and C produce 24%, 38%, and 38% of a factory\\'s output with defect rates 5.8%, 4.6%, and 4.9% respectively. The overall probability that a randomly chosen item is defective is approximately:",
+    "options": [
+      "0.058",
+      "0.05",
+      "0.075",
+      "0.051"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1231,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.58 and P(B\\|A) = 0.62, then P(A \u2229 B) equals:",
+    "options": [
+      "0.3596",
+      "1.069",
+      "0.9355",
+      "1.2"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1232,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.47 and P(B\\|A) = 0.64, then P(A \u2229 B) equals:",
+    "options": [
+      "0.7344",
+      "0.3008",
+      "1.3617",
+      "1.11"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1233,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "A bag contains 5 red and 7 blue balls. Two balls are drawn one after another WITH replacement. The probability that both are red is:",
+    "options": [
+      "5/33",
+      "25/12",
+      "25/144",
+      "5/12"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1234,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.31 and P(B\\|A) = 0.52, then P(A \u2229 B) equals:",
+    "options": [
+      "1.6774",
+      "0.5962",
+      "0.1612",
+      "0.83"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1235,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.44 and P(B\\|A) = 0.78, then P(A \u2229 B) equals:",
+    "options": [
+      "0.5641",
+      "0.3432",
+      "1.7727",
+      "1.22"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1236,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Rabia, a lab technician, uses a screening test with sensitivity 88% and specificity 95%. If 1.5% of tested patients truly have the condition, what is the overall probability that a randomly chosen patient tests positive?",
+    "options": [
+      "0.0625",
+      "0.0493",
+      "0.0132",
+      "0.895"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1237,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Three machines A, B, and C produce 35%, 32%, and 33% of a factory\\'s output with defect rates 4.4%, 5.3%, and 2.6% respectively. The overall probability that a randomly chosen item is defective is approximately:",
+    "options": [
+      "0.0409",
+      "0.053",
+      "0.041",
+      "0.0614"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1238,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Mariam oversees three delivery hubs \u2014 East, Central, and West \u2014 which handle 30%, 40%, and 30% of daily parcels respectively, with damage rates of 2%, 3%, and 5%. What is the overall probability that a randomly chosen parcel arrives damaged?",
+    "options": [
+      "0.018",
+      "0.1",
+      "0.033",
+      "0.0333"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1239,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Zara, a lab technician, uses a screening test with sensitivity 93% and specificity 90%. If 2.0% of tested patients truly have the condition, what is the overall probability that a randomly chosen patient tests positive?",
+    "options": [
+      "0.95",
+      "0.0186",
+      "0.098",
+      "0.1166"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1240,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Three machines A, B, and C produce 29%, 38%, and 33% of a factory\\'s output with defect rates 2.7%, 5.4%, and 2.4% respectively. The overall probability that a randomly chosen item is defective is approximately:",
+    "options": [
+      "0.054",
+      "0.0363",
+      "0.035",
+      "0.0544"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1241,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "If P(A) = 0.62 and P(B\\|A) = 0.26, then P(A \u2229 B) equals:",
+    "options": [
+      "0.88",
+      "0.1612",
+      "2.3846",
+      "0.4194"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1242,
+    "subject": "Computational Stats",
+    "sectionId": 2,
+    "sectionName": "Conditional Probability",
+    "question": "Amna oversees three delivery hubs \u2014 East, Central, and West \u2014 which handle 25%, 45%, and 30% of daily parcels respectively, with damage rates of 4%, 2%, and 6%. What is the overall probability that a randomly chosen parcel arrives damaged?",
+    "options": [
+      "0.12",
+      "0.019",
+      "0.037",
+      "0.04"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1243,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Hina models the delivery time X for online orders with CDF F(x). If F(30 minutes) = 0.79, what is the probability that a delivery takes MORE than 30 minutes, P(X > 30)?",
+    "options": [
+      "0.21",
+      "0.79",
+      "0.395",
+      "1.79"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1244,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 2x^1 on 0 \u2264 x \u2264 1, P(X \u2264 0.4) equals:",
+    "options": [
+      "0.8",
+      "0.84",
+      "0.16",
+      "0.4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1245,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 2x^1 on 0 \u2264 x \u2264 1, P(X \u2264 0.3) equals:",
+    "options": [
+      "0.6",
+      "0.09",
+      "0.91",
+      "0.3"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1246,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 2, 3, 5 with probabilities 0.455, 0.455, 0.09 respectively. Then P(X \u2264 3) equals:",
+    "options": [
+      "0.07",
+      "0.91",
+      "0.09",
+      "0.455"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1247,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Iqra finds that the fraction X of a work shift spent on hold at a software startup has density f(x) = 3x^2 for 0 \u2264 x \u2264 1. What is P(X \u2264 0.5)?",
+    "options": [
+      "0.25",
+      "0.125",
+      "0.5",
+      "0.875"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1248,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 3x^2 on 0 \u2264 x \u2264 1, P(X \u2264 0.2) equals:",
+    "options": [
+      "0.008",
+      "0.2",
+      "0.992",
+      "0.6"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1249,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 4x^3 on 0 \u2264 x \u2264 1, P(X \u2264 0.2) equals:",
+    "options": [
+      "0.0016",
+      "0.9984",
+      "0.2",
+      "0.8"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1250,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 3, 5 with probabilities 0.3, 0.2, 0.5 respectively. Then P(X \u2264 0) equals:",
+    "options": [
+      "0.7",
+      "0.3",
+      "-0.4",
+      "0.5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1251,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.28, P(X=1) = 0.35, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.47",
+      "0.63",
+      "0.37",
+      "0.72"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1252,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For a discrete uniform random variable taking each of the values 1, 2, ..., 3 with equal probability, P(X = 3) equals:",
+    "options": [
+      "1/2",
+      "3",
+      "1/4",
+      "1/3"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1253,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.13, P(X=1) = 0.21, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.34",
+      "0.66",
+      "0.87",
+      "0.76"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1254,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Usman tracks the number of defective items X (0, 1, or 2) found per batch on a factory production line, with P(X=0) = 0.18 and P(X=1) = 0.27. For this to be a valid PMF, P(X=2) must equal:",
+    "options": [
+      "0.18",
+      "0.27",
+      "0.45",
+      "0.55"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1255,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 1, 2, 4 with probabilities 0.286, 0.357, 0.357 respectively. Then P(X \u2264 1) equals:",
+    "options": [
+      "0.714",
+      "-0.457",
+      "0.286",
+      "0.643"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1256,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Ayesha, a data analyst, models the waiting time X (in scaled units) of customers at a coffee shop with density f(x) = k*x^3 for 0 \u2264 x \u2264 1. For f(x) to be a valid probability density function, k must equal:",
+    "options": [
+      "6",
+      "10",
+      "5",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1257,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "If f(x) = k\u00b7x^3 for 0 \u2264 x \u2264 1 is a valid probability density function, then the value of k is:",
+    "options": [
+      "4",
+      "1",
+      "3",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1258,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Laiba records the number of customer complaints X handled per shift at a customer service helpdesk, where X takes values 2, 4, 6 with probabilities 0.3, 0.4, 0.3 respectively. What is P(X \u2264 4)?",
+    "options": [
+      "1.0",
+      "0.4",
+      "0.7",
+      "0.3"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1259,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, 3 with probabilities 0.308, 0.385, 0.307 respectively. Then P(X \u2264 0) equals:",
+    "options": [
+      "0.308",
+      "0.693",
+      "0.692",
+      "-0.438"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1260,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 3x^2 on 0 \u2264 x \u2264 1, P(X \\> 0.5) equals:",
+    "options": [
+      "0.125",
+      "0.875",
+      "0.5",
+      "0.044"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1261,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Kamran records the number of customer complaints X handled per shift at an online electronics store, where X takes values 1, 2, 3 with probabilities 0.2, 0.5, 0.3 respectively. What is P(X \u2264 2)?",
+    "options": [
+      "0.7",
+      "0.5",
+      "0.2",
+      "1.0"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1262,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.13, P(X=1) = 0.27, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.6",
+      "0.7",
+      "0.87",
+      "0.4"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1263,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Sadia models the delivery time X for online orders with CDF F(x). If F(30 minutes) = 0.71, what is the probability that a delivery takes MORE than 30 minutes, P(X > 30)?",
+    "options": [
+      "1.71",
+      "0.355",
+      "0.71",
+      "0.29"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1264,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, 2 with probabilities 0.167, 0.333, 0.5 respectively. Then P(X \u2264 1) equals:",
+    "options": [
+      "0.5",
+      "0.167",
+      "0.333",
+      "-0.3"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1265,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For a discrete uniform random variable taking each of the values 1, 2, ..., 2 with equal probability, P(X = 2) equals:",
+    "options": [
+      "0/2",
+      "1/2",
+      "2",
+      "1/3"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1266,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 1, 3, 4 with probabilities 0.357, 0.357, 0.286 respectively. Then P(X \u2264 3) equals:",
+    "options": [
+      "-0.093",
+      "0.357",
+      "0.714",
+      "0.286"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1267,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 2, 3, 4 with probabilities 0.556, 0.333, 0.111 respectively. Then P(X \u2264 2) equals:",
+    "options": [
+      "0.444",
+      "0.556",
+      "0.889",
+      "-0.227"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1268,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 2x^1 on 0 \u2264 x \u2264 1, P(X \\> 0.6) equals:",
+    "options": [
+      "0.36",
+      "0.4",
+      "0.64",
+      "0.6"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1269,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "If f(x) = k\u00b7x^2 for 0 \u2264 x \u2264 1 is a valid probability density function, then the value of k is:",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1270,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Danish tracks the number of defective items X (0, 1, or 2) found per batch on a factory production line, with P(X=0) = 0.22 and P(X=1) = 0.31. For this to be a valid PMF, P(X=2) must equal:",
+    "options": [
+      "0.31",
+      "0.53",
+      "0.22",
+      "0.47"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1271,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.18, P(X=1) = 0.24, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.82",
+      "0.68",
+      "0.42",
+      "0.58"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1272,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 2, 5 with probabilities 0.4, 0.1, 0.5 respectively. Then P(X \u2264 2) equals:",
+    "options": [
+      "0.1",
+      "-0.3",
+      "0.5",
+      "0.4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1273,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Fatima spins a fair spinner divided into 3 equal sections numbered 1 through 3 to decide the daily task order. What is P(X = 1) for the number landed on?",
+    "options": [
+      "1/4",
+      "2/3",
+      "3",
+      "1/3"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1274,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.29, P(X=1) = 0.26, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.55",
+      "0.71",
+      "0.45",
+      "-0.32"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1275,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For a discrete uniform random variable taking each of the values 1, 2, ..., 3 with equal probability, P(X = 2) equals:",
+    "options": [
+      "1/2",
+      "3",
+      "1/4",
+      "1/3"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1276,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Noor records the number of customer complaints X handled per shift at a bus terminal, where X takes values 0, 1, 2 with probabilities 0.15, 0.45, 0.4 respectively. What is P(X \u2264 1)?",
+    "options": [
+      "1.0",
+      "0.45",
+      "0.6",
+      "0.15"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1277,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For a discrete uniform random variable taking each of the values 1, 2, ..., 4 with equal probability, P(X = 4) equals:",
+    "options": [
+      "1/5",
+      "1/3",
+      "4",
+      "1/4"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1278,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, 3 with probabilities 0.182, 0.364, 0.454 respectively. Then P(X \u2264 1) equals:",
+    "options": [
+      "0.454",
+      "0.364",
+      "0.182",
+      "0.546"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1279,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Sana finds that the fraction X of a work shift spent on hold at a downtown bakery has density f(x) = 3x^2 for 0 \u2264 x \u2264 1. What is P(X \u2264 0.2)?",
+    "options": [
+      "0.2",
+      "0.992",
+      "0.04",
+      "0.008"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1280,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.11, P(X=1) = 0.36, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.53",
+      "0.63",
+      "0.47",
+      "0.89"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1281,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 3x^2 on 0 \u2264 x \u2264 1, P(X \u2264 0.3) equals:",
+    "options": [
+      "0.027",
+      "0.973",
+      "0.9",
+      "0.3"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1282,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 4x^3 on 0 \u2264 x \u2264 1, P(X \\> 0.5) equals:",
+    "options": [
+      "0.0969",
+      "0.9375",
+      "0.0625",
+      "0.5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1283,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Rabia models the proportion X of monthly budget spent on marketing at a startup with density f(x) = 2x for 0 \u2264 x \u2264 1. What is P(X \u2264 0.6)?",
+    "options": [
+      "0.6",
+      "0.64",
+      "1.2",
+      "0.36"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1284,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 2x^1 on 0 \u2264 x \u2264 1, P(X \\> 0.5) equals:",
+    "options": [
+      "0.75",
+      "0.5",
+      "-0.06",
+      "0.25"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1285,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 2, 3, 5 with probabilities 0.556, 0.333, 0.111 respectively. Then P(X \u2264 3) equals:",
+    "options": [
+      "0.889",
+      "0.556",
+      "0.333",
+      "0.111"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1286,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For a discrete uniform random variable taking each of the values 1, 2, ..., 4 with equal probability, P(X = 2) equals:",
+    "options": [
+      "1/4",
+      "4",
+      "1/3",
+      "1/5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1287,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 4x^3 on 0 \u2264 x \u2264 1, P(X \u2264 0.4) equals:",
+    "options": [
+      "0.9744",
+      "0.4",
+      "1.6",
+      "0.0256"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1288,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.29, P(X=1) = 0.23, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.48",
+      "0.52",
+      "0.71",
+      "0.58"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1289,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 3x^2 on 0 \u2264 x \u2264 1, P(X \u2264 0.4) equals:",
+    "options": [
+      "0.4",
+      "1.2",
+      "0.936",
+      "0.064"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1290,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For a discrete uniform random variable taking each of the values 1, 2, ..., 4 with equal probability, P(X = 3) equals:",
+    "options": [
+      "1/5",
+      "4",
+      "1/4",
+      "1/3"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1291,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Zara models the proportion X of monthly budget spent on marketing at a startup with density f(x) = 2x for 0 \u2264 x \u2264 1. What is P(X \u2264 0.3)?",
+    "options": [
+      "0.3",
+      "0.6",
+      "0.91",
+      "0.09"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1292,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Adeel, a data analyst, models the waiting time X (in scaled units) of customers at a busy call center with density f(x) = k*x^2 for 0 \u2264 x \u2264 1. For f(x) to be a valid probability density function, k must equal:",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1293,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For a discrete uniform random variable taking each of the values 1, 2, ..., 3 with equal probability, P(X = 1) equals:",
+    "options": [
+      "1/3",
+      "1/2",
+      "3",
+      "1/4"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1294,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Bilal spins a fair spinner divided into 5 equal sections numbered 1 through 5 to decide the daily task order. What is P(X = 1) for the number landed on?",
+    "options": [
+      "2/5",
+      "1/5",
+      "5",
+      "1/6"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1295,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 1, 2, 5 with probabilities 0.167, 0.667, 0.166 respectively. Then P(X \u2264 1) equals:",
+    "options": [
+      "0.834",
+      "0.833",
+      "0.167",
+      "-0.558"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1296,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 4x^3 on 0 \u2264 x \u2264 1, P(X \\> 0.3) equals:",
+    "options": [
+      "0.9919",
+      "0.0081",
+      "0.7",
+      "0.3"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1297,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 4x^3 on 0 \u2264 x \u2264 1, P(X \u2264 0.3) equals:",
+    "options": [
+      "0.3",
+      "0.0081",
+      "1.2",
+      "0.9919"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1298,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Faisal finds that the fraction X of a work shift spent on hold at a city hospital has density f(x) = 3x^2 for 0 \u2264 x \u2264 1. What is P(X \u2264 0.4)?",
+    "options": [
+      "0.064",
+      "0.936",
+      "0.16",
+      "0.4"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1299,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.14, P(X=1) = 0.39, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.47",
+      "0.86",
+      "0.57",
+      "0.53"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1300,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 0, 1, and 2 with P(X=0) = 0.24, P(X=1) = 0.28, and P(X=2) = k. For this to be a valid PMF, k must equal:",
+    "options": [
+      "0.76",
+      "0.58",
+      "0.48",
+      "0.52"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1301,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "Hassan models the delivery time X for online orders with CDF F(x). If F(30 minutes) = 0.65, what is the probability that a delivery takes MORE than 30 minutes, P(X > 30)?",
+    "options": [
+      "0.35",
+      "0.325",
+      "0.65",
+      "1.65"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1302,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "For the density f(x) = 4x^3 on 0 \u2264 x \u2264 1, P(X \\> 0.4) equals:",
+    "options": [
+      "0.0256",
+      "0.6",
+      "0.4",
+      "0.9744"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1303,
+    "subject": "Computational Stats",
+    "sectionId": 3,
+    "sectionName": "Random Variables \u2014 PMF & PDF",
+    "question": "A discrete random variable X takes values 1, 4, 5 with probabilities 0.333, 0.333, 0.334 respectively. Then P(X \u2264 4) equals:",
+    "options": [
+      "0.666",
+      "0.334",
+      "-0.134",
+      "0.333"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1304,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Bilal's class scored a mean of 60 marks with standard deviation 8 on a test. What is the z-score of a student who scored 44 marks?",
+    "options": [
+      "2.0",
+      "-4.0",
+      "-1.0",
+      "-2.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1305,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 0, 4, 5 and probabilities 0.4, 0.3, 0.3, Var(X) equals:",
+    "options": [
+      "7.29",
+      "5.01",
+      "6.01",
+      "12.3"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1306,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 8 and E(X\u00b2) = 68, then Var(X) equals:",
+    "options": [
+      "64",
+      "12",
+      "4",
+      "68"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1307,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 5 and E(X\u00b2) = 30, then Var(X) equals:",
+    "options": [
+      "25",
+      "30",
+      "5",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1308,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 1, 3, 4 and probabilities 0.5, 0.25, 0.25, Var(X) equals:",
+    "options": [
+      "1.688",
+      "2.688",
+      "6.75",
+      "5.062"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1309,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "X and Y are independent random variables with Var(X) = 5 and Var(Y) = 4. Then Var(4X + 4Y) equals:",
+    "options": [
+      "16",
+      "36",
+      "144",
+      "149"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1310,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 7, then E(4X + 5) equals:",
+    "options": [
+      "28",
+      "12",
+      "33",
+      "37"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1311,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 3, 5, 7 and probabilities 0.27, 0.27, 0.45, Var(X) equals:",
+    "options": [
+      "28.769",
+      "3.777",
+      "31.545",
+      "2.777"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1312,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A discrete random variable X takes values 3, 4, 6 with probabilities 0.2, 0.4, 0.4. The value of E(X) is:",
+    "options": [
+      "4.333",
+      "5.1",
+      "4.3",
+      "4.6"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1313,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "X and Y are independent random variables with Var(X) = 6 and Var(Y) = 9. Then Var(4X + 4Y) equals:",
+    "options": [
+      "-48",
+      "60",
+      "240",
+      "245"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1314,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 1, 2, 3 and probabilities 0.31, 0.38, 0.31, Var(X) equals:",
+    "options": [
+      "4.615",
+      "0.615",
+      "4.0",
+      "1.615"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1315,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 0, 1, 2 and probabilities 0.31, 0.31, 0.38, Var(X) equals:",
+    "options": [
+      "0.686",
+      "1.16",
+      "1.686",
+      "1.846"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1316,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "X and Y are independent random variables with Var(X) = 9 and Var(Y) = 10. Then Var(2X + 3Y) equals:",
+    "options": [
+      "-54",
+      "48",
+      "131",
+      "126"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1317,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 10, then E(3X - 3) equals:",
+    "options": [
+      "30",
+      "27",
+      "7",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1318,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 5 and E(X\u00b2) = 33, then Var(X) equals:",
+    "options": [
+      "8",
+      "33",
+      "13",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1319,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A lottery ticket costs \\$20. There is a 2.2% chance of winning \\$1000 (and \\$0 otherwise). The expected net gain from buying one ticket is:",
+    "options": [
+      "\\$4.0",
+      "\\$2.0",
+      "\\$22.0",
+      "\\$-20"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1320,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Fatima logs the number of items X purchased per customer visit at a delivery courier hub: X = 2, 5, 9 with probabilities 0.3, 0.4, 0.3. What is E(X)?",
+    "options": [
+      "6.3",
+      "5.333",
+      "5.3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1321,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "X and Y are independent random variables with Var(X) = 7 and Var(Y) = 2. Then Var(4X + 3Y) equals:",
+    "options": [
+      "135",
+      "34",
+      "130",
+      "94"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1322,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 6, then E(2X + 5) equals:",
+    "options": [
+      "11",
+      "17",
+      "12",
+      "19"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1323,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A discrete random variable X takes values 2, 4, 6 with probabilities 0.57, 0.14, 0.29. The value of E(X) is:",
+    "options": [
+      "3.929",
+      "4.0",
+      "3.129",
+      "3.429"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1324,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Danish sells raffle tickets for $5 each at a school fundraiser. There is a 2% chance of winning a prize worth $300 (and $0 otherwise). What is the expected net gain from buying one ticket?",
+    "options": [
+      "6.0",
+      "11.0",
+      "1.0",
+      "-5"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1325,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 1, 3, 6 and probabilities 0.45, 0.45, 0.09, Var(X) equals:",
+    "options": [
+      "3.231",
+      "2.231",
+      "5.587",
+      "7.818"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1326,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Talha finds that the variance of a machine's daily output X is 8 units\u00b2. If profit is modeled as 4X - 3, what is Var(4X - 3)?",
+    "options": [
+      "32",
+      "11",
+      "128",
+      "138"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1327,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If Var(X) = 9, then Var(2X + 0) equals:",
+    "options": [
+      "30",
+      "36",
+      "18",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1328,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Hassan finds that the variance of a machine's daily output X is 6 units\u00b2. If profit is modeled as 5X - 2, what is Var(5X - 2)?",
+    "options": [
+      "160",
+      "150",
+      "30",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1329,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A lottery ticket costs \\$5. There is a 2.0% chance of winning \\$1000 (and \\$0 otherwise). The expected net gain from buying one ticket is:",
+    "options": [
+      "\\$-5",
+      "\\$20.0",
+      "\\$15.0",
+      "\\$30.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1330,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A lottery ticket costs \\$10. There is a 2.8% chance of winning \\$500 (and \\$0 otherwise). The expected net gain from buying one ticket is:",
+    "options": [
+      "\\$14.0",
+      "\\$8.0",
+      "\\$-10",
+      "\\$4.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1331,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Rabia finds that the number of daily support tickets X at a software startup has E(X) = 8 and E(X\u00b2) = 70. What is Var(X)?",
+    "options": [
+      "14",
+      "8",
+      "70",
+      "6"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1332,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If a random variable X has mean 57 and standard deviation 5, the z-score of X = 47 is:",
+    "options": [
+      "-1.0",
+      "-2",
+      "2",
+      "-3"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1333,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If a random variable X has mean 65 and standard deviation 12, the z-score of X = 89 is:",
+    "options": [
+      "1.0",
+      "-2",
+      "2",
+      "3.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1334,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If a random variable X has mean 72 and standard deviation 10, the z-score of X = 52 is:",
+    "options": [
+      "-3",
+      "-2",
+      "2",
+      "-1.0"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1335,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For a continuous random variable X with density f(x) = 3x^2 on 0 \u2264 x \u2264 1, E(X) equals:",
+    "options": [
+      "2/3",
+      "3/5",
+      "1/4",
+      "3/4"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1336,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "X and Y are independent random variables with Var(X) = 8 and Var(Y) = 8. Then Var(3X + 4Y) equals:",
+    "options": [
+      "205",
+      "56",
+      "-56",
+      "200"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1337,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Ayesha sells raffle tickets for $10 each at a school fundraiser. There is a 3% chance of winning a prize worth $400 (and $0 otherwise). What is the expected net gain from buying one ticket?",
+    "options": [
+      "-10",
+      "7.0",
+      "12.0",
+      "2.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1338,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 3, then E(4X - 4) equals:",
+    "options": [
+      "6",
+      "-1",
+      "12",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1339,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 9 and E(X\u00b2) = 84, then Var(X) equals:",
+    "options": [
+      "84",
+      "12",
+      "3",
+      "81"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1340,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If Var(X) = 6, then Var(2X - 5) equals:",
+    "options": [
+      "24",
+      "1",
+      "7",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1341,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Zara logs the number of items X purchased per customer visit at a neighborhood clinic: X = 1, 6, 8 with probabilities 0.25, 0.5, 0.25. What is E(X)?",
+    "options": [
+      "5.25",
+      "5.0",
+      "6",
+      "6.25"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1342,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If Var(X) = 7, then Var(5X - 2) equals:",
+    "options": [
+      "33",
+      "5",
+      "175",
+      "35"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1343,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 1, 5, 7 and probabilities 0.5, 0.12, 0.38, Var(X) equals:",
+    "options": [
+      "22.0",
+      "7.938",
+      "8.938",
+      "14.062"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1344,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 3 and E(X\u00b2) = 15, then Var(X) equals:",
+    "options": [
+      "6",
+      "15",
+      "4",
+      "9"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1345,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A lottery ticket costs \\$5. There is a 2.5% chance of winning \\$500 (and \\$0 otherwise). The expected net gain from buying one ticket is:",
+    "options": [
+      "\\$7.5",
+      "\\$-5",
+      "\\$15.0",
+      "\\$12.5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1346,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A lottery ticket costs \\$10. There is a 2.1% chance of winning \\$1000 (and \\$0 otherwise). The expected net gain from buying one ticket is:",
+    "options": [
+      "\\$22.0",
+      "\\$21.0",
+      "\\$-10",
+      "\\$11.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1347,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 1, 2, 7 and probabilities 0.29, 0.43, 0.29, Var(X) equals:",
+    "options": [
+      "6.122",
+      "16.0",
+      "7.122",
+      "9.878"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1348,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Mariam finds that the number of daily support tickets X at a city hospital has E(X) = 6 and E(X\u00b2) = 40. What is Var(X)?",
+    "options": [
+      "10",
+      "4",
+      "40",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1349,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "X and Y are independent random variables with Var(X) = 9 and Var(Y) = 9. Then Var(2X + 2Y) equals:",
+    "options": [
+      "77",
+      "72",
+      "36",
+      "0"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1350,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Sobia pays each employee a bonus of 6 plus 2 times their monthly sales count X. If E(X) = 9 sales, what is the expected bonus E(2X + 6)?",
+    "options": [
+      "29",
+      "24",
+      "9",
+      "18"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1351,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 7 and E(X\u00b2) = 55, then Var(X) equals:",
+    "options": [
+      "55",
+      "13",
+      "6",
+      "49"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1352,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A lottery ticket costs \\$5. There is a 1.8% chance of winning \\$500 (and \\$0 otherwise). The expected net gain from buying one ticket is:",
+    "options": [
+      "\\$-5",
+      "\\$8.0",
+      "\\$4.0",
+      "\\$9.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1353,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Kamran tracks daily tips (in $) earned by staff at a downtown bakery: X takes values 5, 15, 25 with probabilities 0.2, 0.5, 0.3. What is Var(X)?",
+    "options": [
+      "54.0",
+      "305.0",
+      "49.0",
+      "16.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1354,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If a random variable X has mean 70 and standard deviation 12, the z-score of X = 58 is:",
+    "options": [
+      "1",
+      "-1",
+      "-0.5",
+      "0.0"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1355,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 7, then E(2X + 2) equals:",
+    "options": [
+      "16",
+      "14",
+      "9",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1356,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A discrete random variable X takes values 2, 6, 7 with probabilities 0.2, 0.6, 0.2. The value of E(X) is:",
+    "options": [
+      "5.0",
+      "5.1",
+      "5.4",
+      "5.9"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1357,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 4 and E(X\u00b2) = 18, then Var(X) equals:",
+    "options": [
+      "16",
+      "18",
+      "2",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1358,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A discrete random variable X takes values 0, 6, 7 with probabilities 0.5, 0.3, 0.2. The value of E(X) is:",
+    "options": [
+      "4.333",
+      "3.2",
+      "3.7",
+      "2.9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1359,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 1, 4, 6 and probabilities 0.45, 0.27, 0.27, Var(X) equals:",
+    "options": [
+      "10.124",
+      "14.636",
+      "5.512",
+      "4.512"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1360,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Zainab tracks daily tips (in $) earned by staff at a busy call center: X takes values 10, 20, 30 with probabilities 0.5, 0.3, 0.2. What is Var(X)?",
+    "options": [
+      "17.0",
+      "350.0",
+      "66.0",
+      "61.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1361,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Usman manages two independent production lines with output variances Var(X)=9 and Var(Y)=16 (in squared units). If total output is defined as 2X + 3Y, what is Var(2X + 3Y)?",
+    "options": [
+      "180",
+      "66",
+      "25",
+      "190"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1362,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 0, 4, 6 and probabilities 0.33, 0.33, 0.33, Var(X) equals:",
+    "options": [
+      "7.222",
+      "17.333",
+      "11.111",
+      "6.222"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1363,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Sana's class scored a mean of 75 marks with standard deviation 10 on a test. What is the z-score of a student who scored 95 marks?",
+    "options": [
+      "4.0",
+      "2.0",
+      "-2.0",
+      "1.0"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1364,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If Var(X) = 3, then Var(2X - 3) equals:",
+    "options": [
+      "12",
+      "6",
+      "0",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1365,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 8, then E(3X - 3) equals:",
+    "options": [
+      "17",
+      "21",
+      "5",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1366,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 3, 4, 6 and probabilities 0.5, 0.1, 0.4, Var(X) equals:",
+    "options": [
+      "2.01",
+      "18.49",
+      "3.01",
+      "20.5"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1367,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For the random variable X with values 1, 4, 5 and probabilities 0.5, 0.3, 0.2, Var(X) equals:",
+    "options": [
+      "10.3",
+      "3.01",
+      "4.01",
+      "7.29"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1368,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "X and Y are independent random variables with Var(X) = 10 and Var(Y) = 8. Then Var(4X + 3Y) equals:",
+    "options": [
+      "237",
+      "232",
+      "88",
+      "64"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1369,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If E(X) = 9, then E(5X + 5) equals:",
+    "options": [
+      "55",
+      "14",
+      "50",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1370,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If Var(X) = 4, then Var(4X + 4) equals:",
+    "options": [
+      "16",
+      "20",
+      "64",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1371,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If Var(X) = 11, then Var(4X + 2) equals:",
+    "options": [
+      "46",
+      "13",
+      "176",
+      "44"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1372,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If a random variable X has mean 59 and standard deviation 12, the z-score of X = 35 is:",
+    "options": [
+      "-1.0",
+      "2",
+      "-3",
+      "-2"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1373,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "X and Y are independent random variables with Var(X) = 8 and Var(Y) = 2. Then Var(4X + 3Y) equals:",
+    "options": [
+      "146",
+      "151",
+      "110",
+      "38"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1374,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Iqra pays each employee a bonus of 4 plus 3 times their monthly sales count X. If E(X) = 5 sales, what is the expected bonus E(3X + 4)?",
+    "options": [
+      "5",
+      "19",
+      "15",
+      "24"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1375,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "For a continuous random variable X with density f(x) = 2x^1 on 0 \u2264 x \u2264 1, E(X) equals:",
+    "options": [
+      "1/3",
+      "1/2",
+      "2/3",
+      "4/3"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1376,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "If Var(X) = 2, then Var(4X - 4) equals:",
+    "options": [
+      "8",
+      "4",
+      "32",
+      "-2"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1377,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A lottery ticket costs \\$20. There is a 3.0% chance of winning \\$500 (and \\$0 otherwise). The expected net gain from buying one ticket is:",
+    "options": [
+      "\\$-10.0",
+      "\\$-5.0",
+      "\\$15.0",
+      "\\$-20"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1378,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "Hina manages two independent production lines with output variances Var(X)=4 and Var(Y)=25 (in squared units). If total output is defined as 3X + 2Y, what is Var(3X + 2Y)?",
+    "options": [
+      "146",
+      "136",
+      "62",
+      "29"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1379,
+    "subject": "Computational Stats",
+    "sectionId": 4,
+    "sectionName": "Mathematical Expectation & Variance",
+    "question": "A lottery ticket costs \\$10. There is a 4.1% chance of winning \\$500 (and \\$0 otherwise). The expected net gain from buying one ticket is:",
+    "options": [
+      "\\$20.5",
+      "\\$-10",
+      "\\$10.5",
+      "\\$21.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1380,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=11, p=0.3), then Var(X) equals:",
+    "options": [
+      "7.7",
+      "2.31",
+      "3.3",
+      "1.52"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1381,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=10, p=0.2), then P(X \u2265 1) equals approximately:",
+    "options": [
+      "0.8926",
+      "2.0",
+      "0.4463",
+      "0.1074"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1382,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.44, Var(X) equals:",
+    "options": [
+      "0.44",
+      "0.1936",
+      "0.56",
+      "0.2464"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1383,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=27, p=0.2), then E(X) equals:",
+    "options": [
+      "4.32",
+      "21.6",
+      "27",
+      "5.4"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1384,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=48, p=0.4), then E(X) equals:",
+    "options": [
+      "19.2",
+      "11.52",
+      "48",
+      "28.8"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1385,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=78, p=0.1), the standard deviation of X is approximately:",
+    "options": [
+      "7.8",
+      "5.299",
+      "7.02",
+      "2.65"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1386,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.57, Var(X) equals:",
+    "options": [
+      "0.2451",
+      "0.3249",
+      "0.43",
+      "0.57"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1387,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=34, p=0.1), the standard deviation of X is approximately:",
+    "options": [
+      "3.499",
+      "3.06",
+      "1.749",
+      "3.4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1388,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=16, p=0.3), then E(X) equals:",
+    "options": [
+      "4.8",
+      "16",
+      "11.2",
+      "3.36"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1389,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=6, p=0.05), then P(X \u2265 1) equals approximately:",
+    "options": [
+      "0.3",
+      "0.2649",
+      "0.1325",
+      "0.7351"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1390,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 11 and p = 0.4, then n equals:",
+    "options": [
+      "33",
+      "26",
+      "28",
+      "4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1391,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=6, p=0.2), then P(X \u2265 1) equals approximately:",
+    "options": [
+      "0.2621",
+      "1.2",
+      "0.3689",
+      "0.7379"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1392,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "A multiple-choice quiz has 6 questions, each with 5 options and only one correct answer. If a student guesses randomly on every question, the probability of getting exactly 3 correct is:",
+    "options": [
+      "(1/5)^3\u00b7(4/5)^3",
+      "C(6,3)\u00b7(1/5)^3\u00b7(4/5)^3",
+      "C(4,3)\u00b7(1/5)^3\u00b7(4/5)^3",
+      "C(6,2)\u00b7(1/5)^3\u00b7(4/5)^3"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1393,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=20, p=0.25), the standard deviation of X is approximately:",
+    "options": [
+      "1.936",
+      "3.75",
+      "5.0",
+      "3.873"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1394,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 13 and p = 0.4, then n equals:",
+    "options": [
+      "37",
+      "32",
+      "30",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1395,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 11 and p = 0.25, then n equals:",
+    "options": [
+      "44",
+      "49",
+      "42",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1396,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Omar notes that a randomly chosen call at a college library results in a resolved complaint with probability 0.2 (Bernoulli trial). What is Var(X) for this Bernoulli variable?",
+    "options": [
+      "0.8",
+      "0.2",
+      "0.04",
+      "0.16"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1397,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 6 and n = 35, then p equals:",
+    "options": [
+      "0.17",
+      "0.83",
+      "0.27",
+      "0.12"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1398,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "A technician at a mobile repair shop, Junaid, tests 10 devices where each independently passes with probability 0.25. What is the probability that exactly 4 devices pass?",
+    "options": [
+      "0.0039",
+      "0.196",
+      "0.146",
+      "0.8203"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1399,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=12, p=0.5), then P(X = 1) equals approximately:",
+    "options": [
+      "0.0015",
+      "-0.6975",
+      "0.0029",
+      "0.0059"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1400,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Waleed finds that 50% of items produced on a factory assembly line are defective. Out of a random sample of 8 items, what is the expected number of defective items, E(X)?",
+    "options": [
+      "5.0",
+      "4.0",
+      "6.0",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1401,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=30, p=0.4), then E(X) equals:",
+    "options": [
+      "18.0",
+      "7.2",
+      "12.0",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1402,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=10, p=0.3), then P(X = 9) equals approximately:",
+    "options": [
+      "-0.6999",
+      "0.0003",
+      "0.0001",
+      "0.1211"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1403,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=29, p=0.25), then Var(X) equals:",
+    "options": [
+      "5.438",
+      "21.75",
+      "2.332",
+      "7.25"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1404,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 6 and n = 21, then p equals:",
+    "options": [
+      "0.29",
+      "0.39",
+      "0.71",
+      "0.24"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1405,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.87, Var(X) equals:",
+    "options": [
+      "0.1131",
+      "0.13",
+      "0.7569",
+      "0.87"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1406,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=35, p=0.4), then E(X) equals:",
+    "options": [
+      "14.0",
+      "21.0",
+      "35",
+      "8.4"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1407,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.83, Var(X) equals:",
+    "options": [
+      "0.83",
+      "0.6889",
+      "0.17",
+      "0.1411"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1408,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.13, Var(X) equals:",
+    "options": [
+      "0.1131",
+      "0.0169",
+      "0.13",
+      "0.87"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1409,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=13, p=0.2), then P(X = 4) equals approximately:",
+    "options": [
+      "0.0001",
+      "0.3071",
+      "0.1535",
+      "0.0768"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1410,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.14, Var(X) equals:",
+    "options": [
+      "0.1204",
+      "0.14",
+      "0.86",
+      "0.0196"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1411,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Zainab inspects 12 independently manufactured parts, each defective with probability 0.15. What is the probability that AT LEAST one part is defective?",
+    "options": [
+      "1.8",
+      "0.8578",
+      "0.1422",
+      "0.7578"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1412,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Adeel notes that a randomly chosen call at an online electronics store results in a resolved complaint with probability 0.35 (Bernoulli trial). What is Var(X) for this Bernoulli variable?",
+    "options": [
+      "0.35",
+      "0.2275",
+      "0.65",
+      "0.1225"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1413,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=14, p=0.25), then P(X = 10) equals approximately:",
+    "options": [
+      "0.2202",
+      "0.0002",
+      "0.0003",
+      "0.0006"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1414,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=16, p=0.4), then E(X) equals:",
+    "options": [
+      "16",
+      "3.84",
+      "6.4",
+      "9.6"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1415,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=12, p=0.4), then P(X = 7) equals approximately:",
+    "options": [
+      "0.2018",
+      "0.0505",
+      "0.1009",
+      "0.227"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1416,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=56, p=0.5), the standard deviation of X is approximately:",
+    "options": [
+      "7.483",
+      "28.0",
+      "3.742",
+      "14.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1417,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=49, p=0.5), then E(X) equals:",
+    "options": [
+      "24.5",
+      "49",
+      "12.25",
+      "20.1"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1418,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Laiba finds that 40% of items produced on a factory assembly line are defective. Out of a random sample of 15 items, what is the expected number of defective items, E(X)?",
+    "options": [
+      "15",
+      "9.0",
+      "6.0",
+      "8.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1419,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 6 and p = 0.4, then n equals:",
+    "options": [
+      "15",
+      "2",
+      "13",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1420,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Kamran finds that on average 10 out of every 25 shipments arrive late at a poultry farm, consistent with a Binomial(n=25, p) model where E(X) = 10. What is p?",
+    "options": [
+      "0.4",
+      "0.2",
+      "0.6",
+      "0.8"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1421,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 9 and n = 31, then p equals:",
+    "options": [
+      "0.71",
+      "0.39",
+      "0.29",
+      "0.24"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1422,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.56, Var(X) equals:",
+    "options": [
+      "0.2464",
+      "0.44",
+      "0.3136",
+      "0.56"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1423,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Imran surveys 20 customers at a bus terminal, each independently satisfied with probability 0.25. What is the standard deviation of the number of satisfied customers?",
+    "options": [
+      "1.936",
+      "3.75",
+      "2.936",
+      "5.0"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1424,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.66, Var(X) equals:",
+    "options": [
+      "0.2244",
+      "0.4356",
+      "0.34",
+      "0.66"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1425,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Usman finds that on average 16 out of every 40 shipments arrive late at a busy call center, consistent with a Binomial(n=40, p) model where E(X) = 16. What is p?",
+    "options": [
+      "0.6",
+      "0.8",
+      "0.2",
+      "0.4"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1426,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 5 and p = 0.1, then n equals:",
+    "options": [
+      "55",
+      "0",
+      "50",
+      "48"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1427,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.7, Var(X) equals:",
+    "options": [
+      "0.21",
+      "0.49",
+      "0.7",
+      "0.3"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1428,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=11, p=0.2), the mode of the distribution is:",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1429,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 7 and n = 39, then p equals:",
+    "options": [
+      "0.82",
+      "0.18",
+      "0.28",
+      "0.13"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1430,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=13, p=0.2), the mode of the distribution is:",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1431,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=42, p=0.3), then E(X) equals:",
+    "options": [
+      "29.4",
+      "12.6",
+      "8.82",
+      "42"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1432,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 15 and p = 0.2, then n equals:",
+    "options": [
+      "73",
+      "75",
+      "3",
+      "80"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1433,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=15, p=0.4), the mode of the distribution is:",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1434,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.76, Var(X) equals:",
+    "options": [
+      "0.5776",
+      "0.1824",
+      "0.24",
+      "0.76"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1435,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Mariam, a basketball coach, notes a player makes free throws with probability 0.6 per attempt. For 5 independent attempts, what is the mode (most likely number of successes)?",
+    "options": [
+      "5",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1436,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 5 and n = 24, then p equals:",
+    "options": [
+      "0.21",
+      "0.31",
+      "0.16",
+      "0.79"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1437,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Amna finds that 30% of items produced on a factory assembly line are defective. Out of a random sample of 10 items, what is the expected number of defective items, E(X)?",
+    "options": [
+      "5.0",
+      "3.0",
+      "10",
+      "7.0"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1438,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 14 and p = 0.4, then n equals:",
+    "options": [
+      "33",
+      "35",
+      "40",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1439,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Rida surveys 30 customers at a customer service helpdesk, each independently satisfied with probability 0.4. What is the standard deviation of the number of satisfied customers?",
+    "options": [
+      "3.683",
+      "7.2",
+      "12.0",
+      "2.683"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1440,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=22, p=0.4), then E(X) equals:",
+    "options": [
+      "13.2",
+      "8.8",
+      "5.28",
+      "22"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1441,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Noor notes that a randomly chosen call at a bank branch results in a resolved complaint with probability 0.65 (Bernoulli trial). What is Var(X) for this Bernoulli variable?",
+    "options": [
+      "0.65",
+      "0.35",
+      "0.2275",
+      "0.4225"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1442,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "A multiple-choice quiz has 6 questions, each with 4 options and only one correct answer. If a student guesses randomly on every question, the probability of getting exactly 5 correct is:",
+    "options": [
+      "(1/4)^5\u00b7(3/4)^1",
+      "C(6,4)\u00b7(1/4)^5\u00b7(3/4)^1",
+      "C(6,5)\u00b7(1/4)^5\u00b7(3/4)^1",
+      "C(6,5)\u00b7(1/4)^1\u00b7(3/4)^5"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1443,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.58, Var(X) equals:",
+    "options": [
+      "0.58",
+      "0.2436",
+      "0.3364",
+      "0.42"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1444,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=9, p=0.1), then P(X \u2265 1) equals approximately:",
+    "options": [
+      "0.6126",
+      "0.3874",
+      "0.3063",
+      "0.9"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1445,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "For a Bernoulli random variable X with P(success) = 0.11, Var(X) equals:",
+    "options": [
+      "0.0121",
+      "0.89",
+      "0.11",
+      "0.0979"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1446,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=33, p=0.1), the standard deviation of X is approximately:",
+    "options": [
+      "3.447",
+      "1.723",
+      "2.97",
+      "3.3"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1447,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "A technician at a driving school, Sadia, tests 6 devices where each independently passes with probability 0.5. What is the probability that exactly 2 devices pass?",
+    "options": [
+      "3.75",
+      "0.2344",
+      "0.2844",
+      "0.25"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1448,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 11 and n = 35, then p equals:",
+    "options": [
+      "0.26",
+      "0.41",
+      "0.31",
+      "0.69"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1449,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=53, p=0.2), then E(X) equals:",
+    "options": [
+      "42.4",
+      "53",
+      "8.48",
+      "10.6"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1450,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 13 and p = 0.2, then n equals:",
+    "options": [
+      "63",
+      "3",
+      "65",
+      "70"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1451,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "A technician at a coffee shop, Salman, tests 8 devices where each independently passes with probability 0.3. What is the probability that exactly 3 devices pass?",
+    "options": [
+      "1.512",
+      "0.3041",
+      "0.2541",
+      "0.027"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1452,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Faisal inspects 10 independently manufactured parts, each defective with probability 0.1. What is the probability that AT LEAST one part is defective?",
+    "options": [
+      "0.3487",
+      "1.0",
+      "0.5513",
+      "0.6513"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1453,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "Hina, a basketball coach, notes a player makes free throws with probability 0.7 per attempt. For 6 independent attempts, what is the mode (most likely number of successes)?",
+    "options": [
+      "6",
+      "4",
+      "5",
+      "3"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1454,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "A multiple-choice quiz has 6 questions, each with 4 options and only one correct answer. If a student guesses randomly on every question, the probability of getting exactly 2 correct is:",
+    "options": [
+      "C(6,2)\u00b7(1/4)^2\u00b7(3/4)^4",
+      "C(6,1)\u00b7(1/4)^2\u00b7(3/4)^4",
+      "C(6,2)\u00b7(1/4)^4\u00b7(3/4)^2",
+      "(1/4)^2\u00b7(3/4)^4"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1455,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n, p) has E(X) = 10 and n = 19, then p equals:",
+    "options": [
+      "0.53",
+      "0.48",
+      "0.63",
+      "0.48"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1456,
+    "subject": "Computational Stats",
+    "sectionId": 5,
+    "sectionName": "Bernoulli & Binomial Distribution",
+    "question": "If X ~ Binomial(n=56, p=0.3), the standard deviation of X is approximately:",
+    "options": [
+      "6.859",
+      "11.76",
+      "3.429",
+      "16.8"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1457,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5), then P(X = 0) equals approximately:",
+    "options": [
+      "0.0067",
+      "0.0135",
+      "0.0337",
+      "0.9933"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1458,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A help desk receives an average of 24 tickets per hour. The expected number of tickets in a 10-minute period is:",
+    "options": [
+      "240",
+      "24",
+      "8.0",
+      "4.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1459,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A help desk receives an average of 12 tickets per hour. The expected number of tickets in a 10-minute period is:",
+    "options": [
+      "4.0",
+      "120",
+      "2.0",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1460,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Omar tracks two independent Poisson processes at a bus terminal: incoming calls with rate \u03bb=4 per hour and incoming emails with rate \u03bb=6 per hour. What distribution does the TOTAL number of contacts (calls + emails) per hour follow?",
+    "options": [
+      "6",
+      "2",
+      "Poisson(\u03bb = 10)",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1461,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A binomial experiment has n = 500 trials with success probability p = 0.002 (n large, p small). Using the Poisson approximation, the appropriate parameter \u03bb for this distribution is:",
+    "options": [
+      "500",
+      "1.0",
+      "0.2",
+      "2.0"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1462,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5), then P(X = 5) equals approximately:",
+    "options": [
+      "0.2632",
+      "0.1755",
+      "0.1462",
+      "0.0877"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1463,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 4), then P(X = 0) equals approximately:",
+    "options": [
+      "0.0366",
+      "0.0733",
+      "0.9817",
+      "0.0183"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1464,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5), then P(X = 6) equals approximately:",
+    "options": [
+      "0.1044",
+      "0.0731",
+      "0.1462",
+      "0.2193"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1465,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 6), then P(X = 2) equals:",
+    "options": [
+      "e^(-6)\u00b76/2!",
+      "e^(-6)\u00b76\u00b2",
+      "e^(-6)\u00b76\u00b2/2!",
+      "e^(-2)\u00b76\u00b2/2!"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1466,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Amna finds that the number of customers arriving per minute at a busy call center follows a Poisson distribution with mean 4. What are E(X) and Var(X) respectively?",
+    "options": [
+      "2.0",
+      "4 and 4",
+      "16",
+      "8"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1467,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A help desk receives an average of 18 tickets per hour. The expected number of tickets in a 30-minute period is:",
+    "options": [
+      "540",
+      "18",
+      "9.0",
+      "18.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1468,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5) and Y ~ Poisson(\u03bb = 5) are independent, then X + Y follows:",
+    "options": [
+      "Poisson(\u03bb = 10)",
+      "Binomial(n = 10, p = 0.5)",
+      "Poisson(\u03bb = 25)",
+      "Poisson(\u03bb = 0)"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1469,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A binomial experiment has n = 2000 trials with success probability p = 0.002 (n large, p small). Using the Poisson approximation, the appropriate parameter \u03bb for this distribution is:",
+    "options": [
+      "4.0",
+      "3.99",
+      "8.0",
+      "2000"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1470,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Talha manages a software startup's helpdesk which receives an average of 12 requests per hour. What is the expected number of requests in a 20-minute period?",
+    "options": [
+      "4.0",
+      "24",
+      "12",
+      "8.0"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1471,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Faisal finds that the number of typos per page in a manuscript follows Poisson(\u03bb=6). What is the probability that a randomly chosen page has AT LEAST one typo?",
+    "options": [
+      "0.9975",
+      "0.4988",
+      "0.0025",
+      "1.0975"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1472,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 2), then E(X) and Var(X) are respectively:",
+    "options": [
+      "2 and 2",
+      "2 and 4",
+      "1.41 and 2",
+      "4 and 2"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1473,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5) and Y ~ Poisson(\u03bb = 4) are independent, then X + Y follows:",
+    "options": [
+      "Poisson(\u03bb = 1)",
+      "Poisson(\u03bb = 20)",
+      "Poisson(\u03bb = 9)",
+      "Binomial(n = 9, p = 0.5)"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1474,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 6), then P(X = 0) equals approximately:",
+    "options": [
+      "0.0025",
+      "0.005",
+      "0.0149",
+      "0.9975"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1475,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Sadia models rare production defects at a factory line with n = 400 units and defect probability p = 0.005 per unit (n large, p small). Using the Poisson approximation, what is the appropriate \u03bb?",
+    "options": [
+      "0.5",
+      "2.0",
+      "400",
+      "4.0"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1476,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A help desk receives an average of 12 tickets per hour. The expected number of tickets in a 30-minute period is:",
+    "options": [
+      "12.0",
+      "360",
+      "12",
+      "6.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1477,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5), then E(X) and Var(X) are respectively:",
+    "options": [
+      "2.24 and 5",
+      "25 and 5",
+      "5 and 5",
+      "5 and 25"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1478,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 7), then P(X \u2265 1) equals approximately:",
+    "options": [
+      "0.4995",
+      "0.0064",
+      "0.9991",
+      "0.0009"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1479,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 4), then P(X = 2) equals:",
+    "options": [
+      "e^(-4)\u00b74\u00b2",
+      "e^(-2)\u00b74\u00b2/2!",
+      "e^(-4)\u00b74\u00b2/2!",
+      "e^(-4)\u00b74/2!"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1480,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A help desk receives an average of 9 tickets per hour. The expected number of tickets in a 20-minute period is:",
+    "options": [
+      "6.0",
+      "3.0",
+      "180",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1481,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 2) and Y ~ Poisson(\u03bb = 2) are independent, then X + Y follows:",
+    "options": [
+      "Poisson(\u03bb = 0)",
+      "Poisson(\u03bb = 4)",
+      "Poisson(\u03bb = 3)",
+      "Binomial(n = 4, p = 0.5)"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1482,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Mariam manages a neighborhood clinic which receives an average of 9 requests per hour. What is the expected number of requests in a 40-minute period?",
+    "options": [
+      "12.0",
+      "6.0",
+      "18",
+      "9"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1483,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 3), then P(X = 6) equals approximately:",
+    "options": [
+      "0.0756",
+      "0.0504",
+      "0.0252",
+      "0.0216"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1484,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 8), then E(X) and Var(X) are respectively:",
+    "options": [
+      "2.83 and 8",
+      "64 and 8",
+      "8 and 8",
+      "8 and 64"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1485,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 7), then P(X = 0) equals approximately:",
+    "options": [
+      "0.0018",
+      "0.9991",
+      "0.0064",
+      "0.0009"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1486,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A help desk receives an average of 15 tickets per hour. The expected number of tickets in a 15-minute period is:",
+    "options": [
+      "7.5",
+      "15",
+      "225",
+      "3.75"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1487,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 7), then P(X = 1) equals approximately:",
+    "options": [
+      "0.0223",
+      "0.0032",
+      "0.0064",
+      "0.0096"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1488,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Rabia manages a delivery courier hub which receives an average of 18 requests per hour. What is the expected number of requests in a 10-minute period?",
+    "options": [
+      "3.0",
+      "6.0",
+      "36",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1489,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Laiba finds that the number of customers arriving per minute at a city hospital's ER follows a Poisson distribution with mean 10. What are E(X) and Var(X) respectively?",
+    "options": [
+      "20",
+      "100",
+      "3.162",
+      "10 and 10"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1490,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 2), then P(X = 2) equals:",
+    "options": [
+      "e^(-2)\u00b72\u00b2/2!",
+      "e^(-2)\u00b72\u00b2",
+      "e^(-2)\u00b72/2!",
+      "e^(-3)\u00b72\u00b2/2!"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1491,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 7), then P(X = 2) equals:",
+    "options": [
+      "e^(-7)\u00b77\u00b2",
+      "e^(-7)\u00b77\u00b2/2!",
+      "e^(-2)\u00b77\u00b2/2!",
+      "e^(-7)\u00b77/2!"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1492,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Waleed finds that the number of typos per page in a manuscript follows Poisson(\u03bb=3). What is the probability that a randomly chosen page has AT LEAST one typo?",
+    "options": [
+      "1.0502",
+      "0.4751",
+      "0.0498",
+      "0.9502"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1493,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Danish records that the number of equipment failures per week at a toll plaza follows Poisson(\u03bb=5). What is the probability of exactly 3 failures in a week?",
+    "options": [
+      "0.1755",
+      "0.1404",
+      "0.2808",
+      "0.0842"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1494,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A binomial experiment has n = 2000 trials with success probability p = 0.001 (n large, p small). Using the Poisson approximation, the appropriate parameter \u03bb for this distribution is:",
+    "options": [
+      "1.0",
+      "2000",
+      "4.0",
+      "2.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1495,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A binomial experiment has n = 1000 trials with success probability p = 0.005 (n large, p small). Using the Poisson approximation, the appropriate parameter \u03bb for this distribution is:",
+    "options": [
+      "4.97",
+      "1000",
+      "10.0",
+      "5.0"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1496,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 3), then P(X = 2) equals:",
+    "options": [
+      "e^(-2)\u00b73\u00b2/2!",
+      "e^(-3)\u00b73\u00b2/2!",
+      "e^(-3)\u00b73\u00b2",
+      "e^(-3)\u00b73/2!"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1497,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5), then P(X = 2) equals:",
+    "options": [
+      "e^(-2)\u00b75\u00b2/2!",
+      "e^(-5)\u00b75\u00b2/2!",
+      "e^(-5)\u00b75/2!",
+      "e^(-5)\u00b75\u00b2"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1498,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Sobia tracks two independent Poisson processes at a customer service helpdesk: incoming calls with rate \u03bb=5 per hour and incoming emails with rate \u03bb=3 per hour. What distribution does the TOTAL number of contacts (calls + emails) per hour follow?",
+    "options": [
+      "2",
+      "15",
+      "5",
+      "Poisson(\u03bb = 8)"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1499,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 6), then P(X \u2265 1) equals approximately:",
+    "options": [
+      "0.9975",
+      "0.4988",
+      "0.0149",
+      "0.0025"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1500,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 3) and Y ~ Poisson(\u03bb = 5) are independent, then X + Y follows:",
+    "options": [
+      "Poisson(\u03bb = 2)",
+      "Poisson(\u03bb = 8)",
+      "Binomial(n = 8, p = 0.5)",
+      "Poisson(\u03bb = 15)"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1501,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A binomial experiment has n = 200 trials with success probability p = 0.01 (n large, p small). Using the Poisson approximation, the appropriate parameter \u03bb for this distribution is:",
+    "options": [
+      "1.98",
+      "2.0",
+      "200",
+      "4.0"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1502,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Ayesha records that the number of equipment failures per week at a bank branch follows Poisson(\u03bb=6). What is the probability of exactly 2 failures in a week?",
+    "options": [
+      "0.0892",
+      "0.0746",
+      "0.0446",
+      "0.0149"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1503,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Salman models rare production defects at a factory line with n = 1000 units and defect probability p = 0.004 per unit (n large, p small). Using the Poisson approximation, what is the appropriate \u03bb?",
+    "options": [
+      "8.0",
+      "1000",
+      "4.0",
+      "0.4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1504,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A help desk receives an average of 15 tickets per hour. The expected number of tickets in a 10-minute period is:",
+    "options": [
+      "2.5",
+      "5.0",
+      "15",
+      "150"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1505,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 6), then E(X) and Var(X) are respectively:",
+    "options": [
+      "6 and 36",
+      "6 and 6",
+      "36 and 6",
+      "2.45 and 6"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1506,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 8), then P(X = 0) equals approximately:",
+    "options": [
+      "0.0007",
+      "0.0027",
+      "0.0003",
+      "0.9997"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1507,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 2), then P(X = 0) equals approximately:",
+    "options": [
+      "0.2707",
+      "0.1353",
+      "0.0677",
+      "0.203"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1508,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 9), then E(X) and Var(X) are respectively:",
+    "options": [
+      "9 and 81",
+      "81 and 9",
+      "3.00 and 9",
+      "9 and 9"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1509,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5) and Y ~ Poisson(\u03bb = 3) are independent, then X + Y follows:",
+    "options": [
+      "Poisson(\u03bb = 2)",
+      "Poisson(\u03bb = 15)",
+      "Binomial(n = 8, p = 0.5)",
+      "Poisson(\u03bb = 8)"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1510,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 3), then E(X) and Var(X) are respectively:",
+    "options": [
+      "9 and 3",
+      "3 and 9",
+      "1.73 and 3",
+      "3 and 3"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1511,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A binomial experiment has n = 200 trials with success probability p = 0.001 (n large, p small). Using the Poisson approximation, the appropriate parameter \u03bb for this distribution is:",
+    "options": [
+      "0.4",
+      "-0.5",
+      "0.2",
+      "200"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1512,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Ahsan finds that the number of typos per page in a manuscript follows Poisson(\u03bb=5). What is the probability that a randomly chosen page has AT LEAST one typo?",
+    "options": [
+      "1.0933",
+      "0.0067",
+      "0.4966",
+      "0.9933"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1513,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 3), then P(X = 0) equals approximately:",
+    "options": [
+      "0.9502",
+      "0.1494",
+      "0.0498",
+      "0.0996"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1514,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 8), then P(X = 2) equals:",
+    "options": [
+      "e^(-8)\u00b78\u00b2/2!",
+      "e^(-8)\u00b78\u00b2",
+      "e^(-2)\u00b78\u00b2/2!",
+      "e^(-8)\u00b78/2!"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1515,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Nida records that the number of equipment failures per week at an online electronics store follows Poisson(\u03bb=4). What is the probability of exactly 5 failures in a week?",
+    "options": [
+      "0.3126",
+      "0.1954",
+      "0.1042",
+      "0.1563"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1516,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "Fatima finds that the number of customers arriving per minute at a downtown bakery follows a Poisson distribution with mean 7. What are E(X) and Var(X) respectively?",
+    "options": [
+      "2.646",
+      "14",
+      "49",
+      "7 and 7"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1517,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 2) and Y ~ Poisson(\u03bb = 3) are independent, then X + Y follows:",
+    "options": [
+      "Poisson(\u03bb = 6)",
+      "Poisson(\u03bb = 5)",
+      "Binomial(n = 5, p = 0.5)",
+      "Poisson(\u03bb = 1)"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1518,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "A binomial experiment has n = 200 trials with success probability p = 0.005 (n large, p small). Using the Poisson approximation, the appropriate parameter \u03bb for this distribution is:",
+    "options": [
+      "0.99",
+      "200",
+      "1.0",
+      "2.0"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1519,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 5), then P(X \u2265 1) equals approximately:",
+    "options": [
+      "0.9933",
+      "0.4966",
+      "0.0337",
+      "0.0067"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1520,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 4), then P(X \u2265 1) equals approximately:",
+    "options": [
+      "0.9817",
+      "0.0733",
+      "0.4908",
+      "0.0183"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1521,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 7), then P(X = 4) equals approximately:",
+    "options": [
+      "0.0456",
+      "0.0912",
+      "0.1368",
+      "0.1277"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1522,
+    "subject": "Computational Stats",
+    "sectionId": 6,
+    "sectionName": "Poisson Distribution",
+    "question": "If X ~ Poisson(\u03bb = 4), then E(X) and Var(X) are respectively:",
+    "options": [
+      "2.00 and 4",
+      "4 and 16",
+      "4 and 4",
+      "16 and 4"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1523,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A parent node has entropy 0.89 bits. A split produces two child nodes with entropies 0.32 and 0.9 bits, weighted by 0.69 and 0.31 respectively. The information gain from this split is:",
+    "options": [
+      "0.39",
+      "0.5",
+      "0.49",
+      "1.39"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1524,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary random variable with P(0) = 0.11 and P(1) = 0.89, the entropy H(X) is approximately:",
+    "options": [
+      "1.000 bits",
+      "0.35 bits",
+      "0.5 bits",
+      "0.7 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1525,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.38, 0.46, and 0.15. The entropy of this dataset is closest to:",
+    "options": [
+      "1.58 bits",
+      "1.76 bits",
+      "1.16 bits",
+      "1.46 bits"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1526,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Distribution A has class probabilities (0.91, 0.09) and Distribution B has class probabilities (0.51, 0.49). Which distribution has higher entropy?",
+    "options": [
+      "Distribution A",
+      "Distribution B",
+      "Cannot be determined",
+      "Both have equal entropy"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1527,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Distribution A has class probabilities (0.62, 0.38) and Distribution B has class probabilities (0.5, 0.5). Which distribution has higher entropy?",
+    "options": [
+      "Distribution B",
+      "Both have equal entropy",
+      "Distribution A",
+      "Cannot be determined"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1528,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Bilal is training a decision tree to predict equipment failure. The parent node has entropy 0.95 bits, and a candidate split produces two children with entropies 0.3 and 0.6 bits, weighted 0.6 and 0.4. What is the information gain from this split?",
+    "options": [
+      "1.37",
+      "1.06",
+      "0.42",
+      "0.53"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1529,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary random variable with P(0) = 0.2 and P(1) = 0.8, the entropy H(X) is approximately:",
+    "options": [
+      "0.572 bits",
+      "0.922 bits",
+      "0.722 bits",
+      "1.000 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1530,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary random variable with P(0) = 0.34 and P(1) = 0.66, the entropy H(X) is approximately:",
+    "options": [
+      "0.775 bits",
+      "1.000 bits",
+      "0.925 bits",
+      "1.125 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1531,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Distribution A has class probabilities (0.91, 0.09) and Distribution B has class probabilities (0.73, 0.27). Which distribution has higher entropy?",
+    "options": [
+      "Both have equal entropy",
+      "Distribution B",
+      "Distribution A",
+      "Cannot be determined"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1532,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A parent node has entropy 1.39 bits. A split produces two child nodes with entropies 0.18 and 0.82 bits, weighted by 0.53 and 0.47 respectively. The information gain from this split is:",
+    "options": [
+      "1.871",
+      "0.481",
+      "1.009",
+      "0.909"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1533,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Fatima analyzes a product-rating dataset at a downtown bakery with three classes ('Low', 'Medium', 'High' satisfaction) in proportions 0.33, 0.33, and 0.34. What is the entropy of this dataset, approximately (in bits)?",
+    "options": [
+      "1.735",
+      "0.792",
+      "1.585",
+      "1.885"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1534,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.2, 0.2, and 0.6. The entropy of this dataset is closest to:",
+    "options": [
+      "1.07 bits",
+      "1.58 bits",
+      "1.37 bits",
+      "1.67 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1535,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.33, 0.17, and 0.5. The entropy of this dataset is closest to:",
+    "options": [
+      "1.58 bits",
+      "1.46 bits",
+      "1.16 bits",
+      "1.76 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1536,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a discrete random variable with 4 equally likely outcomes, the entropy is:",
+    "options": [
+      "4 bits",
+      "log\u2082(4) = 2 bits",
+      "log\u2082(4)\u00b2 bits",
+      "1/4 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1537,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Adeel, a data scientist at a fire station, is building a churn-prediction dataset containing 15 'churned' customers and 20 'retained' customers. What is the entropy of this dataset (in bits), approximately?",
+    "options": [
+      "0.985",
+      "0.492",
+      "1.0",
+      "1.185"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1538,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset contains 19 positive and 10 negative examples. The entropy of this dataset is approximately:",
+    "options": [
+      "0.829 bits",
+      "0.929 bits",
+      "1.079 bits",
+      "1.000 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1539,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Hassan splits a customer-retention dataset into two branches with entropies 0.5 and 0.8 bits, containing 40% and 60% of the samples respectively. What is the weighted average entropy of the resulting branches?",
+    "options": [
+      "0.65",
+      "0.88",
+      "0.68",
+      "1.3"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1540,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary classification with class probability p = 0.75, the Gini impurity equals:",
+    "options": [
+      "0.375",
+      "0.1875",
+      "0.625",
+      "-0.381"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1541,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A parent node has entropy 1.48 bits. A split produces two child nodes with entropies 0.43 and 0.56 bits, weighted by 0.34 and 0.66 respectively. The information gain from this split is:",
+    "options": [
+      "1.996",
+      "0.516",
+      "1.064",
+      "0.964"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1542,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary classification with class probability p = 0.4, the Gini impurity equals:",
+    "options": [
+      "-0.29",
+      "0.24",
+      "0.52",
+      "0.48"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1543,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.35, 0.29, and 0.35. The entropy of this dataset is closest to:",
+    "options": [
+      "1.88 bits",
+      "0.64 bits",
+      "1.58 bits",
+      "1.28 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1544,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a discrete random variable with 16 equally likely outcomes, the entropy is:",
+    "options": [
+      "16 bits",
+      "log\u2082(16) = 4 bits",
+      "log\u2082(16)\u00b2 bits",
+      "1/16 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1545,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A split creates two child nodes with entropies 0.69 and 0.32 bits, and weights 0.28 and 0.72 respectively (proportion of samples in each child). The weighted average entropy of the children is:",
+    "options": [
+      "0.505",
+      "0.424",
+      "1.01",
+      "0.524"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1546,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset contains 15 positive and 20 negative examples. The entropy of this dataset is approximately:",
+    "options": [
+      "0.885 bits",
+      "0.985 bits",
+      "1.000 bits",
+      "1.135 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1547,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a discrete random variable with 5 equally likely outcomes, the entropy is:",
+    "options": [
+      "5 bits",
+      "log\u2082(5)\u00b2 bits",
+      "1/5 bits",
+      "log\u2082(5) = 2.322 bits"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1548,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.2, 0.6, and 0.2. The entropy of this dataset is closest to:",
+    "options": [
+      "1.07 bits",
+      "1.58 bits",
+      "1.67 bits",
+      "1.37 bits"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1549,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset contains 12 positive and 10 negative examples. The entropy of this dataset is approximately:",
+    "options": [
+      "1.000 bits",
+      "1.144 bits",
+      "0.994 bits",
+      "0.894 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1550,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary random variable with P(0) = 0.41 and P(1) = 0.59, the entropy H(X) is approximately:",
+    "options": [
+      "1.177 bits",
+      "0.977 bits",
+      "1.000 bits",
+      "0.827 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1551,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A split creates two child nodes with entropies 0.38 and 0.38 bits, and weights 0.49 and 0.51 respectively (proportion of samples in each child). The weighted average entropy of the children is:",
+    "options": [
+      "0.38",
+      "0.48",
+      "0.76",
+      "-0.38"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1552,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A split creates two child nodes with entropies 0.14 and 0.42 bits, and weights 0.49 and 0.51 respectively (proportion of samples in each child). The weighted average entropy of the children is:",
+    "options": [
+      "0.56",
+      "0.28",
+      "0.283",
+      "0.383"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1553,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Distribution A has class probabilities (0.58, 0.42) and Distribution B has class probabilities (0.9, 0.1). Which distribution has higher entropy?",
+    "options": [
+      "Cannot be determined",
+      "Distribution B",
+      "Both have equal entropy",
+      "Distribution A"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1554,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.3, 0.3, and 0.4. The entropy of this dataset is closest to:",
+    "options": [
+      "1.58 bits",
+      "1.27 bits",
+      "1.57 bits",
+      "1.87 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1555,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A parent node has entropy 1.39 bits. A split produces two child nodes with entropies 0.15 and 0.55 bits, weighted by 0.43 and 0.57 respectively. The information gain from this split is:",
+    "options": [
+      "1.112",
+      "1.012",
+      "0.378",
+      "1.768"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1556,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset contains 4 positive and 12 negative examples. The entropy of this dataset is approximately:",
+    "options": [
+      "0.961 bits",
+      "0.811 bits",
+      "1.000 bits",
+      "0.711 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1557,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Amna analyzes a product-rating dataset at a busy call center with three classes ('Low', 'Medium', 'High' satisfaction) in proportions 0.4, 0.4, and 0.2. What is the entropy of this dataset, approximately (in bits)?",
+    "options": [
+      "1.822",
+      "1.585",
+      "0.761",
+      "1.522"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1558,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Kamran builds a spam filter where an incoming email is spam with probability 0.11 and not spam with probability 0.89. What is the entropy H(X) of this binary outcome, approximately?",
+    "options": [
+      "1.0",
+      "0.5",
+      "0.58",
+      "0.11"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1559,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a discrete random variable with 6 equally likely outcomes, the entropy is:",
+    "options": [
+      "1/6 bits",
+      "6 bits",
+      "log\u2082(6) = 2.585 bits",
+      "log\u2082(6)\u00b2 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1560,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Zainab evaluates a loan-approval decision tree node where the probability of 'approved' is 0.73 (binary classification). What is the Gini impurity of this node?",
+    "options": [
+      "0.73",
+      "0.1971",
+      "0.3942",
+      "0.27"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1561,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.33, 0.27, and 0.4. The entropy of this dataset is closest to:",
+    "options": [
+      "1.27 bits",
+      "1.57 bits",
+      "1.87 bits",
+      "1.58 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1562,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Distribution A has class probabilities (0.64, 0.36) and Distribution B has class probabilities (0.93, 0.07). Which distribution has higher entropy?",
+    "options": [
+      "Distribution A",
+      "Distribution B",
+      "Both have equal entropy",
+      "Cannot be determined"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1563,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A parent node has entropy 1.13 bits. A split produces two child nodes with entropies 0.55 and 0.83 bits, weighted by 0.33 and 0.67 respectively. The information gain from this split is:",
+    "options": [
+      "1.868",
+      "0.492",
+      "0.392",
+      "0.738"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1564,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary classification with class probability p = 0.65, the Gini impurity equals:",
+    "options": [
+      "0.545",
+      "0.455",
+      "-0.313",
+      "0.2275"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1565,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary random variable with P(0) = 0.72 and P(1) = 0.28, the entropy H(X) is approximately:",
+    "options": [
+      "1.000 bits",
+      "0.855 bits",
+      "1.055 bits",
+      "0.705 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1566,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Junaid builds a spam filter where an incoming email is spam with probability 0.34 and not spam with probability 0.66. What is the entropy H(X) of this binary outcome, approximately?",
+    "options": [
+      "1.85",
+      "1.0",
+      "0.34",
+      "0.925"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1567,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.67, 0.17, and 0.17. The entropy of this dataset is closest to:",
+    "options": [
+      "1.58 bits",
+      "1.55 bits",
+      "1.25 bits",
+      "0.95 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1568,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Iqra analyzes a product-rating dataset at a 24-hour pharmacy with three classes ('Low', 'Medium', 'High' satisfaction) in proportions 0.2, 0.5, and 0.3. What is the entropy of this dataset, approximately (in bits)?",
+    "options": [
+      "1.785",
+      "0.743",
+      "1.585",
+      "1.485"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1569,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.38, 0.23, and 0.38. The entropy of this dataset is closest to:",
+    "options": [
+      "1.58 bits",
+      "1.55 bits",
+      "1.25 bits",
+      "1.85 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1570,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Distribution A has class probabilities (0.87, 0.13) and Distribution B has class probabilities (0.64, 0.36). Which distribution has higher entropy?",
+    "options": [
+      "Cannot be determined",
+      "Distribution B",
+      "Distribution A",
+      "Both have equal entropy"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1571,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a discrete random variable with 3 equally likely outcomes, the entropy is:",
+    "options": [
+      "log\u2082(3)\u00b2 bits",
+      "3 bits",
+      "log\u2082(3) = 1.585 bits",
+      "1/3 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1572,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Rida is training a decision tree to predict equipment failure. The parent node has entropy 1.2 bits, and a candidate split produces two children with entropies 0.4 and 0.7 bits, weighted 0.5 and 0.5. What is the information gain from this split?",
+    "options": [
+      "0.65",
+      "1.3",
+      "1.75",
+      "0.55"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1573,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary random variable with P(0) = 0.9 and P(1) = 0.1, the entropy H(X) is approximately:",
+    "options": [
+      "0.669 bits",
+      "0.469 bits",
+      "0.319 bits",
+      "1.000 bits"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1574,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary random variable with P(0) = 0.52 and P(1) = 0.48, the entropy H(X) is approximately:",
+    "options": [
+      "0.849 bits",
+      "1.000 bits",
+      "1.199 bits",
+      "0.999 bits"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1575,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Zara, a data scientist at a highway checkpoint, is building a churn-prediction dataset containing 19 'churned' customers and 10 'retained' customers. What is the entropy of this dataset (in bits), approximately?",
+    "options": [
+      "1.0",
+      "0.929",
+      "1.129",
+      "0.465"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1576,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A split creates two child nodes with entropies 0.63 and 0.64 bits, and weights 0.35 and 0.65 respectively (proportion of samples in each child). The weighted average entropy of the children is:",
+    "options": [
+      "0.737",
+      "0.635",
+      "1.27",
+      "0.637"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1577,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A parent node has entropy 1.39 bits. A split produces two child nodes with entropies 0.59 and 0.73 bits, weighted by 0.62 and 0.38 respectively. The information gain from this split is:",
+    "options": [
+      "2.033",
+      "0.747",
+      "0.847",
+      "0.643"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1578,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary random variable with P(0) = 0.78 and P(1) = 0.22, the entropy H(X) is approximately:",
+    "options": [
+      "0.76 bits",
+      "0.96 bits",
+      "0.61 bits",
+      "1.000 bits"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1579,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary classification with class probability p = 0.31, the Gini impurity equals:",
+    "options": [
+      "0.4278",
+      "0.2139",
+      "0.5722",
+      "-0.3364"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1580,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.33, 0.33, and 0.33. The entropy of this dataset is closest to:",
+    "options": [
+      "1.58 bits",
+      "1.88 bits",
+      "0.64 bits",
+      "1.28 bits"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1581,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary classification with class probability p = 0.73, the Gini impurity equals:",
+    "options": [
+      "0.3942",
+      "-0.3649",
+      "0.1971",
+      "0.6058"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1582,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a discrete random variable with 8 equally likely outcomes, the entropy is:",
+    "options": [
+      "8 bits",
+      "log\u2082(8)\u00b2 bits",
+      "log\u2082(8) = 3 bits",
+      "1/8 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1583,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Noor evaluates a loan-approval decision tree node where the probability of 'approved' is 0.65 (binary classification). What is the Gini impurity of this node?",
+    "options": [
+      "0.35",
+      "0.65",
+      "0.2275",
+      "0.455"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1584,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A dataset has three classes with proportions 0.27, 0.55, and 0.18. The entropy of this dataset is closest to:",
+    "options": [
+      "1.74 bits",
+      "1.58 bits",
+      "1.44 bits",
+      "1.14 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1585,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A split creates two child nodes with entropies 0.43 and 0.43 bits, and weights 0.23 and 0.77 respectively (proportion of samples in each child). The weighted average entropy of the children is:",
+    "options": [
+      "0.53",
+      "0.43",
+      "0.86",
+      "-0.33"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1586,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A split creates two child nodes with entropies 0.54 and 0.87 bits, and weights 0.3 and 0.7 respectively (proportion of samples in each child). The weighted average entropy of the children is:",
+    "options": [
+      "0.871",
+      "0.705",
+      "1.41",
+      "0.771"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1587,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Distribution A has class probabilities (0.92, 0.08) and Distribution B has class probabilities (0.58, 0.42). Which distribution has higher entropy?",
+    "options": [
+      "Distribution B",
+      "Cannot be determined",
+      "Both have equal entropy",
+      "Distribution A"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1588,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary classification with class probability p = 0.35, the Gini impurity equals:",
+    "options": [
+      "0.2275",
+      "-0.313",
+      "0.455",
+      "0.545"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1589,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Imran splits a customer-retention dataset into two branches with entropies 0.3 and 0.65 bits, containing 55% and 45% of the samples respectively. What is the weighted average entropy of the resulting branches?",
+    "options": [
+      "0.658",
+      "0.458",
+      "0.95",
+      "0.475"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1590,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Sana, a data scientist at a coffee shop, is building a churn-prediction dataset containing 4 'churned' customers and 12 'retained' customers. What is the entropy of this dataset (in bits), approximately?",
+    "options": [
+      "0.811",
+      "1.011",
+      "1.0",
+      "0.406"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1591,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "If H(X) = 3 bits, H(Y) = 4 bits, and X and Y are independent, then the joint entropy H(X,Y) equals:",
+    "options": [
+      "1 bits",
+      "12 bits",
+      "4 bits",
+      "7 bits"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1592,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "A split creates two child nodes with entropies 0.61 and 0.36 bits, and weights 0.34 and 0.66 respectively (proportion of samples in each child). The weighted average entropy of the children is:",
+    "options": [
+      "0.97",
+      "0.445",
+      "0.545",
+      "0.485"
+    ],
+    "answer": 1,
+    "explanation": ""
+  },
+  {
+    "id": 1593,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a discrete random variable with 2 equally likely outcomes, the entropy is:",
+    "options": [
+      "log\u2082(2)\u00b2 bits",
+      "2 bits",
+      "1/2 bits",
+      "log\u2082(2) = 1 bits"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1594,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "For a binary classification with class probability p = 0.85, the Gini impurity equals:",
+    "options": [
+      "0.255",
+      "-0.483",
+      "0.745",
+      "0.1275"
+    ],
+    "answer": 0,
+    "explanation": ""
+  },
+  {
+    "id": 1595,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Usman evaluates a loan-approval decision tree node where the probability of 'approved' is 0.4 (binary classification). What is the Gini impurity of this node?",
+    "options": [
+      "0.24",
+      "0.6",
+      "0.4",
+      "0.48"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1596,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "If H(X) = 3 bits, H(Y) = 2 bits, and X and Y are independent, then the joint entropy H(X,Y) equals:",
+    "options": [
+      "6 bits",
+      "1 bits",
+      "3 bits",
+      "5 bits"
+    ],
+    "answer": 3,
+    "explanation": ""
+  },
+  {
+    "id": 1597,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "If H(X) = 2 bits, H(Y) = 4 bits, and X and Y are independent, then the joint entropy H(X,Y) equals:",
+    "options": [
+      "4 bits",
+      "2 bits",
+      "6 bits",
+      "8 bits"
+    ],
+    "answer": 2,
+    "explanation": ""
+  },
+  {
+    "id": 1598,
+    "subject": "Computational Stats",
+    "sectionId": 7,
+    "sectionName": "Entropy & Information Theory",
+    "question": "Hina builds a spam filter where an incoming email is spam with probability 0.78 and not spam with probability 0.22. What is the entropy H(X) of this binary outcome, approximately?",
+    "options": [
+      "1.52",
+      "1.0",
+      "0.76",
+      "0.22"
+    ],
+    "answer": 2,
+    "explanation": ""
   }
 ];
-
-if (typeof module !== "undefined" && module.exports) {
-  module.exports = mcqsData;
-}
