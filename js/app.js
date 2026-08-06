@@ -95,18 +95,23 @@ class UniversalQuizApp {
   }
 
   async loadQuestionsForSubject(subj) {
-    let allQuestions = await window.quizDataManager.getQuestions(subj);
+    let rawSubjectQuestions = await window.quizDataManager.getQuestions(subj);
+
+    // Update the Question Count dropdown dynamically based on this subject total
+    this.updateQuestionCountDropdown(rawSubjectQuestions.length, subj);
 
     // Shuffle questions randomly
-    allQuestions = this.shuffleArray(allQuestions);
+    let allQuestions = this.shuffleArray(rawSubjectQuestions);
 
-    // Filter by selected quiz length (20, 50, or 100)
+    // Filter by selected quiz length
     const countSelector = document.getElementById('question-count-selector');
     const selectedCountVal = countSelector ? countSelector.value : '20';
 
-    const targetCount = parseInt(selectedCountVal, 10);
-    if (!isNaN(targetCount) && targetCount > 0) {
-      allQuestions = allQuestions.slice(0, targetCount);
+    if (selectedCountVal !== 'all') {
+      const targetCount = parseInt(selectedCountVal, 10);
+      if (!isNaN(targetCount) && targetCount > 0) {
+        allQuestions = allQuestions.slice(0, targetCount);
+      }
     }
 
     // Shuffle option choices for EVERY question so correct answer isn't always Option A
@@ -123,6 +128,39 @@ class UniversalQuizApp {
     
     const totalEl = document.getElementById('stat-total-mcqs');
     if (totalEl) totalEl.textContent = this.mcqs.length;
+  }
+
+  updateQuestionCountDropdown(totalSubjectCount, subjName) {
+    const countSelector = document.getElementById('question-count-selector');
+    if (!countSelector) return;
+
+    if (countSelector.dataset.activeSubject === subjName && countSelector.dataset.activeCount == totalSubjectCount) {
+      return;
+    }
+
+    const previousVal = countSelector.value;
+
+    const basePresets = [20, 50, 100, 200, 500];
+    const validPresets = basePresets.filter(p => p < totalSubjectCount);
+
+    let optionsHtml = validPresets.map(p => `<option value="${p}">${p} MCQs</option>`).join('');
+
+    // Add exact total MCQs for this subject option
+    optionsHtml += `<option value="${totalSubjectCount}">${totalSubjectCount} MCQs (All ${subjName})</option>`;
+    
+    // Add All MCQs option if different
+    optionsHtml += `<option value="all">All ${totalSubjectCount} MCQs</option>`;
+
+    countSelector.innerHTML = optionsHtml;
+    countSelector.dataset.activeSubject = subjName;
+    countSelector.dataset.activeCount = totalSubjectCount;
+
+    const availableValues = Array.from(countSelector.options).map(o => o.value);
+    if (availableValues.includes(previousVal)) {
+      countSelector.value = previousVal;
+    } else {
+      countSelector.value = '20';
+    }
   }
 
   shuffleQuestionOptions(q) {
