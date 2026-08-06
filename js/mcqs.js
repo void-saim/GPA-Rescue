@@ -1,1534 +1,6 @@
 const mcqsData = [
   {
     "id": 1,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "Hafiz Muhammad Umar Munir has completed writing a program in assembly language. Which software should be used to translate it into machine language before execution?",
-    "options": [
-      "Compiler",
-      "Linker",
-      "Interpreter",
-      "Assembler"
-    ],
-    "answer": 3,
-    "explanation": "An Assembler is a computer program that translates assembly language statement code into executable machine code.",
-    "subject": "C++"
-  },
-  {
-    "id": 2,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "A software trainer asks students to use a translator that executes the program immediately after translating each statement, making debugging easier. Which translator best fits this?",
-    "options": [
-      "Linker",
-      "Interpreter",
-      "Compiler",
-      "Assembler"
-    ],
-    "answer": 1,
-    "explanation": "An Interpreter translates and executes code line-by-line immediately, allowing programmers to pinpoint errors on specific lines quickly during debugging.",
-    "subject": "C++"
-  },
-  {
-    "id": 3,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "A software company develops an application that customers will execute thousands of times without modifying its source code. Which approach is most suitable?",
-    "options": [
-      "Interpreting every time",
-      "Assembler",
-      "Compiling before distribution",
-      "Converting to assembly"
-    ],
-    "answer": 2,
-    "explanation": "Compiling translates the source code once into an executable binary file (.exe), which executes directly on the CPU at maximum speed without re-translation.",
-    "subject": "C++"
-  },
-  {
-    "id": 4,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "Which statement best describes object code?",
-    "options": [
-      "Final executable",
-      "Original program",
-      "Translated version produced before final executable",
-      "Comments"
-    ],
-    "answer": 2,
-    "explanation": "Object code (.obj or .o) is the machine-readable code produced by a compiler from source code before the linker combines it into a final standalone executable.",
-    "subject": "C++"
-  },
-  {
-    "id": 5,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "Which statement correctly distinguishes a high-level language from a low-level language?",
-    "options": [
-      "High-level languages are easier for humans and machine-independent.",
-      "Written in binary.",
-      "Execute without processors.",
-      "Low-level is more portable."
-    ],
-    "answer": 0,
-    "explanation": "High-level languages (like C++, Python, Java) use human-readable syntax and are portable across different CPU architectures.",
-    "subject": "C++"
-  },
-  {
-    "id": 6,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "Which statement best explains portability in programming?",
-    "options": [
-      "Executes without translation.",
-      "Moved to another compatible platform with little/no modification.",
-      "Occupies less memory.",
-      "Runs faster."
-    ],
-    "answer": 1,
-    "explanation": "Portability refers to the capability of software to be moved from one hardware or operating system environment to another with minimal code changes.",
-    "subject": "C++"
-  },
-  {
-    "id": 7,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "Which of the following tasks is most likely to require assembly language?",
-    "options": [
-      "Online shopping site",
-      "Attendance system",
-      "Firmware for direct hardware control",
-      "Library database"
-    ],
-    "answer": 2,
-    "explanation": "Assembly language provides low-level control over register manipulation and precise hardware instructions needed in microcontroller firmware and OS kernels.",
-    "subject": "C++"
-  },
-  {
-    "id": 8,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "Before a C++ program can become an executable application, it must first be translated. What is the original program called?",
-    "options": [
-      "Object code",
-      "Executable code",
-      "Source code",
-      "Machine code"
-    ],
-    "answer": 2,
-    "explanation": "The human-written code written in C++ files (.cpp) is called source code.",
-    "subject": "C++"
-  },
-  {
-    "id": 9,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "Muhammad Wajid Wali corrected a logical mistake in his C++ source code after compiling it successfully. What should he do before running the updated program?",
-    "options": [
-      "Recompile the source code.",
-      "Translate using an assembler.",
-      "Execute the old executable.",
-      "Restart the compiler."
-    ],
-    "answer": 0,
-    "explanation": "Any modification made to the source code requires recompilation so that changes are compiled into a new updated binary executable.",
-    "subject": "C++"
-  },
-  {
-    "id": 10,
-    "sectionId": 1,
-    "sectionName": "Translators & Programming Languages",
-    "question": "Which software specifically converts assembly language into machine language?",
-    "options": [
-      "Compiler",
-      "Loader",
-      "Linker",
-      "Assembler"
-    ],
-    "answer": 3,
-    "explanation": "An Assembler directly converts assembly mnemonics (like MOV, ADD) into binary machine instructions.",
-    "subject": "C++"
-  },
-  {
-    "id": 11,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Which statement about C++ identifiers is correct?",
-    "options": [
-      "May begin with a digit.",
-      "Cannot contain digits.",
-      "May contain letters, digits, and underscores.",
-      "Spaces are allowed."
-    ],
-    "answer": 2,
-    "explanation": "C++ identifier rules state that names can contain uppercase and lowercase letters, digits (0-9), and underscores (_), but cannot start with a digit or contain spaces.",
-    "subject": "C++"
-  },
-  {
-    "id": 12,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Which of the following is a reserved keyword in C++ and therefore cannot be used as an identifier?",
-    "options": [
-      "result",
-      "total",
-      "while",
-      "marks"
-    ],
-    "answer": 2,
-    "explanation": "'while' is a built-in control flow loop keyword in C++ and cannot be re-used as variable or identifier names.",
-    "subject": "C++"
-  },
-  {
-    "id": 13,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Which of the following is an example of implicit type casting?",
-    "options": [
-      "Programmer manually converting.",
-      "Compiler automatically converting one data type into another.",
-      "Changing a variable name.",
-      "Declaring a constant."
-    ],
-    "answer": 1,
-    "explanation": "Implicit type conversion (coercion) is performed automatically by the compiler when evaluated expressions combine compatible data types (e.g. int to double).",
-    "subject": "C++"
-  },
-  {
-    "id": 14,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Consider the statement: int x = (int) 5.7; What type of conversion is being performed?",
-    "options": [
-      "Implicit conversion",
-      "Explicit conversion",
-      "Automatic conversion",
-      "String conversion"
-    ],
-    "answer": 1,
-    "explanation": "Using cast operators like `(int)` forces explicit conversion (casting) written intentionally by the programmer.",
-    "subject": "C++"
-  },
-  {
-    "id": 15,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "What happens when a floating-point value is converted into an integer using type casting?",
-    "options": [
-      "Decimal portion is removed.",
-      "Becomes a string.",
-      "Integer part is removed.",
-      "Error is generated."
-    ],
-    "answer": 0,
-    "explanation": "Casting a float/double to int truncates the fractional decimal part (e.g. 5.7 becomes 5).",
-    "subject": "C++"
-  },
-  {
-    "id": 16,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Which logical operator returns true only when both conditions are true?",
-    "options": [
-      "||",
-      "&&",
-      "!",
-      "%"
-    ],
-    "answer": 1,
-    "explanation": "The logical AND operator (`&&`) evaluates to true if and only if both left and right operands evaluate to true.",
-    "subject": "C++"
-  },
-  {
-    "id": 17,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Which operator is used to find the remainder after division?",
-    "options": [
-      "/",
-      "%",
-      "*",
-      "+"
-    ],
-    "answer": 1,
-    "explanation": "The modulus operator (`%`) calculates the remainder after integer division (e.g. 10 % 3 = 1).",
-    "subject": "C++"
-  },
-  {
-    "id": 18,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Which modifier allows an integer type to store only non-negative values?",
-    "options": [
-      "signed",
-      "unsigned",
-      "short",
-      "long"
-    ],
-    "answer": 1,
-    "explanation": "The `unsigned` modifier eliminates negative range allocation, doubling the positive integer capacity starting from 0.",
-    "subject": "C++"
-  },
-  {
-    "id": 19,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Which modifier is generally used to increase the storage capacity of an integer?",
-    "options": [
-      "unsigned",
-      "short",
-      "long",
-      "signed"
-    ],
-    "answer": 2,
-    "explanation": "The `long` modifier expands the bit-width of integer variables (e.g., `long int` or `long long int`).",
-    "subject": "C++"
-  },
-  {
-    "id": 20,
-    "sectionId": 2,
-    "sectionName": "Identifiers, Data Types & Operators",
-    "question": "Which statement about operator precedence is correct?",
-    "options": [
-      "Determines the order in which operators are evaluated.",
-      "Decides variable names.",
-      "Converts types automatically.",
-      "Controls memory."
-    ],
-    "answer": 0,
-    "explanation": "Operator precedence dictates which operations are evaluated first in complex mathematical or logical expressions.",
-    "subject": "C++"
-  },
-  {
-    "id": 21,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "What is the main purpose of a selection structure in C++?",
-    "options": [
-      "Repeat statements.",
-      "Make decisions based on conditions.",
-      "Store multiple values.",
-      "Define functions."
-    ],
-    "answer": 1,
-    "explanation": "Selection structures (`if`, `else`, `switch`) choose which block of code to execute depending on boolean condition expressions.",
-    "subject": "C++"
-  },
-  {
-    "id": 22,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Which part of an if-else statement executes when the condition is false?",
-    "options": [
-      "if block",
-      "else block",
-      "Loop block",
-      "Function block"
-    ],
-    "answer": 1,
-    "explanation": "When the conditional expression evaluates to false (0), execution transfers to the `else` block.",
-    "subject": "C++"
-  },
-  {
-    "id": 23,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Which statement executes when none of the cases match in a switch statement?",
-    "options": [
-      "else",
-      "default",
-      "otherwise",
-      "continue"
-    ],
-    "answer": 1,
-    "explanation": "The `default:` label inside a switch statement handles cases where no matching `case` value is found.",
-    "subject": "C++"
-  },
-  {
-    "id": 24,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Which keyword is used to exit a case in a switch statement?",
-    "options": [
-      "continue",
-      "exit",
-      "break",
-      "stop"
-    ],
-    "answer": 2,
-    "explanation": "The `break;` statement terminates the switch block, preventing execution from falling through to subsequent cases.",
-    "subject": "C++"
-  },
-  {
-    "id": 25,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "A programmer wants to assign grades based on different ranges of marks. Which structure is more appropriate?",
-    "options": [
-      "if-else-if ladder",
-      "Switch statement",
-      "Simple assignment",
-      "Loop structure"
-    ],
-    "answer": 0,
-    "explanation": "An `if-else-if` ladder is suitable for range checks (e.g. `marks >= 80`), whereas `switch` requires discrete values.",
-    "subject": "C++"
-  },
-  {
-    "id": 26,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "A university system assigns categories based on percentage ranges (A for >80, B for >60, C for others). Which structure is required?",
-    "options": [
-      "switch",
-      "if-else-if ladder",
-      "Simple assignment",
-      "Array traversal"
-    ],
-    "answer": 1,
-    "explanation": "Range testing involves relational operators (`>`, `<`), making `if-else-if` the standard structure.",
-    "subject": "C++"
-  },
-  {
-    "id": 27,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "A bank application checks a customer's balance. If sufficient, it processes withdrawal; otherwise, it displays an error. Which structure is required?",
-    "options": [
-      "if-else",
-      "Simple assignment",
-      "Loop structure",
-      "Function definition"
-    ],
-    "answer": 0,
-    "explanation": "A binary choice between two alternative actions based on balance validation requires a standard `if-else` block.",
-    "subject": "C++"
-  },
-  {
-    "id": 28,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Consider the code snippet:\n```cpp\nint marks = 85;\nif (marks >= 90) cout << \"A+\";\nelse if (marks >= 80) cout << \"A\";\nelse cout << \"B\";\n```\nWhat is the output?",
-    "code": "int marks = 85;\nif (marks >= 90) cout << \"A+\";\nelse if (marks >= 80) cout << \"A\";\nelse cout << \"B\";",
-    "options": [
-      "A+",
-      "A",
-      "B",
-      "Compilation Error"
-    ],
-    "answer": 1,
-    "explanation": "`marks >= 90` is false (85 < 90). The second check `marks >= 80` is true (85 >= 80), so it prints 'A'.",
-    "subject": "C++"
-  },
-  {
-    "id": 29,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "What happens if a switch case is missing a break statement?",
-    "options": [
-      "Unintended execution of following cases (fallthrough).",
-      "Switch statements cannot have cases.",
-      "The value cannot be an integer.",
-      "Output statement invalid."
-    ],
-    "answer": 0,
-    "explanation": "Without a `break`, execution continues ('falls through') into subsequent case blocks regardless of whether their condition matches.",
-    "subject": "C++"
-  },
-  {
-    "id": 30,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Consider the code snippet:\n```cpp\nint number = 15;\nif (number > 10) {\n    if (number < 20) { cout << \"Valid\"; }\n    else { cout << \"Large\"; }\n}\n```\nWhat is the output?",
-    "code": "int number = 15;\nif (number > 10) {\n    if (number < 20) { cout << \"Valid\"; }\n    else { cout << \"Large\"; }\n}",
-    "options": [
-      "Valid",
-      "Large",
-      "15",
-      "No output"
-    ],
-    "answer": 0,
-    "explanation": "Outer `15 > 10` is true. Inner `15 < 20` is true. Thus, 'Valid' is printed.",
-    "subject": "C++"
-  },
-  {
-    "id": 31,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Consider the code snippet:\n```cpp\nint age = 20;\nif (age >= 18) {\n    if (age < 25) { cout << \"Young Adult\"; }\n}\n```\nWhat will be the output?",
-    "code": "int age = 20;\nif (age >= 18) {\n    if (age < 25) { cout << \"Young Adult\"; }\n}",
-    "options": [
-      "Young Adult",
-      "Adult",
-      "20",
-      "No output"
-    ],
-    "answer": 0,
-    "explanation": "`20 >= 18` is true, and `20 < 25` is true. The inner statement outputs 'Young Adult'.",
-    "subject": "C++"
-  },
-  {
-    "id": 32,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Which operator is known as the logical NOT operator?",
-    "options": [
-      "!",
-      "!=",
-      "&&",
-      "||"
-    ],
-    "answer": 0,
-    "explanation": "The `!` operator inverts boolean values (e.g. `!true` becomes `false`).",
-    "subject": "C++"
-  },
-  {
-    "id": 33,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Which operator is used to compare whether two values are equal?",
-    "options": [
-      "=",
-      "==",
-      "!=",
-      "<="
-    ],
-    "answer": 1,
-    "explanation": "The equality operator `==` compares two operands, whereas single `=` is the assignment operator.",
-    "subject": "C++"
-  },
-  {
-    "id": 34,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "A traffic signal program performs different actions for Red, Yellow, and Green signals. Which structure is most appropriate?",
-    "options": [
-      "switch",
-      "Simple if",
-      "Nested loop",
-      "Function call"
-    ],
-    "answer": 0,
-    "explanation": "Matching discrete values (like enum or char for colors) is best structured using a `switch` statement.",
-    "subject": "C++"
-  },
-  {
-    "id": 35,
-    "sectionId": 3,
-    "sectionName": "Selection Structures (if/else/switch)",
-    "question": "Consider the code snippet:\n```cpp\nint value = 10;\nif (value > 5) {\n    if (value > 15) cout << \"High\";\n    else cout << \"Medium\";\n}\n```\nWhat is the output?",
-    "code": "int value = 10;\nif (value > 5) {\n    if (value > 15) cout << \"High\";\n    else cout << \"Medium\";\n}",
-    "options": [
-      "High",
-      "Medium",
-      "10",
-      "No output"
-    ],
-    "answer": 1,
-    "explanation": "`10 > 5` is true. Inside, `10 > 15` is false, executing the `else` branch which prints 'Medium'.",
-    "subject": "C++"
-  },
-  {
-    "id": 36,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "What are the three main parts of a for loop?",
-    "options": [
-      "Initialization, condition, update",
-      "Declaration, definition, calling",
-      "Input, output, processing",
-      "Start, stop, break"
-    ],
-    "answer": 0,
-    "explanation": "A standard `for` header consists of `for(initialization; condition; update)`.",
-    "subject": "C++"
-  },
-  {
-    "id": 37,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Which statement about an infinite loop is correct?",
-    "options": [
-      "Executes only once.",
-      "Continues execution without reaching a terminating condition.",
-      "Always produces an error.",
-      "Cannot contain statements."
-    ],
-    "answer": 1,
-    "explanation": "An infinite loop occurs when the loop condition never becomes false or no break condition is hit.",
-    "subject": "C++"
-  },
-  {
-    "id": 38,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "What is the purpose of the break statement inside a loop?",
-    "options": [
-      "To skip the current iteration only.",
-      "To terminate the loop execution.",
-      "To restart the loop.",
-      "To increase loop counter."
-    ],
-    "answer": 1,
-    "explanation": "`break;` immediately exits the innermost enclosing loop.",
-    "subject": "C++"
-  },
-  {
-    "id": 39,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Which loop structure guarantees that its body will execute at least once?",
-    "options": [
-      "for loop",
-      "while loop",
-      "do-while loop",
-      "Nested if"
-    ],
-    "answer": 2,
-    "explanation": "A `do-while` loop evaluates its continuation condition at the end of the iteration body.",
-    "subject": "C++"
-  },
-  {
-    "id": 40,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "In a nested loop, how many times does the inner loop execute for each iteration of the outer loop?",
-    "options": [
-      "Depends on the inner loop condition.",
-      "Always one time.",
-      "Never executes.",
-      "Only when outer loop ends."
-    ],
-    "answer": 0,
-    "explanation": "The inner loop runs completely from its start to finish condition for every single step of the outer loop.",
-    "subject": "C++"
-  },
-  {
-    "id": 41,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "A programmer wants to print rows and columns of a matrix. Which concept is required?",
-    "options": [
-      "Nested loops",
-      "Simple if statement",
-      "Function declaration",
-      "Type modifier"
-    ],
-    "answer": 0,
-    "explanation": "Matrix grid traversal requires an outer loop for rows and an inner loop for columns.",
-    "subject": "C++"
-  },
-  {
-    "id": 42,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "A software system processes employee records until all records are completed. The number of employees is unknown beforehand. Which loop is appropriate?",
-    "options": [
-      "while loop",
-      "for loop only",
-      "Switch statement",
-      "Nested if"
-    ],
-    "answer": 0,
-    "explanation": "A `while` loop is ideal for event-driven or unknown iteration counts.",
-    "subject": "C++"
-  },
-  {
-    "id": 43,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Consider the code snippet:\n```cpp\nint i = 1;\nwhile (i <= 3) {\n    cout << i;\n    i++;\n}\n```\nWhat is the output?",
-    "code": "int i = 1;\nwhile (i <= 3) {\n    cout << i;\n    i++;\n}",
-    "options": [
-      "123",
-      "012",
-      "111",
-      "Infinite loop"
-    ],
-    "answer": 0,
-    "explanation": "Outputs `1`, increments to 2, outputs `2`, increments to 3, outputs `3`, then condition `4 <= 3` fails. Output is '123'.",
-    "subject": "C++"
-  },
-  {
-    "id": 44,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Consider the code snippet:\n```cpp\nint i = 2;\ndo {\n    cout << i;\n    i++;\n} while (i < 2);\n```\nWhat is the output?",
-    "code": "int i = 2;\ndo {\n    cout << i;\n    i++;\n} while (i < 2);",
-    "options": [
-      "2",
-      "No output",
-      "23",
-      "Infinite loop"
-    ],
-    "answer": 0,
-    "explanation": "Body executes first, printing `2` and setting `i=3`. Then condition `3 < 2` is false, so loop terminates. Output is '2'.",
-    "subject": "C++"
-  },
-  {
-    "id": 45,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Consider the code snippet:\n```cpp\nfor(int i = 0; i < 3; i++) {\n    cout << \"A\";\n}\n```\nWhat is the output?",
-    "code": "for(int i = 0; i < 3; i++) {\n    cout << \"A\";\n}",
-    "options": [
-      "AAA",
-      "A",
-      "000",
-      "No output"
-    ],
-    "answer": 0,
-    "explanation": "Runs for i=0, 1, 2 (3 iterations total), printing 'A' each time.",
-    "subject": "C++"
-  },
-  {
-    "id": 46,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Identify the issue in this code snippet:\n```cpp\nint i = 1;\nwhile (i <= 5) {\n    cout << i;\n}\n```",
-    "code": "int i = 1;\nwhile (i <= 5) {\n    cout << i;\n}",
-    "options": [
-      "Infinite loop because loop variable is not updated.",
-      "Invalid condition.",
-      "Cannot cout inside loop.",
-      "Will not compile."
-    ],
-    "answer": 0,
-    "explanation": "Variable `i` remains 1 forever because there is no `i++` inside the loop.",
-    "subject": "C++"
-  },
-  {
-    "id": 47,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Consider the code snippet:\n```cpp\nint i = 1;\nwhile (i <= 5) {\n    if (i == 3) break;\n    cout << i;\n    i++;\n}\n```\nWhat is the output?",
-    "code": "int i = 1;\nwhile (i <= 5) {\n    if (i == 3) break;\n    cout << i;\n    i++;\n}",
-    "options": [
-      "12345",
-      "12",
-      "345",
-      "Infinite loop"
-    ],
-    "answer": 1,
-    "explanation": "For i=1: prints '1', i becomes 2. For i=2: prints '2', i becomes 3. For i=3: `i==3` breaks out before printing. Total output is '12'.",
-    "subject": "C++"
-  },
-  {
-    "id": 48,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Consider the code snippet:\n```cpp\nfor(int i = 0; i < 2; i++) {\n    for(int j = 0; j < 2; j++) {\n        cout << \"*\";\n    }\n}\n```\nWhat is the output?",
-    "code": "for(int i = 0; i < 2; i++) {\n    for(int j = 0; j < 2; j++) {\n        cout << \"*\";\n    }\n}",
-    "options": [
-      "****",
-      "**",
-      "******",
-      "No output"
-    ],
-    "answer": 0,
-    "explanation": "Outer loop runs 2 times, inner loop runs 2 times per outer iteration -> 2 x 2 = 4 asterisks ('****').",
-    "subject": "C++"
-  },
-  {
-    "id": 49,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "Consider the code snippet:\n```cpp\nfor(int i = 5; i >= 1; i--) {\n    cout << i;\n}\n```\nWhat is the output?",
-    "code": "for(int i = 5; i >= 1; i--) {\n    cout << i;\n}",
-    "options": [
-      "12345",
-      "54321",
-      "55555",
-      "Infinite loop"
-    ],
-    "answer": 1,
-    "explanation": "Loop decrements from 5 down to 1, producing '54321'.",
-    "subject": "C++"
-  },
-  {
-    "id": 50,
-    "sectionId": 4,
-    "sectionName": "Loops & Repetition",
-    "question": "What does a loop condition determine?",
-    "options": [
-      "Whether the loop should continue executing.",
-      "Variable name.",
-      "Data type.",
-      "Memory location."
-    ],
-    "answer": 0,
-    "explanation": "The loop condition is a boolean expression checked before or after iterations to decide whether to continue or exit.",
-    "subject": "C++"
-  },
-  {
-    "id": 51,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "What is an array in C++?",
-    "options": [
-      "A collection of elements of the same data type stored in contiguous memory locations.",
-      "Different data types stored randomly.",
-      "A function.",
-      "A loop."
-    ],
-    "answer": 0,
-    "explanation": "An array is a fixed-size homogeneous data structure that holds elements of the same type in sequential memory addresses.",
-    "subject": "C++"
-  },
-  {
-    "id": 52,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "In an array, the first index position is:",
-    "options": [
-      "0",
-      "1",
-      "-1",
-      "Depends on compiler"
-    ],
-    "answer": 0,
-    "explanation": "C++ uses zero-based indexing; the first element is located at index 0.",
-    "subject": "C++"
-  },
-  {
-    "id": 53,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Which statement is correct about array memory allocation?",
-    "options": [
-      "Elements are stored in consecutive memory locations.",
-      "Stored randomly.",
-      "Do not require memory.",
-      "Different data types."
-    ],
-    "answer": 0,
-    "explanation": "Arrays guarantee contiguous memory allocation so element addresses can be calculated via pointer arithmetic.",
-    "subject": "C++"
-  },
-  {
-    "id": 54,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Which of the following represents a two-dimensional array?",
-    "options": [
-      "int matrix[3][3];",
-      "int matrix[3];",
-      "int matrix;",
-      "matrix(3,3);"
-    ],
-    "answer": 0,
-    "explanation": "A 2D array in C++ uses double square brackets specifying `[rows][columns]`.",
-    "subject": "C++"
-  },
-  {
-    "id": 55,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "What happens if a program accesses an array index outside its declared range?",
-    "options": [
-      "Undefined behavior may occur.",
-      "Automatically increases size.",
-      "Always gives correct output.",
-      "Array becomes empty."
-    ],
-    "answer": 0,
-    "explanation": "C++ does not perform automatic array bound checking; out-of-bounds access results in undefined behavior or memory access violation.",
-    "subject": "C++"
-  },
-  {
-    "id": 56,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "He needs to store marks of 60 students in the same course. Which data structure should he use?",
-    "options": [
-      "Array",
-      "Switch statement",
-      "Function",
-      "Pointer only"
-    ],
-    "answer": 0,
-    "explanation": "Storing multiple values of the same type (student marks) is the fundamental purpose of an array.",
-    "subject": "C++"
-  },
-  {
-    "id": 57,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Muhammad wants to represent a chess board in a program. Which data structure is appropriate?",
-    "options": [
-      "Two-dimensional array",
-      "One-dimensional array",
-      "Single integer",
-      "Function parameter"
-    ],
-    "answer": 0,
-    "explanation": "An 8x8 grid (chess board) is naturally represented by a two-dimensional array `board[8][8]`.",
-    "subject": "C++"
-  },
-  {
-    "id": 58,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Creating a program to store temperature readings of 7 days. Which concept is suitable?",
-    "options": [
-      "One-dimensional array",
-      "Nested if",
-      "Function prototype",
-      "Structure only"
-    ],
-    "answer": 0,
-    "explanation": "A linear sequence of 7 daily measurements is best stored in a 1D array of size 7.",
-    "subject": "C++"
-  },
-  {
-    "id": 59,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Consider the code snippet:\n```cpp\nint arr[3] = {10, 20, 30};\ncout << arr[0];\n```\nWhat is the output?",
-    "code": "int arr[3] = {10, 20, 30};\ncout << arr[0];",
-    "options": [
-      "10",
-      "20",
-      "30",
-      "Compilation Error"
-    ],
-    "answer": 0,
-    "explanation": "`arr[0]` accesses the first element, which is 10.",
-    "subject": "C++"
-  },
-  {
-    "id": 60,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Identify the error in this snippet:\n```cpp\nint arr[] = {1, 2, 3, 4};\ncout << arr[4];\n```",
-    "code": "int arr[] = {1, 2, 3, 4};\ncout << arr[4];",
-    "options": [
-      "Undefined behavior because index 4 does not exist.",
-      "Output is 4.",
-      "Compilation error.",
-      "Size increases."
-    ],
-    "answer": 0,
-    "explanation": "Array of size 4 has valid indices 0, 1, 2, 3. Index 4 is out-of-bounds causing undefined behavior.",
-    "subject": "C++"
-  },
-  {
-    "id": 61,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Consider the code snippet:\n```cpp\nint arr[3] = {1, 2, 3};\nint sum = 0;\nfor(int i=0; i<3; i++)\n    sum += arr[i];\ncout << sum;\n```\nWhat is the output?",
-    "code": "int arr[3] = {1, 2, 3};\nint sum = 0;\nfor(int i=0; i<3; i++)\n    sum += arr[i];\ncout << sum;",
-    "options": [
-      "3",
-      "5",
-      "6",
-      "9"
-    ],
-    "answer": 2,
-    "explanation": "`sum` accumulates 1 + 2 + 3 = 6.",
-    "subject": "C++"
-  },
-  {
-    "id": 62,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Consider the code snippet:\n```cpp\nint matrix[2][2] = {{1,2}, {3,4}};\ncout << matrix[1][0];\n```\nWhat is the output?",
-    "code": "int matrix[2][2] = {{1,2}, {3,4}};\ncout << matrix[1][0];",
-    "options": [
-      "1",
-      "2",
-      "3",
-      "4"
-    ],
-    "answer": 2,
-    "explanation": "`matrix[1]` refers to row index 1 (`{3,4}`). Column index 0 of row 1 is `3`.",
-    "subject": "C++"
-  },
-  {
-    "id": 63,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Consider the code snippet:\n```cpp\nint arr[4] = {1, 2, 3, 4};\ncout << arr[1] * arr[3];\n```\nWhat is the output?",
-    "code": "int arr[4] = {1, 2, 3, 4};\ncout << arr[1] * arr[3];",
-    "options": [
-      "4",
-      "6",
-      "8",
-      "12"
-    ],
-    "answer": 2,
-    "explanation": "`arr[1]` is 2, `arr[3]` is 4. Product is 2 * 4 = 8.",
-    "subject": "C++"
-  },
-  {
-    "id": 64,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Which statement is used to initialize an array during declaration?",
-    "options": [
-      "int num[5] = {1,2,3,4,5};",
-      "int num = [1,2,3,4,5];",
-      "array num=5;",
-      "int num(5);"
-    ],
-    "answer": 0,
-    "explanation": "Correct C++ initialization syntax uses curly brace initializer list `{1,2,3,4,5}`.",
-    "subject": "C++"
-  },
-  {
-    "id": 65,
-    "sectionId": 5,
-    "sectionName": "Arrays (1D & 2D)",
-    "question": "Consider the code snippet:\n```cpp\nint arr[3] = {10, 20, 30};\nfor(int i = 2; i >= 0; i--) {\n    cout << arr[i];\n}\n```\nWhat is the output?",
-    "code": "int arr[3] = {10, 20, 30};\nfor(int i = 2; i >= 0; i--) {\n    cout << arr[i];\n}",
-    "options": [
-      "102030",
-      "302010",
-      "123",
-      "Compilation Error"
-    ],
-    "answer": 1,
-    "explanation": "Traverses indices 2, 1, 0 backwards, printing `arr[2]` (30), `arr[1]` (20), `arr[0]` (10) -> '302010'.",
-    "subject": "C++"
-  },
-  {
-    "id": 66,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "What is the purpose of searching algorithms in programming?",
-    "options": [
-      "To find the location of a specific element in a collection of data.",
-      "To sort elements.",
-      "To delete elements.",
-      "To create arrays."
-    ],
-    "answer": 0,
-    "explanation": "Searching algorithms locate the position or verify the existence of a target value within a data set.",
-    "subject": "C++"
-  },
-  {
-    "id": 67,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "Which searching technique checks each element one by one until the required element is found?",
-    "options": [
-      "Linear Search",
-      "Binary Search",
-      "Selection Sort",
-      "Bubble Sort"
-    ],
-    "answer": 0,
-    "explanation": "Linear Search (sequential search) sequentially checks every element in an array from start to end.",
-    "subject": "C++"
-  },
-  {
-    "id": 68,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "Which condition is required for applying Binary Search?",
-    "options": [
-      "The array must be sorted.",
-      "Must contain only integers.",
-      "Must have even size.",
-      "Must be two-dimensional."
-    ],
-    "answer": 0,
-    "explanation": "Binary Search relies on sorted order to determine whether the target lies in the lower or upper half of the array.",
-    "subject": "C++"
-  },
-  {
-    "id": 69,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "Binary Search works by repeatedly dividing the search space into:",
-    "options": [
-      "Two halves.",
-      "Three parts.",
-      "Equal values.",
-      "Random sections."
-    ],
-    "answer": 0,
-    "explanation": "Binary Search halves the remaining search interval at each step.",
-    "subject": "C++"
-  },
-  {
-    "id": 70,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "In Binary Search, if the target value is smaller than the middle element, the search continues in:",
-    "options": [
-      "The left half of the array.",
-      "The right half.",
-      "Complete array.",
-      "Random portion."
-    ],
-    "answer": 0,
-    "explanation": "Since the array is sorted, elements smaller than the middle reside in the left half.",
-    "subject": "C++"
-  },
-  {
-    "id": 71,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "What is the main advantage of Binary Search over Linear Search?",
-    "options": [
-      "Reduces the number of comparisons by repeatedly dividing the search area.",
-      "Searches unsorted arrays.",
-      "Requires no condition.",
-      "Stores elements automatically."
-    ],
-    "answer": 0,
-    "explanation": "Binary Search achieves O(log n) time complexity compared to Linear Search's O(n).",
-    "subject": "C++"
-  },
-  {
-    "id": 72,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "Which searching technique can be applied on both sorted and unsorted arrays?",
-    "options": [
-      "Linear Search",
-      "Binary Search",
-      "Both require sorted",
-      "None"
-    ],
-    "answer": 0,
-    "explanation": "Linear Search does not require array elements to be ordered.",
-    "subject": "C++"
-  },
-  {
-    "id": 73,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "A programmer needs to search a value in an unsorted list of student IDs. Which technique is suitable?",
-    "options": [
-      "Linear Search",
-      "Binary Search",
-      "Selection Sort",
-      "Bubble Sort"
-    ],
-    "answer": 0,
-    "explanation": "Because the list is unsorted, Linear Search is the only direct option without sorting first.",
-    "subject": "C++"
-  },
-  {
-    "id": 74,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "Usman Tariq needs to search a value in a sorted array containing one million records. Which algorithm provides better efficiency?",
-    "options": [
-      "Binary Search",
-      "Linear Search",
-      "Sequential traversal",
-      "Nested loops"
-    ],
-    "answer": 0,
-    "explanation": "For 1,000,000 elements, Binary Search takes ~20 comparisons vs Linear Search which may take up to 1,000,000.",
-    "subject": "C++"
-  },
-  {
-    "id": 75,
-    "sectionId": 6,
-    "sectionName": "Searching Algorithms",
-    "question": "Aqib Ali is searching a product code among 10 items stored in an array. Since the data is small and unsorted, which approach is practical?",
-    "options": [
-      "Linear Search",
-      "Binary Search",
-      "Sorting algorithm only",
-      "Pointer arithmetic"
-    ],
-    "answer": 0,
-    "explanation": "For small datasets (10 items), Linear Search is simple, fast, and does not require pre-sorting overhead.",
-    "subject": "C++"
-  },
-  {
-    "id": 76,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "What is a pointer in C++?",
-    "options": [
-      "A variable that stores the memory address of another variable.",
-      "Stores only integer values.",
-      "Special type of loop.",
-      "Function returning values."
-    ],
-    "answer": 0,
-    "explanation": "A pointer is a variable whose value is the physical RAM address of another variable.",
-    "subject": "C++"
-  },
-  {
-    "id": 77,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Which operator is used to get the address of a variable?",
-    "options": [
-      "&",
-      "*",
-      "#",
-      "%"
-    ],
-    "answer": 0,
-    "explanation": "The address-of operator `&` returns the memory address where a variable is stored.",
-    "subject": "C++"
-  },
-  {
-    "id": 78,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Which operator is used to access the value stored at a pointer's address?",
-    "options": [
-      "*",
-      "&",
-      "@",
-      "-"
-    ],
-    "answer": 0,
-    "explanation": "The dereference (indirection) operator `*` accesses the value residing at the address held by the pointer.",
-    "subject": "C++"
-  },
-  {
-    "id": 79,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "What is a double pointer?",
-    "options": [
-      "A pointer that stores the address of another pointer.",
-      "Stores two values.",
-      "Pointer to an array.",
-      "Stores decimal numbers."
-    ],
-    "answer": 0,
-    "explanation": "A double pointer (`int **pptr`) holds the memory address of a single pointer variable.",
-    "subject": "C++"
-  },
-  {
-    "id": 80,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "What is the relationship between an array name and a pointer in C++?",
-    "options": [
-      "The array name represents the address of its first element.",
-      "Stores all values directly.",
-      "Loop variable.",
-      "Function."
-    ],
-    "answer": 0,
-    "explanation": "An array name decays into a constant pointer pointing to element 0 (`&arr[0]`).",
-    "subject": "C++"
-  },
-  {
-    "id": 81,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "If ptr points to the first element of an integer array, what does ptr + 1 represent?",
-    "options": [
-      "Address of the second element of the array",
-      "Value of the second element",
-      "Address of first element",
-      "Size of array"
-    ],
-    "answer": 0,
-    "explanation": "Pointer arithmetic automatically scales addition by the byte size of the underlying data type, pointing to index 1.",
-    "subject": "C++"
-  },
-  {
-    "id": 82,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "What happens if a pointer is declared but not initialized before dereferencing?",
-    "options": [
-      "Accesses invalid/garbage memory address.",
-      "Automatically points to zero.",
-      "Stores value of first variable.",
-      "Cannot be declared."
-    ],
-    "answer": 0,
-    "explanation": "Uninitialized pointers contain wild garbage addresses; dereferencing them causes undefined behavior or segmentation fault crashes.",
-    "subject": "C++"
-  },
-  {
-    "id": 83,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Modifying a value through a pointer should also change the original variable. Which concept makes this possible?",
-    "options": [
-      "Dereferencing a pointer",
-      "Using arrays",
-      "Using loops",
-      "Switch statements"
-    ],
-    "answer": 0,
-    "explanation": "Dereferencing (`*ptr = value`) accesses and writes directly into the memory location of the target variable.",
-    "subject": "C++"
-  },
-  {
-    "id": 84,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "A pointer should store the address of a double variable. Which pointer type should be declared?",
-    "options": [
-      "double *",
-      "int *",
-      "char *",
-      "float *"
-    ],
-    "answer": 0,
-    "explanation": "Pointer types must match the data type of the variable whose address they hold.",
-    "subject": "C++"
-  },
-  {
-    "id": 85,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Consider the code snippet:\n```cpp\nint num = 15;\nint *ptr = &num;\ncout << &num << \" \" << ptr;\n```\nWhat is the output?",
-    "code": "int num = 15;\nint *ptr = &num;\ncout << &num << \" \" << ptr;",
-    "options": [
-      "Two identical memory addresses",
-      "15 15",
-      "Compilation Error",
-      "Garbage value"
-    ],
-    "answer": 0,
-    "explanation": "`&num` and `ptr` both produce the exact same hexadecimal memory address of variable `num`.",
-    "subject": "C++"
-  },
-  {
-    "id": 86,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Consider the code snippet:\n```cpp\nint x = 12;\nint *p = &x;\nx = 20;\ncout << *p;\n```\nWhat is the output?",
-    "code": "int x = 12;\nint *p = &x;\nx = 20;\ncout << *p;",
-    "options": [
-      "12",
-      "20",
-      "Address of x",
-      "Error"
-    ],
-    "answer": 1,
-    "explanation": "`p` holds the memory address of `x`. When `x` updates to 20, dereferencing `*p` reads the updated value 20.",
-    "subject": "C++"
-  },
-  {
-    "id": 87,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Consider the code snippet:\n```cpp\nint arr[5] = {1,2,3,4,5};\ncout << *(arr + 4);\n```\nWhat is the output?",
-    "code": "int arr[5] = {1,2,3,4,5};\ncout << *(arr + 4);",
-    "options": [
-      "4",
-      "5",
-      "1",
-      "Address of last element"
-    ],
-    "answer": 1,
-    "explanation": "`*(arr + 4)` is equivalent to `arr[4]`, which evaluates to 5.",
-    "subject": "C++"
-  },
-  {
-    "id": 88,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Consider the code snippet:\n```cpp\nint x = 10;\nint *ptr = &x;\nint **pptr = &ptr;\ncout << **pptr;\n```\nWhat is the output?",
-    "code": "int x = 10;\nint *ptr = &x;\nint **pptr = &ptr;\ncout << **pptr;",
-    "options": [
-      "Address of x",
-      "Address of ptr",
-      "10",
-      "Error"
-    ],
-    "answer": 2,
-    "explanation": "`*pptr` yields `ptr`, and `**pptr` dereferences `ptr` to yield `x` (10).",
-    "subject": "C++"
-  },
-  {
-    "id": 89,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Consider the code snippet:\n```cpp\nint arr[3] = {2,4,6};\nint *ptr = arr;\nptr++;\ncout << *ptr;\n```\nWhat is the output?",
-    "code": "int arr[3] = {2,4,6};\nint *ptr = arr;\nptr++;\ncout << *ptr;",
-    "options": [
-      "2",
-      "4",
-      "6",
-      "Compilation Error"
-    ],
-    "answer": 1,
-    "explanation": "`ptr` initially points to `arr[0]` (2). `ptr++` moves to `arr[1]` (4). Dereferencing prints 4.",
-    "subject": "C++"
-  },
-  {
-    "id": 90,
-    "sectionId": 7,
-    "sectionName": "Pointers & Memory",
-    "question": "Identify the problem in this snippet:\n```cpp\nint *ptr;\n*ptr = 50;\n```",
-    "code": "int *ptr;\n*ptr = 50;",
-    "options": [
-      "ptr is not initialized before dereferencing.",
-      "Assignment operator incorrect.",
-      "Pointer cannot store integers.",
-      "Missing semicolon."
-    ],
-    "answer": 0,
-    "explanation": "`ptr` holds a random invalid memory address. Writing 50 to `*ptr` without allocating memory causes severe crashes.",
-    "subject": "C++"
-  },
-  {
-    "id": 91,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "What is a function in C++?",
-    "options": [
-      "A named block of code that performs a specific task.",
-      "A data type.",
-      "A special loop.",
-      "Collection of variables."
-    ],
-    "answer": 0,
-    "explanation": "A function encapsulates reusable logic into a named subprogram block.",
-    "subject": "C++"
-  },
-  {
-    "id": 92,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "What is a function prototype?",
-    "options": [
-      "A declaration that tells the compiler about a function before it is called.",
-      "Complete implementation.",
-      "Function call.",
-      "Return statement."
-    ],
-    "answer": 0,
-    "explanation": "A prototype informs the compiler of a function's name, parameters, and return type prior to its call statement.",
-    "subject": "C++"
-  },
-  {
-    "id": 93,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "Which passing mechanism allows a function to modify the original variable?",
-    "options": [
-      "Pass by Reference",
-      "Pass by Value",
-      "Function Prototype",
-      "Function Declaration"
-    ],
-    "answer": 0,
-    "explanation": "Pass by reference (`type &param`) passes the memory address alias of the caller variable, allowing direct modification.",
-    "subject": "C++"
-  },
-  {
-    "id": 94,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "Which keyword is used to return a value from a function?",
-    "options": [
-      "return",
-      "break",
-      "continue",
-      "exit"
-    ],
-    "answer": 0,
-    "explanation": "The `return` statement sends a result back to the calling site and terminates function execution.",
-    "subject": "C++"
-  },
-  {
-    "id": 95,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "Several calculations are performed repeatedly throughout the program. What is the main benefit of placing these inside functions?",
-    "options": [
-      "Code reusability",
-      "Larger executable size",
-      "More variables",
-      "More loops"
-    ],
-    "answer": 0,
-    "explanation": "Modularizing logic into functions avoids duplicate code, improving maintenance and readability.",
-    "subject": "C++"
-  },
-  {
-    "id": 96,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "Identify the error in this snippet:\n```cpp\nint main() { show(); return 0; }\nvoid show() { cout << \"Hello\"; }\n```",
-    "code": "int main() {\n    show();\n    return 0;\n}\nvoid show() {\n    cout << \"Hello\";\n}",
-    "options": [
-      "Function prototype is missing before the function call.",
-      "Function cannot print text.",
-      "main() cannot call functions.",
-      "void functions cannot exist."
-    ],
-    "answer": 0,
-    "explanation": "In C++, functions must be declared before `main()` (via prototype or definition) or the compiler reports 'show was not declared in this scope'.",
-    "subject": "C++"
-  },
-  {
-    "id": 97,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "Consider the code snippet:\n```cpp\nvoid print() { cout << \"Programming\"; }\nint main() { print(); return 0; }\n```\nWhat is the output?",
-    "code": "void print() { cout << \"Programming\"; }\nint main() {\n    print();\n    return 0;\n}",
-    "options": [
-      "Programming",
-      "print",
-      "Error",
-      "No output"
-    ],
-    "answer": 0,
-    "explanation": "`main()` calls `print()`, which streams 'Programming' to `cout`.",
-    "subject": "C++"
-  },
-  {
-    "id": 98,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "Consider the code snippet:\n```cpp\nvoid change(int &x) { x = 100; }\nint main() {\n    int num = 25;\n    change(num);\n    cout << num;\n    return 0;\n}\n```\nWhat is the output?",
-    "code": "void change(int &x) { x = 100; }\nint main() {\n    int num = 25;\n    change(num);\n    cout << num;\n    return 0;\n}",
-    "options": [
-      "25",
-      "100",
-      "0",
-      "Compilation Error"
-    ],
-    "answer": 1,
-    "explanation": "`change(num)` passes `num` by reference (`int &x`). Modifying `x = 100` changes `num` to 100.",
-    "subject": "C++"
-  },
-  {
-    "id": 99,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "Consider the code snippet:\n```cpp\nvoid increment(int x) { x++; }\nint main() {\n    int a = 5;\n    increment(a);\n    cout << a;\n    return 0;\n}\n```\nWhat is the output?",
-    "code": "void increment(int x) { x++; }\nint main() {\n    int a = 5;\n    increment(a);\n    cout << a;\n    return 0;\n}",
-    "options": [
-      "5",
-      "6",
-      "4",
-      "Compilation Error"
-    ],
-    "answer": 0,
-    "explanation": "`increment` accepts parameters by value, modifying only a local copy of `x`. Variable `a` in `main` remains 5.",
-    "subject": "C++"
-  },
-  {
-    "id": 100,
-    "sectionId": 8,
-    "sectionName": "Functions & Reusability",
-    "question": "Consider the code snippet:\n```cpp\nint square(int n) { return n * n; }\nint main() {\n    cout << square(5);\n    return 0;\n}\n```\nWhat is the output?",
-    "code": "int square(int n) { return n * n; }\nint main() {\n    cout << square(5);\n    return 0;\n}",
-    "options": [
-      "5",
-      "10",
-      "25",
-      "Compilation Error"
-    ],
-    "answer": 2,
-    "explanation": "`square(5)` calculates `5 * 5 = 25` and returns 25 to `cout`.",
-    "subject": "C++"
-  },
-  {
-    "id": 101,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1543,7 +15,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 102,
+    "id": 2,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1558,7 +30,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 103,
+    "id": 3,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1573,7 +45,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 104,
+    "id": 4,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1588,7 +60,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 105,
+    "id": 5,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1603,7 +75,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 106,
+    "id": 6,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1618,7 +90,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 107,
+    "id": 7,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1633,7 +105,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 108,
+    "id": 8,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1648,7 +120,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 109,
+    "id": 9,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1663,7 +135,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 110,
+    "id": 10,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1678,7 +150,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 111,
+    "id": 11,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1693,7 +165,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 112,
+    "id": 12,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1708,7 +180,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 113,
+    "id": 13,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1723,7 +195,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 114,
+    "id": 14,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1738,7 +210,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 115,
+    "id": 15,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1753,7 +225,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 116,
+    "id": 16,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1768,7 +240,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 117,
+    "id": 17,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1783,7 +255,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 118,
+    "id": 18,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1798,7 +270,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 119,
+    "id": 19,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1813,7 +285,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 120,
+    "id": 20,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1828,7 +300,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 121,
+    "id": 21,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1843,7 +315,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 122,
+    "id": 22,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1858,7 +330,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 123,
+    "id": 23,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1873,7 +345,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 124,
+    "id": 24,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1888,7 +360,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 125,
+    "id": 25,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1903,7 +375,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 126,
+    "id": 26,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1918,7 +390,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 127,
+    "id": 27,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1933,7 +405,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 128,
+    "id": 28,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1948,7 +420,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 129,
+    "id": 29,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1963,7 +435,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 130,
+    "id": 30,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1978,7 +450,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 131,
+    "id": 31,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -1993,7 +465,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 132,
+    "id": 32,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2008,7 +480,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 133,
+    "id": 33,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2023,7 +495,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 134,
+    "id": 34,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2038,7 +510,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 135,
+    "id": 35,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2053,7 +525,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 136,
+    "id": 36,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2068,7 +540,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 137,
+    "id": 37,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2083,7 +555,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 138,
+    "id": 38,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2098,7 +570,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 139,
+    "id": 39,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2113,7 +585,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 140,
+    "id": 40,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2128,7 +600,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 141,
+    "id": 41,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2143,7 +615,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 142,
+    "id": 42,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2158,7 +630,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 143,
+    "id": 43,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2173,7 +645,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 144,
+    "id": 44,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2188,7 +660,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 145,
+    "id": 45,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2203,7 +675,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 146,
+    "id": 46,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2218,7 +690,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 147,
+    "id": 47,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2233,7 +705,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 148,
+    "id": 48,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2248,7 +720,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 149,
+    "id": 49,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2263,7 +735,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 150,
+    "id": 50,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2278,7 +750,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 151,
+    "id": 51,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2293,7 +765,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 152,
+    "id": 52,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2308,7 +780,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 153,
+    "id": 53,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2323,7 +795,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 154,
+    "id": 54,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2338,7 +810,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 155,
+    "id": 55,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2353,7 +825,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 156,
+    "id": 56,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2368,7 +840,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 157,
+    "id": 57,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2383,7 +855,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 158,
+    "id": 58,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2398,7 +870,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 159,
+    "id": 59,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2413,7 +885,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 160,
+    "id": 60,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2428,7 +900,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 161,
+    "id": 61,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2443,7 +915,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 162,
+    "id": 62,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2458,7 +930,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 163,
+    "id": 63,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -2473,7 +945,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 164,
+    "id": 64,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2488,7 +960,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 165,
+    "id": 65,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2503,7 +975,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 166,
+    "id": 66,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2518,7 +990,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 167,
+    "id": 67,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2533,7 +1005,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 168,
+    "id": 68,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2548,7 +1020,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 169,
+    "id": 69,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -2563,7 +1035,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 170,
+    "id": 70,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2578,7 +1050,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 171,
+    "id": 71,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2593,7 +1065,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 172,
+    "id": 72,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2608,7 +1080,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 173,
+    "id": 73,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2623,7 +1095,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 174,
+    "id": 74,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2638,7 +1110,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 175,
+    "id": 75,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2653,7 +1125,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 176,
+    "id": 76,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2668,7 +1140,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 177,
+    "id": 77,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2683,7 +1155,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 178,
+    "id": 78,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2698,7 +1170,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 179,
+    "id": 79,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2713,7 +1185,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 180,
+    "id": 80,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2728,7 +1200,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 181,
+    "id": 81,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2743,7 +1215,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 182,
+    "id": 82,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2758,7 +1230,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 183,
+    "id": 83,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2773,7 +1245,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 184,
+    "id": 84,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2788,7 +1260,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 185,
+    "id": 85,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2803,7 +1275,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 186,
+    "id": 86,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2818,7 +1290,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 187,
+    "id": 87,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -2833,7 +1305,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 188,
+    "id": 88,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -2848,7 +1320,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 189,
+    "id": 89,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2863,7 +1335,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 190,
+    "id": 90,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2878,7 +1350,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 191,
+    "id": 91,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2893,7 +1365,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 192,
+    "id": 92,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2908,7 +1380,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 193,
+    "id": 93,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2923,7 +1395,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 194,
+    "id": 94,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2938,7 +1410,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 195,
+    "id": 95,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2953,7 +1425,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 196,
+    "id": 96,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2968,7 +1440,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 197,
+    "id": 97,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2983,7 +1455,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 198,
+    "id": 98,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -2998,7 +1470,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 199,
+    "id": 99,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3013,7 +1485,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 200,
+    "id": 100,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3028,7 +1500,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 201,
+    "id": 101,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3043,7 +1515,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 202,
+    "id": 102,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3058,7 +1530,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 203,
+    "id": 103,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3073,7 +1545,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 204,
+    "id": 104,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3088,7 +1560,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 205,
+    "id": 105,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3103,7 +1575,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 206,
+    "id": 106,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -3118,7 +1590,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 207,
+    "id": 107,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -3133,7 +1605,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 208,
+    "id": 108,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3148,7 +1620,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 209,
+    "id": 109,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3163,7 +1635,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 210,
+    "id": 110,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3178,7 +1650,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 211,
+    "id": 111,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3193,7 +1665,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 212,
+    "id": 112,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -3208,7 +1680,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 213,
+    "id": 113,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3223,7 +1695,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 214,
+    "id": 114,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3238,7 +1710,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 215,
+    "id": 115,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -3253,7 +1725,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 216,
+    "id": 116,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3268,7 +1740,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 217,
+    "id": 117,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3283,7 +1755,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 218,
+    "id": 118,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3298,7 +1770,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 219,
+    "id": 119,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3313,7 +1785,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 220,
+    "id": 120,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3328,7 +1800,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 221,
+    "id": 121,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3343,7 +1815,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 222,
+    "id": 122,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3358,7 +1830,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 223,
+    "id": 123,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3373,7 +1845,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 224,
+    "id": 124,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3388,7 +1860,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 225,
+    "id": 125,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3403,7 +1875,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 226,
+    "id": 126,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3418,7 +1890,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 227,
+    "id": 127,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3433,7 +1905,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 228,
+    "id": 128,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3448,7 +1920,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 229,
+    "id": 129,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3463,7 +1935,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 230,
+    "id": 130,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3478,7 +1950,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 231,
+    "id": 131,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3493,7 +1965,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 232,
+    "id": 132,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3508,7 +1980,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 233,
+    "id": 133,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3523,7 +1995,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 234,
+    "id": 134,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3538,7 +2010,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 235,
+    "id": 135,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -3553,7 +2025,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 236,
+    "id": 136,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3568,7 +2040,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 237,
+    "id": 137,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3583,7 +2055,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 238,
+    "id": 138,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3598,7 +2070,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 239,
+    "id": 139,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3613,7 +2085,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 240,
+    "id": 140,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3628,7 +2100,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 241,
+    "id": 141,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3643,7 +2115,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 242,
+    "id": 142,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3658,7 +2130,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 243,
+    "id": 143,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3673,7 +2145,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 244,
+    "id": 144,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3688,7 +2160,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 245,
+    "id": 145,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3703,7 +2175,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 246,
+    "id": 146,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3718,7 +2190,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 247,
+    "id": 147,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3733,7 +2205,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 248,
+    "id": 148,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3748,7 +2220,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 249,
+    "id": 149,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3763,7 +2235,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 250,
+    "id": 150,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3778,7 +2250,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 251,
+    "id": 151,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3793,7 +2265,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 252,
+    "id": 152,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3808,7 +2280,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 253,
+    "id": 153,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -3823,7 +2295,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 254,
+    "id": 154,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3838,7 +2310,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 255,
+    "id": 155,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3853,7 +2325,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 256,
+    "id": 156,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3868,7 +2340,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 257,
+    "id": 157,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -3883,7 +2355,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 258,
+    "id": 158,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3898,7 +2370,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 259,
+    "id": 159,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -3913,7 +2385,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 260,
+    "id": 160,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3928,7 +2400,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 261,
+    "id": 161,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -3943,7 +2415,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 262,
+    "id": 162,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -3958,7 +2430,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 263,
+    "id": 163,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -3973,7 +2445,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 264,
+    "id": 164,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -3988,7 +2460,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 265,
+    "id": 165,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -4003,7 +2475,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 266,
+    "id": 166,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4018,7 +2490,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 267,
+    "id": 167,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4033,7 +2505,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 268,
+    "id": 168,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -4048,7 +2520,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 269,
+    "id": 169,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4063,7 +2535,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 270,
+    "id": 170,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4078,7 +2550,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 271,
+    "id": 171,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4093,7 +2565,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 272,
+    "id": 172,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -4108,7 +2580,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 273,
+    "id": 173,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4123,7 +2595,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 274,
+    "id": 174,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4138,7 +2610,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 275,
+    "id": 175,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4153,7 +2625,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 276,
+    "id": 176,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4168,7 +2640,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 277,
+    "id": 177,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4183,7 +2655,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 278,
+    "id": 178,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4198,7 +2670,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 279,
+    "id": 179,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4213,7 +2685,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 280,
+    "id": 180,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4228,7 +2700,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 281,
+    "id": 181,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4243,7 +2715,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 282,
+    "id": 182,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4258,7 +2730,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 283,
+    "id": 183,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4273,7 +2745,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 284,
+    "id": 184,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -4288,7 +2760,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 285,
+    "id": 185,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4303,7 +2775,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 286,
+    "id": 186,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4318,7 +2790,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 287,
+    "id": 187,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4333,7 +2805,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 288,
+    "id": 188,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4348,7 +2820,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 289,
+    "id": 189,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4363,7 +2835,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 290,
+    "id": 190,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4378,7 +2850,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 291,
+    "id": 191,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4393,7 +2865,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 292,
+    "id": 192,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -4408,7 +2880,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 293,
+    "id": 193,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4423,7 +2895,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 294,
+    "id": 194,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4438,7 +2910,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 295,
+    "id": 195,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4453,7 +2925,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 296,
+    "id": 196,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4468,7 +2940,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 297,
+    "id": 197,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4483,7 +2955,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 298,
+    "id": 198,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4498,7 +2970,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 299,
+    "id": 199,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4513,7 +2985,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 300,
+    "id": 200,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4528,7 +3000,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 301,
+    "id": 201,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4543,7 +3015,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 302,
+    "id": 202,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4558,7 +3030,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 303,
+    "id": 203,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4573,7 +3045,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 304,
+    "id": 204,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4588,7 +3060,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 305,
+    "id": 205,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -4603,7 +3075,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 306,
+    "id": 206,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4618,7 +3090,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 307,
+    "id": 207,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4633,7 +3105,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 308,
+    "id": 208,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -4648,7 +3120,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 309,
+    "id": 209,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4663,7 +3135,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 310,
+    "id": 210,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4678,7 +3150,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 311,
+    "id": 211,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4693,7 +3165,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 312,
+    "id": 212,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4708,7 +3180,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 313,
+    "id": 213,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4723,7 +3195,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 314,
+    "id": 214,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -4738,7 +3210,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 315,
+    "id": 215,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4753,7 +3225,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 316,
+    "id": 216,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4768,7 +3240,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 317,
+    "id": 217,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4783,7 +3255,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 318,
+    "id": 218,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4798,7 +3270,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 319,
+    "id": 219,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4813,7 +3285,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 320,
+    "id": 220,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4828,7 +3300,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 321,
+    "id": 221,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4843,7 +3315,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 322,
+    "id": 222,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4858,7 +3330,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 323,
+    "id": 223,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -4873,7 +3345,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 324,
+    "id": 224,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4888,7 +3360,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 325,
+    "id": 225,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4903,7 +3375,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 326,
+    "id": 226,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4918,7 +3390,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 327,
+    "id": 227,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4933,7 +3405,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 328,
+    "id": 228,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4948,7 +3420,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 329,
+    "id": 229,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -4963,7 +3435,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 330,
+    "id": 230,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -4978,7 +3450,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 331,
+    "id": 231,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -4993,7 +3465,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 332,
+    "id": 232,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5008,7 +3480,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 333,
+    "id": 233,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5023,7 +3495,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 334,
+    "id": 234,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -5038,7 +3510,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 335,
+    "id": 235,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5053,7 +3525,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 336,
+    "id": 236,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5068,7 +3540,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 337,
+    "id": 237,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5083,7 +3555,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 338,
+    "id": 238,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5098,7 +3570,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 339,
+    "id": 239,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5113,7 +3585,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 340,
+    "id": 240,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5128,7 +3600,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 341,
+    "id": 241,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5143,7 +3615,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 342,
+    "id": 242,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5158,7 +3630,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 343,
+    "id": 243,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5173,7 +3645,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 344,
+    "id": 244,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5188,7 +3660,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 345,
+    "id": 245,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5203,7 +3675,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 346,
+    "id": 246,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5218,7 +3690,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 347,
+    "id": 247,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5233,7 +3705,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 348,
+    "id": 248,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -5248,7 +3720,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 349,
+    "id": 249,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5263,7 +3735,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 350,
+    "id": 250,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5278,7 +3750,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 351,
+    "id": 251,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5293,7 +3765,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 352,
+    "id": 252,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -5308,7 +3780,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 353,
+    "id": 253,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5323,7 +3795,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 354,
+    "id": 254,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5338,7 +3810,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 355,
+    "id": 255,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5353,7 +3825,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 356,
+    "id": 256,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5368,7 +3840,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 357,
+    "id": 257,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5383,7 +3855,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 358,
+    "id": 258,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5398,7 +3870,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 359,
+    "id": 259,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5413,7 +3885,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 360,
+    "id": 260,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -5428,7 +3900,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 361,
+    "id": 261,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5443,7 +3915,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 362,
+    "id": 262,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5458,7 +3930,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 363,
+    "id": 263,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5473,7 +3945,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 364,
+    "id": 264,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5488,7 +3960,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 365,
+    "id": 265,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5503,7 +3975,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 366,
+    "id": 266,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5518,7 +3990,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 367,
+    "id": 267,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5533,7 +4005,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 368,
+    "id": 268,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -5548,7 +4020,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 369,
+    "id": 269,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5563,7 +4035,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 370,
+    "id": 270,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5578,7 +4050,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 371,
+    "id": 271,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5593,7 +4065,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 372,
+    "id": 272,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5608,7 +4080,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 373,
+    "id": 273,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5623,7 +4095,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 374,
+    "id": 274,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5638,7 +4110,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 375,
+    "id": 275,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -5653,7 +4125,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 376,
+    "id": 276,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5668,7 +4140,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 377,
+    "id": 277,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5683,7 +4155,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 378,
+    "id": 278,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5698,7 +4170,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 379,
+    "id": 279,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5713,7 +4185,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 380,
+    "id": 280,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5728,7 +4200,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 381,
+    "id": 281,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5743,7 +4215,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 382,
+    "id": 282,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5758,7 +4230,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 383,
+    "id": 283,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5773,7 +4245,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 384,
+    "id": 284,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5788,7 +4260,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 385,
+    "id": 285,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5803,7 +4275,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 386,
+    "id": 286,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -5818,7 +4290,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 387,
+    "id": 287,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5833,7 +4305,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 388,
+    "id": 288,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5848,7 +4320,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 389,
+    "id": 289,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -5863,7 +4335,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 390,
+    "id": 290,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5878,7 +4350,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 391,
+    "id": 291,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5893,7 +4365,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 392,
+    "id": 292,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5908,7 +4380,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 393,
+    "id": 293,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -5923,7 +4395,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 394,
+    "id": 294,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5938,7 +4410,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 395,
+    "id": 295,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5953,7 +4425,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 396,
+    "id": 296,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5968,7 +4440,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 397,
+    "id": 297,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -5983,7 +4455,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 398,
+    "id": 298,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -5998,7 +4470,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 399,
+    "id": 299,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6013,7 +4485,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 400,
+    "id": 300,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6028,7 +4500,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 401,
+    "id": 301,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6043,7 +4515,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 402,
+    "id": 302,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6058,7 +4530,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 403,
+    "id": 303,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6073,7 +4545,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 404,
+    "id": 304,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6088,7 +4560,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 405,
+    "id": 305,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6103,7 +4575,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 406,
+    "id": 306,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6118,7 +4590,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 407,
+    "id": 307,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6133,7 +4605,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 408,
+    "id": 308,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6148,7 +4620,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 409,
+    "id": 309,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6163,7 +4635,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 410,
+    "id": 310,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6178,7 +4650,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 411,
+    "id": 311,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -6193,7 +4665,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 412,
+    "id": 312,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6208,7 +4680,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 413,
+    "id": 313,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6223,7 +4695,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 414,
+    "id": 314,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -6238,7 +4710,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 415,
+    "id": 315,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6253,7 +4725,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 416,
+    "id": 316,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6268,7 +4740,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 417,
+    "id": 317,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6283,7 +4755,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 418,
+    "id": 318,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6298,7 +4770,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 419,
+    "id": 319,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6313,7 +4785,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 420,
+    "id": 320,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6328,7 +4800,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 421,
+    "id": 321,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6343,7 +4815,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 422,
+    "id": 322,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6358,7 +4830,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 423,
+    "id": 323,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6373,7 +4845,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 424,
+    "id": 324,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6388,7 +4860,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 425,
+    "id": 325,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6403,7 +4875,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 426,
+    "id": 326,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6418,7 +4890,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 427,
+    "id": 327,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6433,7 +4905,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 428,
+    "id": 328,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6448,7 +4920,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 429,
+    "id": 329,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6463,7 +4935,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 430,
+    "id": 330,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6478,7 +4950,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 431,
+    "id": 331,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6493,7 +4965,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 432,
+    "id": 332,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6508,7 +4980,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 433,
+    "id": 333,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6523,7 +4995,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 434,
+    "id": 334,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6538,7 +5010,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 435,
+    "id": 335,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6553,7 +5025,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 436,
+    "id": 336,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6568,7 +5040,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 437,
+    "id": 337,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6583,7 +5055,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 438,
+    "id": 338,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -6598,7 +5070,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 439,
+    "id": 339,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6613,7 +5085,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 440,
+    "id": 340,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6628,7 +5100,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 441,
+    "id": 341,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -6643,7 +5115,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 442,
+    "id": 342,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6658,7 +5130,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 443,
+    "id": 343,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6673,7 +5145,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 444,
+    "id": 344,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6688,7 +5160,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 445,
+    "id": 345,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -6703,7 +5175,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 446,
+    "id": 346,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6718,7 +5190,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 447,
+    "id": 347,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6733,7 +5205,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 448,
+    "id": 348,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6748,7 +5220,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 449,
+    "id": 349,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6763,7 +5235,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 450,
+    "id": 350,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6778,7 +5250,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 451,
+    "id": 351,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -6793,7 +5265,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 452,
+    "id": 352,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6808,7 +5280,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 453,
+    "id": 353,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6823,7 +5295,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 454,
+    "id": 354,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6838,7 +5310,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 455,
+    "id": 355,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6853,7 +5325,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 456,
+    "id": 356,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -6868,7 +5340,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 457,
+    "id": 357,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6883,7 +5355,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 458,
+    "id": 358,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6898,7 +5370,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 459,
+    "id": 359,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6913,7 +5385,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 460,
+    "id": 360,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6928,7 +5400,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 461,
+    "id": 361,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6943,7 +5415,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 462,
+    "id": 362,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6958,7 +5430,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 463,
+    "id": 363,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6973,7 +5445,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 464,
+    "id": 364,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -6988,7 +5460,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 465,
+    "id": 365,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7003,7 +5475,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 466,
+    "id": 366,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7018,7 +5490,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 467,
+    "id": 367,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7033,7 +5505,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 468,
+    "id": 368,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7048,7 +5520,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 469,
+    "id": 369,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7063,7 +5535,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 470,
+    "id": 370,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7078,7 +5550,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 471,
+    "id": 371,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7093,7 +5565,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 472,
+    "id": 372,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7108,7 +5580,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 473,
+    "id": 373,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7123,7 +5595,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 474,
+    "id": 374,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7138,7 +5610,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 475,
+    "id": 375,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7153,7 +5625,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 476,
+    "id": 376,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7168,7 +5640,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 477,
+    "id": 377,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7183,7 +5655,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 478,
+    "id": 378,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7198,7 +5670,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 479,
+    "id": 379,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7213,7 +5685,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 480,
+    "id": 380,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7228,7 +5700,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 481,
+    "id": 381,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7243,7 +5715,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 482,
+    "id": 382,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7258,7 +5730,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 483,
+    "id": 383,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7273,7 +5745,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 484,
+    "id": 384,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7288,7 +5760,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 485,
+    "id": 385,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7303,7 +5775,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 486,
+    "id": 386,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7318,7 +5790,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 487,
+    "id": 387,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7333,7 +5805,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 488,
+    "id": 388,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7348,7 +5820,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 489,
+    "id": 389,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7363,7 +5835,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 490,
+    "id": 390,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7378,7 +5850,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 491,
+    "id": 391,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7393,7 +5865,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 492,
+    "id": 392,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7408,7 +5880,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 493,
+    "id": 393,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7423,7 +5895,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 494,
+    "id": 394,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7438,7 +5910,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 495,
+    "id": 395,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7453,7 +5925,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 496,
+    "id": 396,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7468,7 +5940,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 497,
+    "id": 397,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7483,7 +5955,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 498,
+    "id": 398,
     "subject": "Generative AI",
     "sectionId": 3,
     "sectionName": "Large Language Models",
@@ -7498,7 +5970,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 499,
+    "id": 399,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7513,7 +5985,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 500,
+    "id": 400,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7528,7 +6000,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 501,
+    "id": 401,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7543,7 +6015,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 502,
+    "id": 402,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7558,7 +6030,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 503,
+    "id": 403,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7573,7 +6045,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 504,
+    "id": 404,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7588,7 +6060,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 505,
+    "id": 405,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7603,7 +6075,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 506,
+    "id": 406,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7618,7 +6090,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 507,
+    "id": 407,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7633,7 +6105,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 508,
+    "id": 408,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7648,7 +6120,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 509,
+    "id": 409,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7663,7 +6135,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 510,
+    "id": 410,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7678,7 +6150,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 511,
+    "id": 411,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7693,7 +6165,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 512,
+    "id": 412,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7708,7 +6180,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 513,
+    "id": 413,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7723,7 +6195,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 514,
+    "id": 414,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7738,7 +6210,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 515,
+    "id": 415,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7753,7 +6225,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 516,
+    "id": 416,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7768,7 +6240,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 517,
+    "id": 417,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7783,7 +6255,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 518,
+    "id": 418,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7798,7 +6270,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 519,
+    "id": 419,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7813,7 +6285,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 520,
+    "id": 420,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7828,7 +6300,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 521,
+    "id": 421,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7843,7 +6315,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 522,
+    "id": 422,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7858,7 +6330,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 523,
+    "id": 423,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7873,7 +6345,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 524,
+    "id": 424,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -7888,7 +6360,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 525,
+    "id": 425,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7903,7 +6375,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 526,
+    "id": 426,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7918,7 +6390,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 527,
+    "id": 427,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7933,7 +6405,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 528,
+    "id": 428,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7948,7 +6420,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 529,
+    "id": 429,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7963,7 +6435,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 530,
+    "id": 430,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7978,7 +6450,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 531,
+    "id": 431,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -7993,7 +6465,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 532,
+    "id": 432,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8008,7 +6480,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 533,
+    "id": 433,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8023,7 +6495,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 534,
+    "id": 434,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8038,7 +6510,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 535,
+    "id": 435,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8053,7 +6525,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 536,
+    "id": 436,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8068,7 +6540,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 537,
+    "id": 437,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8083,7 +6555,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 538,
+    "id": 438,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8098,7 +6570,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 539,
+    "id": 439,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8113,7 +6585,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 540,
+    "id": 440,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8128,7 +6600,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 541,
+    "id": 441,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8143,7 +6615,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 542,
+    "id": 442,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8158,7 +6630,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 543,
+    "id": 443,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8173,7 +6645,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 544,
+    "id": 444,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8188,7 +6660,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 545,
+    "id": 445,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8203,7 +6675,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 546,
+    "id": 446,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8218,7 +6690,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 547,
+    "id": 447,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8233,7 +6705,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 548,
+    "id": 448,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8248,7 +6720,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 549,
+    "id": 449,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8263,7 +6735,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 550,
+    "id": 450,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8278,7 +6750,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 551,
+    "id": 451,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8293,7 +6765,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 552,
+    "id": 452,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8308,7 +6780,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 553,
+    "id": 453,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8323,7 +6795,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 554,
+    "id": 454,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8338,7 +6810,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 555,
+    "id": 455,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8353,7 +6825,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 556,
+    "id": 456,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8368,7 +6840,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 557,
+    "id": 457,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8383,7 +6855,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 558,
+    "id": 458,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8398,7 +6870,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 559,
+    "id": 459,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8413,7 +6885,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 560,
+    "id": 460,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8428,7 +6900,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 561,
+    "id": 461,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8443,7 +6915,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 562,
+    "id": 462,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8458,7 +6930,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 563,
+    "id": 463,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8473,7 +6945,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 564,
+    "id": 464,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8488,7 +6960,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 565,
+    "id": 465,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8503,7 +6975,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 566,
+    "id": 466,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8518,7 +6990,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 567,
+    "id": 467,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8533,7 +7005,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 568,
+    "id": 468,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8548,7 +7020,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 569,
+    "id": 469,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8563,7 +7035,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 570,
+    "id": 470,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8578,7 +7050,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 571,
+    "id": 471,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8593,7 +7065,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 572,
+    "id": 472,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8608,7 +7080,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 573,
+    "id": 473,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8623,7 +7095,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 574,
+    "id": 474,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8638,7 +7110,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 575,
+    "id": 475,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8653,7 +7125,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 576,
+    "id": 476,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8668,7 +7140,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 577,
+    "id": 477,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8683,7 +7155,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 578,
+    "id": 478,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8698,7 +7170,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 579,
+    "id": 479,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8713,7 +7185,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 580,
+    "id": 480,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8728,7 +7200,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 581,
+    "id": 481,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8743,7 +7215,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 582,
+    "id": 482,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8758,7 +7230,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 583,
+    "id": 483,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8773,7 +7245,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 584,
+    "id": 484,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8788,7 +7260,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 585,
+    "id": 485,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8803,7 +7275,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 586,
+    "id": 486,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8818,7 +7290,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 587,
+    "id": 487,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8833,7 +7305,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 588,
+    "id": 488,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8848,7 +7320,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 589,
+    "id": 489,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8863,7 +7335,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 590,
+    "id": 490,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8878,7 +7350,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 591,
+    "id": 491,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8893,7 +7365,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 592,
+    "id": 492,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8908,7 +7380,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 593,
+    "id": 493,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8923,7 +7395,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 594,
+    "id": 494,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8938,7 +7410,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 595,
+    "id": 495,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8953,7 +7425,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 596,
+    "id": 496,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -8968,7 +7440,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 597,
+    "id": 497,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8983,7 +7455,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 598,
+    "id": 498,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -8998,7 +7470,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 599,
+    "id": 499,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9013,7 +7485,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 600,
+    "id": 500,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9028,7 +7500,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 601,
+    "id": 501,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9043,7 +7515,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 602,
+    "id": 502,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9058,7 +7530,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 603,
+    "id": 503,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9073,7 +7545,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 604,
+    "id": 504,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9088,7 +7560,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 605,
+    "id": 505,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9103,7 +7575,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 606,
+    "id": 506,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9118,7 +7590,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 607,
+    "id": 507,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9133,7 +7605,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 608,
+    "id": 508,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9148,7 +7620,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 609,
+    "id": 509,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9163,7 +7635,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 610,
+    "id": 510,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9178,7 +7650,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 611,
+    "id": 511,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9193,7 +7665,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 612,
+    "id": 512,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9208,7 +7680,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 613,
+    "id": 513,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9223,7 +7695,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 614,
+    "id": 514,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9238,7 +7710,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 615,
+    "id": 515,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9253,7 +7725,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 616,
+    "id": 516,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9268,7 +7740,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 617,
+    "id": 517,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9283,7 +7755,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 618,
+    "id": 518,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9298,7 +7770,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 619,
+    "id": 519,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9313,7 +7785,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 620,
+    "id": 520,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9328,7 +7800,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 621,
+    "id": 521,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9343,7 +7815,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 622,
+    "id": 522,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9358,7 +7830,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 623,
+    "id": 523,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9373,7 +7845,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 624,
+    "id": 524,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9388,7 +7860,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 625,
+    "id": 525,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9403,7 +7875,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 626,
+    "id": 526,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9418,7 +7890,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 627,
+    "id": 527,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9433,7 +7905,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 628,
+    "id": 528,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9448,7 +7920,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 629,
+    "id": 529,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9463,7 +7935,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 630,
+    "id": 530,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9478,7 +7950,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 631,
+    "id": 531,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9493,7 +7965,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 632,
+    "id": 532,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9508,7 +7980,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 633,
+    "id": 533,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9523,7 +7995,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 634,
+    "id": 534,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9538,7 +8010,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 635,
+    "id": 535,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9553,7 +8025,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 636,
+    "id": 536,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9568,7 +8040,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 637,
+    "id": 537,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9583,7 +8055,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 638,
+    "id": 538,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9598,7 +8070,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 639,
+    "id": 539,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9613,7 +8085,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 640,
+    "id": 540,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9628,7 +8100,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 641,
+    "id": 541,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9643,7 +8115,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 642,
+    "id": 542,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9658,7 +8130,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 643,
+    "id": 543,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9673,7 +8145,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 644,
+    "id": 544,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9688,7 +8160,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 645,
+    "id": 545,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9703,7 +8175,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 646,
+    "id": 546,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9718,7 +8190,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 647,
+    "id": 547,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9733,7 +8205,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 648,
+    "id": 548,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9748,7 +8220,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 649,
+    "id": 549,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9763,7 +8235,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 650,
+    "id": 550,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9778,7 +8250,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 651,
+    "id": 551,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9793,7 +8265,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 652,
+    "id": 552,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9808,7 +8280,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 653,
+    "id": 553,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9823,7 +8295,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 654,
+    "id": 554,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9838,7 +8310,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 655,
+    "id": 555,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9853,7 +8325,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 656,
+    "id": 556,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9868,7 +8340,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 657,
+    "id": 557,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -9883,7 +8355,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 658,
+    "id": 558,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9898,7 +8370,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 659,
+    "id": 559,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9913,7 +8385,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 660,
+    "id": 560,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9928,7 +8400,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 661,
+    "id": 561,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9943,7 +8415,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 662,
+    "id": 562,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9958,7 +8430,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 663,
+    "id": 563,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -9973,7 +8445,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 664,
+    "id": 564,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -9988,7 +8460,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 665,
+    "id": 565,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10003,7 +8475,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 666,
+    "id": 566,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10018,7 +8490,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 667,
+    "id": 567,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10033,7 +8505,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 668,
+    "id": 568,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10048,7 +8520,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 669,
+    "id": 569,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10063,7 +8535,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 670,
+    "id": 570,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10078,7 +8550,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 671,
+    "id": 571,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10093,7 +8565,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 672,
+    "id": 572,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10108,7 +8580,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 673,
+    "id": 573,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10123,7 +8595,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 674,
+    "id": 574,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10138,7 +8610,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 675,
+    "id": 575,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10153,7 +8625,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 676,
+    "id": 576,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10168,7 +8640,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 677,
+    "id": 577,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10183,7 +8655,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 678,
+    "id": 578,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10198,7 +8670,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 679,
+    "id": 579,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10213,7 +8685,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 680,
+    "id": 580,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10228,7 +8700,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 681,
+    "id": 581,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10243,7 +8715,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 682,
+    "id": 582,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10258,7 +8730,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 683,
+    "id": 583,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10273,7 +8745,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 684,
+    "id": 584,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10288,7 +8760,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 685,
+    "id": 585,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10303,7 +8775,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 686,
+    "id": 586,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10318,7 +8790,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 687,
+    "id": 587,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10333,7 +8805,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 688,
+    "id": 588,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10348,7 +8820,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 689,
+    "id": 589,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10363,7 +8835,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 690,
+    "id": 590,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10378,7 +8850,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 691,
+    "id": 591,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10393,7 +8865,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 692,
+    "id": 592,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10408,7 +8880,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 693,
+    "id": 593,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10423,7 +8895,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 694,
+    "id": 594,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10438,7 +8910,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 695,
+    "id": 595,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10453,7 +8925,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 696,
+    "id": 596,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10468,7 +8940,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 697,
+    "id": 597,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10483,7 +8955,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 698,
+    "id": 598,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10498,7 +8970,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 699,
+    "id": 599,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10513,7 +8985,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 700,
+    "id": 600,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10528,7 +9000,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 701,
+    "id": 601,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10543,7 +9015,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 702,
+    "id": 602,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10558,7 +9030,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 703,
+    "id": 603,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10573,7 +9045,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 704,
+    "id": 604,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10588,7 +9060,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 705,
+    "id": 605,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10603,7 +9075,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 706,
+    "id": 606,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10618,7 +9090,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 707,
+    "id": 607,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10633,7 +9105,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 708,
+    "id": 608,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10648,7 +9120,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 709,
+    "id": 609,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10663,7 +9135,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 710,
+    "id": 610,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10678,7 +9150,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 711,
+    "id": 611,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10693,7 +9165,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 712,
+    "id": 612,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10708,7 +9180,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 713,
+    "id": 613,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10723,7 +9195,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 714,
+    "id": 614,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10738,7 +9210,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 715,
+    "id": 615,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10753,7 +9225,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 716,
+    "id": 616,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10768,7 +9240,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 717,
+    "id": 617,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10783,7 +9255,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 718,
+    "id": 618,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10798,7 +9270,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 719,
+    "id": 619,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10813,7 +9285,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 720,
+    "id": 620,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10828,7 +9300,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 721,
+    "id": 621,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10843,7 +9315,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 722,
+    "id": 622,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10858,7 +9330,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 723,
+    "id": 623,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10873,7 +9345,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 724,
+    "id": 624,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10888,7 +9360,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 725,
+    "id": 625,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10903,7 +9375,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 726,
+    "id": 626,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10918,7 +9390,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 727,
+    "id": 627,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10933,7 +9405,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 728,
+    "id": 628,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10948,7 +9420,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 729,
+    "id": 629,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10963,7 +9435,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 730,
+    "id": 630,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -10978,7 +9450,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 731,
+    "id": 631,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -10993,7 +9465,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 732,
+    "id": 632,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11008,7 +9480,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 733,
+    "id": 633,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11023,7 +9495,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 734,
+    "id": 634,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11038,7 +9510,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 735,
+    "id": 635,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11053,7 +9525,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 736,
+    "id": 636,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11068,7 +9540,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 737,
+    "id": 637,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11083,7 +9555,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 738,
+    "id": 638,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11098,7 +9570,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 739,
+    "id": 639,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11113,7 +9585,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 740,
+    "id": 640,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11128,7 +9600,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 741,
+    "id": 641,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11143,7 +9615,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 742,
+    "id": 642,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11158,7 +9630,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 743,
+    "id": 643,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11173,7 +9645,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 744,
+    "id": 644,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11188,7 +9660,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 745,
+    "id": 645,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11203,7 +9675,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 746,
+    "id": 646,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11218,7 +9690,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 747,
+    "id": 647,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11233,7 +9705,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 748,
+    "id": 648,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11248,7 +9720,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 749,
+    "id": 649,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -11263,7 +9735,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 750,
+    "id": 650,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11278,7 +9750,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 751,
+    "id": 651,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11293,7 +9765,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 752,
+    "id": 652,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11308,7 +9780,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 753,
+    "id": 653,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11323,7 +9795,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 754,
+    "id": 654,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11338,7 +9810,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 755,
+    "id": 655,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11353,7 +9825,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 756,
+    "id": 656,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11368,7 +9840,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 757,
+    "id": 657,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11383,7 +9855,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 758,
+    "id": 658,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11398,7 +9870,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 759,
+    "id": 659,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11413,7 +9885,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 760,
+    "id": 660,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11428,7 +9900,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 761,
+    "id": 661,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11443,7 +9915,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 762,
+    "id": 662,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11458,7 +9930,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 763,
+    "id": 663,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11473,7 +9945,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 764,
+    "id": 664,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11488,7 +9960,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 765,
+    "id": 665,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11503,7 +9975,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 766,
+    "id": 666,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11518,7 +9990,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 767,
+    "id": 667,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11533,7 +10005,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 768,
+    "id": 668,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11548,7 +10020,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 769,
+    "id": 669,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11563,7 +10035,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 770,
+    "id": 670,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11578,7 +10050,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 771,
+    "id": 671,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11593,7 +10065,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 772,
+    "id": 672,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11608,7 +10080,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 773,
+    "id": 673,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11623,7 +10095,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 774,
+    "id": 674,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -11638,7 +10110,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 775,
+    "id": 675,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11653,7 +10125,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 776,
+    "id": 676,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11668,7 +10140,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 777,
+    "id": 677,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11683,7 +10155,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 778,
+    "id": 678,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11698,7 +10170,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 779,
+    "id": 679,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11713,7 +10185,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 780,
+    "id": 680,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11728,7 +10200,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 781,
+    "id": 681,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11743,7 +10215,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 782,
+    "id": 682,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11758,7 +10230,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 783,
+    "id": 683,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11773,7 +10245,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 784,
+    "id": 684,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11788,7 +10260,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 785,
+    "id": 685,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "AI Foundations & Rationality",
@@ -11803,7 +10275,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 786,
+    "id": 686,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11818,7 +10290,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 787,
+    "id": 687,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11833,7 +10305,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 788,
+    "id": 688,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11848,7 +10320,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 789,
+    "id": 689,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11863,7 +10335,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 790,
+    "id": 690,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -11878,7 +10350,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 791,
+    "id": 691,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11893,7 +10365,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 792,
+    "id": 692,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11908,7 +10380,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 793,
+    "id": 693,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11923,7 +10395,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 794,
+    "id": 694,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11938,7 +10410,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 795,
+    "id": 695,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11953,7 +10425,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 796,
+    "id": 696,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -11968,7 +10440,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 797,
+    "id": 697,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11983,7 +10455,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 798,
+    "id": 698,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -11998,7 +10470,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 799,
+    "id": 699,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12013,7 +10485,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 800,
+    "id": 700,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12028,7 +10500,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 801,
+    "id": 701,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12043,7 +10515,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 802,
+    "id": 702,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12058,7 +10530,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 803,
+    "id": 703,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12073,7 +10545,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 804,
+    "id": 704,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12088,7 +10560,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 805,
+    "id": 705,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12103,7 +10575,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 806,
+    "id": 706,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12118,7 +10590,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 807,
+    "id": 707,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12133,7 +10605,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 808,
+    "id": 708,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12148,7 +10620,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 809,
+    "id": 709,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12163,7 +10635,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 810,
+    "id": 710,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12178,7 +10650,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 811,
+    "id": 711,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12193,7 +10665,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 812,
+    "id": 712,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12208,7 +10680,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 813,
+    "id": 713,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12223,7 +10695,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 814,
+    "id": 714,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12238,7 +10710,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 815,
+    "id": 715,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12253,7 +10725,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 816,
+    "id": 716,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12268,7 +10740,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 817,
+    "id": 717,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12283,7 +10755,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 818,
+    "id": 718,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12298,7 +10770,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 819,
+    "id": 719,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -12313,7 +10785,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 820,
+    "id": 720,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12328,7 +10800,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 821,
+    "id": 721,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12343,7 +10815,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 822,
+    "id": 722,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12358,7 +10830,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 823,
+    "id": 723,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12373,7 +10845,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 824,
+    "id": 724,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12388,7 +10860,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 825,
+    "id": 725,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12403,7 +10875,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 826,
+    "id": 726,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12418,7 +10890,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 827,
+    "id": 727,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -12433,7 +10905,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 828,
+    "id": 728,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12448,7 +10920,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 829,
+    "id": 729,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12463,7 +10935,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 830,
+    "id": 730,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12478,7 +10950,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 831,
+    "id": 731,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12493,7 +10965,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 832,
+    "id": 732,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12508,7 +10980,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 833,
+    "id": 733,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12523,7 +10995,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 834,
+    "id": 734,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12538,7 +11010,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 835,
+    "id": 735,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12553,7 +11025,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 836,
+    "id": 736,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12568,7 +11040,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 837,
+    "id": 737,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12583,7 +11055,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 838,
+    "id": 738,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12598,7 +11070,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 839,
+    "id": 739,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12613,7 +11085,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 840,
+    "id": 740,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12628,7 +11100,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 841,
+    "id": 741,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12643,7 +11115,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 842,
+    "id": 742,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12658,7 +11130,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 843,
+    "id": 743,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12673,7 +11145,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 844,
+    "id": 744,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12688,7 +11160,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 845,
+    "id": 745,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12703,7 +11175,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 846,
+    "id": 746,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -12718,7 +11190,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 847,
+    "id": 747,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12733,7 +11205,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 848,
+    "id": 748,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12748,7 +11220,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 849,
+    "id": 749,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12763,7 +11235,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 850,
+    "id": 750,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12778,7 +11250,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 851,
+    "id": 751,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12793,7 +11265,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 852,
+    "id": 752,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12808,7 +11280,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 853,
+    "id": 753,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12823,7 +11295,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 854,
+    "id": 754,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12838,7 +11310,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 855,
+    "id": 755,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12853,7 +11325,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 856,
+    "id": 756,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12868,7 +11340,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 857,
+    "id": 757,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12883,7 +11355,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 858,
+    "id": 758,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12898,7 +11370,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 859,
+    "id": 759,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12913,7 +11385,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 860,
+    "id": 760,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12928,7 +11400,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 861,
+    "id": 761,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12943,7 +11415,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 862,
+    "id": 762,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12958,7 +11430,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 863,
+    "id": 763,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -12973,7 +11445,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 864,
+    "id": 764,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -12988,7 +11460,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 865,
+    "id": 765,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13003,7 +11475,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 866,
+    "id": 766,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -13018,7 +11490,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 867,
+    "id": 767,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13033,7 +11505,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 868,
+    "id": 768,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13048,7 +11520,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 869,
+    "id": 769,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13063,7 +11535,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 870,
+    "id": 770,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13078,7 +11550,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 871,
+    "id": 771,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13093,7 +11565,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 872,
+    "id": 772,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13108,7 +11580,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 873,
+    "id": 773,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13123,7 +11595,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 874,
+    "id": 774,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13138,7 +11610,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 875,
+    "id": 775,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13153,7 +11625,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 876,
+    "id": 776,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13168,7 +11640,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 877,
+    "id": 777,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -13183,7 +11655,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 878,
+    "id": 778,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13198,7 +11670,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 879,
+    "id": 779,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13213,7 +11685,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 880,
+    "id": 780,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13228,7 +11700,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 881,
+    "id": 781,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13243,7 +11715,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 882,
+    "id": 782,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13258,7 +11730,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 883,
+    "id": 783,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13273,7 +11745,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 884,
+    "id": 784,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13288,7 +11760,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 885,
+    "id": 785,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13303,7 +11775,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 886,
+    "id": 786,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13318,7 +11790,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 887,
+    "id": 787,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13333,7 +11805,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 888,
+    "id": 788,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13348,7 +11820,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 889,
+    "id": 789,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13363,7 +11835,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 890,
+    "id": 790,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13378,7 +11850,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 891,
+    "id": 791,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13393,7 +11865,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 892,
+    "id": 792,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13408,7 +11880,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 893,
+    "id": 793,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13423,7 +11895,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 894,
+    "id": 794,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13438,7 +11910,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 895,
+    "id": 795,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13453,7 +11925,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 896,
+    "id": 796,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13468,7 +11940,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 897,
+    "id": 797,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13483,7 +11955,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 898,
+    "id": 798,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13498,7 +11970,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 899,
+    "id": 799,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13513,7 +11985,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 900,
+    "id": 800,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13528,7 +12000,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 901,
+    "id": 801,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13543,7 +12015,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 902,
+    "id": 802,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13558,7 +12030,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 903,
+    "id": 803,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13573,7 +12045,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 904,
+    "id": 804,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13588,7 +12060,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 905,
+    "id": 805,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13603,7 +12075,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 906,
+    "id": 806,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13618,7 +12090,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 907,
+    "id": 807,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13633,7 +12105,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 908,
+    "id": 808,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13648,7 +12120,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 909,
+    "id": 809,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13663,7 +12135,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 910,
+    "id": 810,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13678,7 +12150,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 911,
+    "id": 811,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13693,7 +12165,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 912,
+    "id": 812,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13708,7 +12180,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 913,
+    "id": 813,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13723,7 +12195,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 914,
+    "id": 814,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13738,7 +12210,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 915,
+    "id": 815,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13753,7 +12225,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 916,
+    "id": 816,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13768,7 +12240,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 917,
+    "id": 817,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13783,7 +12255,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 918,
+    "id": 818,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13798,7 +12270,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 919,
+    "id": 819,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13813,7 +12285,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 920,
+    "id": 820,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -13828,7 +12300,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 921,
+    "id": 821,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13843,7 +12315,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 922,
+    "id": 822,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13858,7 +12330,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 923,
+    "id": 823,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13873,7 +12345,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 924,
+    "id": 824,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13888,7 +12360,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 925,
+    "id": 825,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13903,7 +12375,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 926,
+    "id": 826,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13918,7 +12390,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 927,
+    "id": 827,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13933,7 +12405,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 928,
+    "id": 828,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13948,7 +12420,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 929,
+    "id": 829,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13963,7 +12435,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 930,
+    "id": 830,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13978,7 +12450,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 931,
+    "id": 831,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -13993,7 +12465,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 932,
+    "id": 832,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14008,7 +12480,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 933,
+    "id": 833,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14023,7 +12495,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 934,
+    "id": 834,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14038,7 +12510,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 935,
+    "id": 835,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14053,7 +12525,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 936,
+    "id": 836,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14068,7 +12540,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 937,
+    "id": 837,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14083,7 +12555,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 938,
+    "id": 838,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14098,7 +12570,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 939,
+    "id": 839,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14113,7 +12585,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 940,
+    "id": 840,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14128,7 +12600,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 941,
+    "id": 841,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14143,7 +12615,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 942,
+    "id": 842,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14158,7 +12630,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 943,
+    "id": 843,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14173,7 +12645,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 944,
+    "id": 844,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14188,7 +12660,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 945,
+    "id": 845,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14203,7 +12675,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 946,
+    "id": 846,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14218,7 +12690,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 947,
+    "id": 847,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14233,7 +12705,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 948,
+    "id": 848,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14248,7 +12720,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 949,
+    "id": 849,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14263,7 +12735,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 950,
+    "id": 850,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14278,7 +12750,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 951,
+    "id": 851,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14293,7 +12765,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 952,
+    "id": 852,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14308,7 +12780,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 953,
+    "id": 853,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14323,7 +12795,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 954,
+    "id": 854,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14338,7 +12810,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 955,
+    "id": 855,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14353,7 +12825,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 956,
+    "id": 856,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14368,7 +12840,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 957,
+    "id": 857,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14383,7 +12855,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 958,
+    "id": 858,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14398,7 +12870,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 959,
+    "id": 859,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14413,7 +12885,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 960,
+    "id": 860,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14428,7 +12900,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 961,
+    "id": 861,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14443,7 +12915,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 962,
+    "id": 862,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14458,7 +12930,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 963,
+    "id": 863,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14473,7 +12945,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 964,
+    "id": 864,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14488,7 +12960,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 965,
+    "id": 865,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14503,7 +12975,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 966,
+    "id": 866,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14518,7 +12990,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 967,
+    "id": 867,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14533,7 +13005,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 968,
+    "id": 868,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14548,7 +13020,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 969,
+    "id": 869,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14563,7 +13035,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 970,
+    "id": 870,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14578,7 +13050,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 971,
+    "id": 871,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14593,7 +13065,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 972,
+    "id": 872,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14608,7 +13080,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 973,
+    "id": 873,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14623,7 +13095,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 974,
+    "id": 874,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14638,7 +13110,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 975,
+    "id": 875,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14653,7 +13125,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 976,
+    "id": 876,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14668,7 +13140,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 977,
+    "id": 877,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14683,7 +13155,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 978,
+    "id": 878,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14698,7 +13170,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 979,
+    "id": 879,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14713,7 +13185,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 980,
+    "id": 880,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14728,7 +13200,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 981,
+    "id": 881,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14743,7 +13215,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 982,
+    "id": 882,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14758,7 +13230,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 983,
+    "id": 883,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14773,7 +13245,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 984,
+    "id": 884,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14788,7 +13260,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 985,
+    "id": 885,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14803,7 +13275,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 986,
+    "id": 886,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14818,7 +13290,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 987,
+    "id": 887,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14833,7 +13305,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 988,
+    "id": 888,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14848,7 +13320,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 989,
+    "id": 889,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14863,7 +13335,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 990,
+    "id": 890,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14878,7 +13350,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 991,
+    "id": 891,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14893,7 +13365,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 992,
+    "id": 892,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14908,7 +13380,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 993,
+    "id": 893,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14923,7 +13395,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 994,
+    "id": 894,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14938,7 +13410,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 995,
+    "id": 895,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14953,7 +13425,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 996,
+    "id": 896,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -14968,7 +13440,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 997,
+    "id": 897,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14983,7 +13455,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 998,
+    "id": 898,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -14998,7 +13470,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 999,
+    "id": 899,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15013,7 +13485,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1000,
+    "id": 900,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15028,7 +13500,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1001,
+    "id": 901,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15043,7 +13515,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1002,
+    "id": 902,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15058,7 +13530,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1003,
+    "id": 903,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15073,7 +13545,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1004,
+    "id": 904,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15088,7 +13560,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1005,
+    "id": 905,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15103,7 +13575,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1006,
+    "id": 906,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15118,7 +13590,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1007,
+    "id": 907,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15133,7 +13605,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1008,
+    "id": 908,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15148,7 +13620,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1009,
+    "id": 909,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15163,7 +13635,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1010,
+    "id": 910,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15178,7 +13650,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1011,
+    "id": 911,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15193,7 +13665,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1012,
+    "id": 912,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15208,7 +13680,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1013,
+    "id": 913,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15223,7 +13695,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1014,
+    "id": 914,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15238,7 +13710,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1015,
+    "id": 915,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15253,7 +13725,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1016,
+    "id": 916,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15268,7 +13740,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1017,
+    "id": 917,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15283,7 +13755,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1018,
+    "id": 918,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15298,7 +13770,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1019,
+    "id": 919,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15313,7 +13785,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1020,
+    "id": 920,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15328,7 +13800,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1021,
+    "id": 921,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15343,7 +13815,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1022,
+    "id": 922,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15358,7 +13830,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1023,
+    "id": 923,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15373,7 +13845,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1024,
+    "id": 924,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15388,7 +13860,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1025,
+    "id": 925,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15403,7 +13875,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1026,
+    "id": 926,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15418,7 +13890,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1027,
+    "id": 927,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15433,7 +13905,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1028,
+    "id": 928,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15448,7 +13920,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1029,
+    "id": 929,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15463,7 +13935,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1030,
+    "id": 930,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15478,7 +13950,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1031,
+    "id": 931,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15493,7 +13965,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1032,
+    "id": 932,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15508,7 +13980,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1033,
+    "id": 933,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15523,7 +13995,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1034,
+    "id": 934,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15538,7 +14010,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1035,
+    "id": 935,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15553,7 +14025,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1036,
+    "id": 936,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15568,7 +14040,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1037,
+    "id": 937,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15583,7 +14055,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1038,
+    "id": 938,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15598,7 +14070,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1039,
+    "id": 939,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15613,7 +14085,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1040,
+    "id": 940,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15628,7 +14100,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1041,
+    "id": 941,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15643,7 +14115,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1042,
+    "id": 942,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15658,7 +14130,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1043,
+    "id": 943,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15673,7 +14145,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1044,
+    "id": 944,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15688,7 +14160,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1045,
+    "id": 945,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15703,7 +14175,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1046,
+    "id": 946,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15718,7 +14190,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1047,
+    "id": 947,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15733,7 +14205,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1048,
+    "id": 948,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15748,7 +14220,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1049,
+    "id": 949,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15763,7 +14235,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1050,
+    "id": 950,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15778,7 +14250,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1051,
+    "id": 951,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15793,7 +14265,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1052,
+    "id": 952,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15808,7 +14280,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1053,
+    "id": 953,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15823,7 +14295,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1054,
+    "id": 954,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15838,7 +14310,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1055,
+    "id": 955,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15853,7 +14325,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1056,
+    "id": 956,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15868,7 +14340,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1057,
+    "id": 957,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15883,7 +14355,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1058,
+    "id": 958,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15898,7 +14370,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1059,
+    "id": 959,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -15913,7 +14385,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1060,
+    "id": 960,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15928,7 +14400,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1061,
+    "id": 961,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15943,7 +14415,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1062,
+    "id": 962,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15958,7 +14430,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1063,
+    "id": 963,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -15973,7 +14445,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1064,
+    "id": 964,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -15988,7 +14460,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1065,
+    "id": 965,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16003,7 +14475,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1066,
+    "id": 966,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -16018,7 +14490,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1067,
+    "id": 967,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16033,7 +14505,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1068,
+    "id": 968,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16048,7 +14520,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1069,
+    "id": 969,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16063,7 +14535,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1070,
+    "id": 970,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16078,7 +14550,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1071,
+    "id": 971,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16093,7 +14565,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1072,
+    "id": 972,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16108,7 +14580,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1073,
+    "id": 973,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16123,7 +14595,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1074,
+    "id": 974,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16138,7 +14610,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1075,
+    "id": 975,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16153,7 +14625,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1076,
+    "id": 976,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16168,7 +14640,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1077,
+    "id": 977,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16183,7 +14655,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1078,
+    "id": 978,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16198,7 +14670,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1079,
+    "id": 979,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16213,7 +14685,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1080,
+    "id": 980,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16228,7 +14700,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1081,
+    "id": 981,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16243,7 +14715,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1082,
+    "id": 982,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16258,7 +14730,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1083,
+    "id": 983,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16273,7 +14745,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1084,
+    "id": 984,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16288,7 +14760,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1085,
+    "id": 985,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16303,7 +14775,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1086,
+    "id": 986,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16318,7 +14790,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1087,
+    "id": 987,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16333,7 +14805,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1088,
+    "id": 988,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16348,7 +14820,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1089,
+    "id": 989,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16363,7 +14835,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1090,
+    "id": 990,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16378,7 +14850,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1091,
+    "id": 991,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16393,7 +14865,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1092,
+    "id": 992,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16408,7 +14880,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1093,
+    "id": 993,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16423,7 +14895,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1094,
+    "id": 994,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16438,7 +14910,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1095,
+    "id": 995,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16453,7 +14925,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1096,
+    "id": 996,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16468,7 +14940,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1097,
+    "id": 997,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16483,7 +14955,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1098,
+    "id": 998,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16498,7 +14970,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1099,
+    "id": 999,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16513,7 +14985,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1100,
+    "id": 1000,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -16528,7 +15000,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1101,
+    "id": 1001,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16543,7 +15015,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1102,
+    "id": 1002,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16558,7 +15030,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1103,
+    "id": 1003,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16573,7 +15045,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1104,
+    "id": 1004,
     "subject": "Generative AI",
     "sectionId": 4,
     "sectionName": "Generative Models",
@@ -16588,7 +15060,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1105,
+    "id": 1005,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16603,7 +15075,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1106,
+    "id": 1006,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16618,7 +15090,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1107,
+    "id": 1007,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16633,7 +15105,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1108,
+    "id": 1008,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16648,7 +15120,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1109,
+    "id": 1009,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16663,7 +15135,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1110,
+    "id": 1010,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16678,7 +15150,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1111,
+    "id": 1011,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16693,7 +15165,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1112,
+    "id": 1012,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16708,7 +15180,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1113,
+    "id": 1013,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16723,7 +15195,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1114,
+    "id": 1014,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16738,7 +15210,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1115,
+    "id": 1015,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16753,7 +15225,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1116,
+    "id": 1016,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16768,7 +15240,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1117,
+    "id": 1017,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16783,7 +15255,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1118,
+    "id": 1018,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16798,7 +15270,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1119,
+    "id": 1019,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16813,7 +15285,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1120,
+    "id": 1020,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16828,7 +15300,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1121,
+    "id": 1021,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16843,7 +15315,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1122,
+    "id": 1022,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -16858,7 +15330,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1123,
+    "id": 1023,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16873,7 +15345,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1124,
+    "id": 1024,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16888,7 +15360,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1125,
+    "id": 1025,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16903,7 +15375,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1126,
+    "id": 1026,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16918,7 +15390,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1127,
+    "id": 1027,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16933,7 +15405,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1128,
+    "id": 1028,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16948,7 +15420,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1129,
+    "id": 1029,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -16963,7 +15435,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1130,
+    "id": 1030,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16978,7 +15450,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1131,
+    "id": 1031,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -16993,7 +15465,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1132,
+    "id": 1032,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17008,7 +15480,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1133,
+    "id": 1033,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17023,7 +15495,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1134,
+    "id": 1034,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17038,7 +15510,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1135,
+    "id": 1035,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17053,7 +15525,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1136,
+    "id": 1036,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17068,7 +15540,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1137,
+    "id": 1037,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17083,7 +15555,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1138,
+    "id": 1038,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17098,7 +15570,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1139,
+    "id": 1039,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17113,7 +15585,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1140,
+    "id": 1040,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17128,7 +15600,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1141,
+    "id": 1041,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17143,7 +15615,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1142,
+    "id": 1042,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17158,7 +15630,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1143,
+    "id": 1043,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17173,7 +15645,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1144,
+    "id": 1044,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17188,7 +15660,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1145,
+    "id": 1045,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17203,7 +15675,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1146,
+    "id": 1046,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17218,7 +15690,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1147,
+    "id": 1047,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17233,7 +15705,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1148,
+    "id": 1048,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17248,7 +15720,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1149,
+    "id": 1049,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17263,7 +15735,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1150,
+    "id": 1050,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17278,7 +15750,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1151,
+    "id": 1051,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17293,7 +15765,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1152,
+    "id": 1052,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17308,7 +15780,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1153,
+    "id": 1053,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17323,7 +15795,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1154,
+    "id": 1054,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17338,7 +15810,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1155,
+    "id": 1055,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17353,7 +15825,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1156,
+    "id": 1056,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17368,7 +15840,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1157,
+    "id": 1057,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17383,7 +15855,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1158,
+    "id": 1058,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17398,7 +15870,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1159,
+    "id": 1059,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17413,7 +15885,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1160,
+    "id": 1060,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17428,7 +15900,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1161,
+    "id": 1061,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17443,7 +15915,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1162,
+    "id": 1062,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17458,7 +15930,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1163,
+    "id": 1063,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17473,7 +15945,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1164,
+    "id": 1064,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17488,7 +15960,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1165,
+    "id": 1065,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17503,7 +15975,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1166,
+    "id": 1066,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17518,7 +15990,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1167,
+    "id": 1067,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17533,7 +16005,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1168,
+    "id": 1068,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17548,7 +16020,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1169,
+    "id": 1069,
     "subject": "Generative AI",
     "sectionId": 2,
     "sectionName": "Prompt Engineering",
@@ -17563,7 +16035,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1170,
+    "id": 1070,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17578,7 +16050,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1171,
+    "id": 1071,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17593,7 +16065,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1172,
+    "id": 1072,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17608,7 +16080,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1173,
+    "id": 1073,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17623,7 +16095,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1174,
+    "id": 1074,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17638,7 +16110,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1175,
+    "id": 1075,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17653,7 +16125,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1176,
+    "id": 1076,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17668,7 +16140,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1177,
+    "id": 1077,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17683,7 +16155,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1178,
+    "id": 1078,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17698,7 +16170,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1179,
+    "id": 1079,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17713,7 +16185,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1180,
+    "id": 1080,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17728,7 +16200,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1181,
+    "id": 1081,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17743,7 +16215,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1182,
+    "id": 1082,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17758,7 +16230,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1183,
+    "id": 1083,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17773,7 +16245,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1184,
+    "id": 1084,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17788,7 +16260,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1185,
+    "id": 1085,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17803,7 +16275,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1186,
+    "id": 1086,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17818,7 +16290,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1187,
+    "id": 1087,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17833,7 +16305,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1188,
+    "id": 1088,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17848,7 +16320,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1189,
+    "id": 1089,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17863,7 +16335,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1190,
+    "id": 1090,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17878,7 +16350,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1191,
+    "id": 1091,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17893,7 +16365,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1192,
+    "id": 1092,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17908,7 +16380,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1193,
+    "id": 1093,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17923,7 +16395,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1194,
+    "id": 1094,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17938,7 +16410,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1195,
+    "id": 1095,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17953,7 +16425,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1196,
+    "id": 1096,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17968,7 +16440,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1197,
+    "id": 1097,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17983,7 +16455,7 @@ const mcqsData = [
     "explanation": ""
   },
   {
-    "id": 1198,
+    "id": 1098,
     "subject": "Generative AI",
     "sectionId": 1,
     "sectionName": "General Knowledge",
@@ -17999,6 +16471,6 @@ const mcqsData = [
   }
 ];
 
-if (typeof module !== 'undefined' && module.exports) {
+if (typeof module !== "undefined" && module.exports) {
   module.exports = mcqsData;
 }

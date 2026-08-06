@@ -5,7 +5,7 @@ class UniversalQuizApp {
     this.mcqs = [];
     this.filteredMcqs = [];
     this.currentIndex = 0;
-    this.selectedSubject = localStorage.getItem('quiz_selected_subject') || 'C++';
+    this.selectedSubject = localStorage.getItem('quiz_selected_subject') || 'Generative AI';
     
     // User state
     this.userAnswers = {}; // { questionId: selectedOptionIndex }

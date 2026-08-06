@@ -93,7 +93,7 @@ class QuizDataManager {
     // Fallback: If empty (fresh mobile device), load default bundled subjects
     if (subjectsSet.size === 0 && typeof mcqsData !== 'undefined' && Array.isArray(mcqsData)) {
       mcqsData.forEach(q => {
-        subjectsSet.add(q.subject || 'C++');
+        subjectsSet.add(q.subject || 'Generative AI');
       });
     }
 
@@ -124,7 +124,7 @@ class QuizDataManager {
           // Normalize Supabase format to app question format
           const supabaseQuestions = data.map((q, idx) => ({
             id: q.id || (1000 + idx),
-            subject: q.subject || 'General',
+            subject: q.subject || 'Generative AI',
             sectionId: q.section_id || 1,
             sectionName: q.section || 'General',
             question: q.question,
@@ -145,7 +145,7 @@ class QuizDataManager {
     if (questions.length === 0 && typeof mcqsData !== 'undefined' && Array.isArray(mcqsData)) {
       questions = mcqsData.map(q => ({
         ...q,
-        subject: q.subject || 'C++'
+        subject: q.subject || 'Generative AI'
       }));
     }
 
