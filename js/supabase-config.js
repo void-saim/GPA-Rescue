@@ -115,7 +115,7 @@ class QuizDataManager {
     // 2. Check Supabase if available
     if (this.isSupabaseConnected()) {
       try {
-        let query = this.supabase.from('questions').select('*');
+        let query = this.supabase.from('questions').select('*').range(0, 5000);
         if (subject && subject !== 'All') {
           query = query.eq('subject', subject);
         }
