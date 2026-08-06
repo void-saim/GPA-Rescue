@@ -23968,5 +23968,2409 @@ const mcqsData = [
     ],
     "answer": 2,
     "explanation": ""
+  },
+  {
+    "id": 1599,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The word \"Stat\" comes from which language?",
+    "code": "",
+    "options": [
+      "Latin",
+      "Greek",
+      "French",
+      "Urdu"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Latin."
+  },
+  {
+    "id": 1600,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In Latin, \"Status\" means:",
+    "code": "",
+    "options": [
+      "Numbers",
+      "Political State",
+      "Calculation",
+      "Table"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Political State."
+  },
+  {
+    "id": 1601,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Gathering raw data is called:",
+    "code": "",
+    "options": [
+      "Collection",
+      "Summarizing",
+      "Presenting",
+      "Interpretation"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Collection."
+  },
+  {
+    "id": 1602,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Making data short and brief is called:",
+    "code": "",
+    "options": [
+      "Collection",
+      "Summarizing",
+      "Presenting",
+      "Interpretation"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Summarizing."
+  },
+  {
+    "id": 1603,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Using charts and tables to show data is:",
+    "code": "",
+    "options": [
+      "Collection",
+      "Summarizing",
+      "Presenting",
+      "Interpretation"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Presenting."
+  },
+  {
+    "id": 1604,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Explaining what the data means is:",
+    "code": "",
+    "options": [
+      "Collection",
+      "Summarizing",
+      "Presenting",
+      "Interpretation"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: Interpretation."
+  },
+  {
+    "id": 1605,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "How many main branches of Statistics are there?",
+    "code": "",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 2."
+  },
+  {
+    "id": 1606,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which branch \"describes\" the data?",
+    "code": "",
+    "options": [
+      "Descriptive Statistics",
+      "Inferential Statistics",
+      "Hard Statistics",
+      "Easy Statistics"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Descriptive Statistics."
+  },
+  {
+    "id": 1607,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which branch makes \"predictions\"?",
+    "code": "",
+    "options": [
+      "Descriptive Statistics",
+      "Inferential Statistics",
+      "Simple Statistics",
+      "Numerical Statistics"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Inferential Statistics."
+  },
+  {
+    "id": 1608,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The whole group under study is called:",
+    "code": "",
+    "options": [
+      "Sample",
+      "Population",
+      "Variable",
+      "Observation"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Population."
+  },
+  {
+    "id": 1609,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "A small part of the population is a:",
+    "code": "",
+    "options": [
+      "Sample",
+      "Totality",
+      "Variable",
+      "Constant"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Sample."
+  },
+  {
+    "id": 1610,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "A single data point or record is an:",
+    "code": "",
+    "options": [
+      "Variable",
+      "Observation",
+      "Sample",
+      "Population"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Observation."
+  },
+  {
+    "id": 1611,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Something that can have different values is a:",
+    "code": "",
+    "options": [
+      "Constant",
+      "Variable",
+      "Fixed point",
+      "Table"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Variable."
+  },
+  {
+    "id": 1612,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Another name for Numerical variables is:",
+    "code": "",
+    "options": [
+      "Qualitative",
+      "Quantitative",
+      "Nominal",
+      "Ordinal"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Quantitative."
+  },
+  {
+    "id": 1613,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Another name for Categorical variables is:",
+    "code": "",
+    "options": [
+      "Quantitative",
+      "Qualitative",
+      "Discrete",
+      "Continuous"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Qualitative."
+  },
+  {
+    "id": 1614,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Counting process results in which variable?",
+    "code": "",
+    "options": [
+      "Discrete",
+      "Continuous",
+      "Nominal",
+      "Ordinal"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Discrete."
+  },
+  {
+    "id": 1615,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Measuring process results in which variable?",
+    "code": "",
+    "options": [
+      "Discrete",
+      "Continuous",
+      "Qualitative",
+      "Categorical"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Continuous."
+  },
+  {
+    "id": 1616,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Height and Weight are examples of:",
+    "code": "",
+    "options": [
+      "Discrete",
+      "Continuous",
+      "Nominal",
+      "Ordinal"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Continuous."
+  },
+  {
+    "id": 1617,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Number of students in a class is:",
+    "code": "",
+    "options": [
+      "Discrete",
+      "Continuous",
+      "Qualitative",
+      "Nominal"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Discrete."
+  },
+  {
+    "id": 1618,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Gender (Male/Female) is an example of:",
+    "code": "",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Quantitative",
+      "Discrete"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Nominal."
+  },
+  {
+    "id": 1619,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "If you study every person in Pakistan, Pakistan is the:",
+    "code": "",
+    "options": [
+      "Sample",
+      "Population",
+      "Observation",
+      "Variable"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Population."
+  },
+  {
+    "id": 1620,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Tables and graphs are tools of which branch?",
+    "code": "",
+    "options": [
+      "Descriptive Statistics",
+      "Inferential Statistics",
+      "Prediction",
+      "Summarizing"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Descriptive Statistics."
+  },
+  {
+    "id": 1621,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Using a sample to talk about a population is:",
+    "code": "",
+    "options": [
+      "Descriptive",
+      "Inferential",
+      "Collection",
+      "Presentation"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Inferential."
+  },
+  {
+    "id": 1622,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "A \"Subset\" is another name for:",
+    "code": "",
+    "options": [
+      "Population",
+      "Sample",
+      "Variable",
+      "Constant"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Sample."
+  },
+  {
+    "id": 1623,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Numerical data that can be in decimals is:",
+    "code": "",
+    "options": [
+      "Discrete",
+      "Continuous",
+      "Nominal",
+      "Qualitative"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Continuous."
+  },
+  {
+    "id": 1624,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Education Level (Primary, Inter, Bachelor) has a rank, so it is:",
+    "code": "",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Discrete",
+      "Continuous"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Ordinal."
+  },
+  {
+    "id": 1625,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Variables that describe \"Quality\" are:",
+    "code": "",
+    "options": [
+      "Quantitative",
+      "Qualitative",
+      "Numerical",
+      "Continuous"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Qualitative."
+  },
+  {
+    "id": 1626,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Discrete variables are usually in:",
+    "code": "",
+    "options": [
+      "Decimals",
+      "Whole numbers",
+      "Ranks",
+      "Names"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Whole numbers."
+  },
+  {
+    "id": 1627,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Blood group (A, B, O) has no rank, so it is:",
+    "code": "",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Discrete",
+      "Continuous"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Nominal."
+  },
+  {
+    "id": 1628,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Rating someone as \"Good\" or \"Bad\" is:",
+    "code": "",
+    "options": [
+      "Nominal",
+      "Ordinal",
+      "Quantitative",
+      "Discrete"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Ordinal."
+  },
+  {
+    "id": 1629,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "What are \"raw facts and figures\" called in statistics?",
+    "code": "",
+    "options": [
+      "Graphs",
+      "Data",
+      "Tables",
+      "Results"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Data."
+  },
+  {
+    "id": 1630,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Why do we collect data?",
+    "code": "",
+    "options": [
+      "For fun",
+      "For analysis or reference",
+      "To waste time",
+      "To make drawings"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: For analysis or reference."
+  },
+  {
+    "id": 1631,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Employees in a firm often compare their:",
+    "code": "",
+    "options": [
+      "Eye color",
+      "Salaries and working conditions",
+      "Names",
+      "Height"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Salaries and working conditions."
+  },
+  {
+    "id": 1632,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Data collected over a \"period of time\" is called:",
+    "code": "",
+    "options": [
+      "Spatial Data",
+      "Time Series Data",
+      "Spacio-temporal Data",
+      "Nominal Data"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Time Series Data."
+  },
+  {
+    "id": 1633,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Data connected with a \"place\" (location) is called:",
+    "code": "",
+    "options": [
+      "Time Series",
+      "Spatial Data",
+      "Numerical Data",
+      "Discrete Data"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Spatial Data."
+  },
+  {
+    "id": 1634,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "If data shows \"both\" Time and Place, it is called:",
+    "code": "",
+    "options": [
+      "Simple Data",
+      "Spatial Data",
+      "Spacio-temporal Data",
+      "Time Data"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Spacio-temporal Data."
+  },
+  {
+    "id": 1635,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Population of different states in 1GG1 is an example of:",
+    "code": "",
+    "options": [
+      "Time Series",
+      "Spatial Data",
+      "Continuous Data",
+      "Discrete Data"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Spatial Data."
+  },
+  {
+    "id": 1636,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Family expenditure over 4 years (2001-2004) is:",
+    "code": "",
+    "options": [
+      "Time Series Data",
+      "Spatial Data",
+      "Nominal Data",
+      "Ordinal Data"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Time Series Data."
+  },
+  {
+    "id": 1637,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Spatial\" basically means related to:",
+    "code": "",
+    "options": [
+      "Time",
+      "Place/Location",
+      "Color",
+      "Money"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Place/Location."
+  },
+  {
+    "id": 1638,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Temporal\" basically means related to:",
+    "code": "",
+    "options": [
+      "Time",
+      "Place",
+      "Ranking",
+      "Names"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Time."
+  },
+  {
+    "id": 1639,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Data collected by \"Observing\" or \"Questioning\" for the first time is:",
+    "code": "",
+    "options": [
+      "Primary Data",
+      "Secondary Data",
+      "Old Data",
+      "False Data"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Primary Data."
+  },
+  {
+    "id": 1640,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Data taken from \"Internet, Books, or Government records\" is:",
+    "code": "",
+    "options": [
+      "Primary Data",
+      "Secondary Data",
+      "Raw Data",
+      "First-hand Data"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Secondary Data."
+  },
+  {
+    "id": 1641,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which of these is a way to collect \"Primary Data\"?",
+    "code": "",
+    "options": [
+      "Reading a book",
+      "Personal Interview/Questioning",
+      "Checking old accounts",
+      "Using Google Search"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Personal Interview/Questioning."
+  },
+  {
+    "id": 1642,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Internet\" can be a source of:",
+    "code": "",
+    "options": [
+      "Only Primary data",
+      "Only Secondary data",
+      "Both Primary and Secondary",
+      "Neither"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Both Primary and Secondary."
+  },
+  {
+    "id": 1643,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Collecting data through \"Machines\" comes under:",
+    "code": "",
+    "options": [
+      "Primary Data (Observing)",
+      "Secondary Data",
+      "Tabulation",
+      "Classification"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Primary Data (Observing)."
+  },
+  {
+    "id": 1644,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Internal sources like \"Sales Records\" of a company are:",
+    "code": "",
+    "options": [
+      "Primary Data",
+      "Secondary Data",
+      "Spacio-temporal Data",
+      "Place Data"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Secondary Data."
+  },
+  {
+    "id": 1645,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Sending \"Mail\" or using \"Telephone\" for questions is for:",
+    "code": "",
+    "options": [
+      "Primary Data",
+      "Secondary Data",
+      "Spatial Data",
+      "Tabulation"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Primary Data."
+  },
+  {
+    "id": 1646,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Government publications are a source of:",
+    "code": "",
+    "options": [
+      "Primary Data",
+      "Secondary Data",
+      "Raw Data",
+      "Observation"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Secondary Data."
+  },
+  {
+    "id": 1647,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Summarizing data in the form of a \"Table\" is called:",
+    "code": "",
+    "options": [
+      "Collection",
+      "Tabulation",
+      "Classification",
+      "Observation"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Tabulation."
+  },
+  {
+    "id": 1648,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "What is the main goal of Tabulation?",
+    "code": "",
+    "options": [
+      "To hide information",
+      "To make data easily understood",
+      "To make it colorful",
+      "To increase the data size"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: To make data easily understood."
+  },
+  {
+    "id": 1649,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The \"Main Heading\" of a table is called:",
+    "code": "",
+    "options": [
+      "Table Number",
+      "Title of the table",
+      "Footnote",
+      "Stub"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Title of the table."
+  },
+  {
+    "id": 1650,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Column Headings\" in a table are called:",
+    "code": "",
+    "options": [
+      "Stubs",
+      "Captions",
+      "Body",
+      "Source"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Captions."
+  },
+  {
+    "id": 1651,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Row Headings\" in a table are called:",
+    "code": "",
+    "options": [
+      "Captions",
+      "Stubs",
+      "Footnotes",
+      "Titles"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Stubs."
+  },
+  {
+    "id": 1652,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The main part of the table containing the actual data is the:",
+    "code": "",
+    "options": [
+      "Body of the table",
+      "Source",
+      "Caption",
+      "Footnote"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Body of the table."
+  },
+  {
+    "id": 1653,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Extra information given at the \"bottom\" of a table is called:",
+    "code": "",
+    "options": [
+      "Title",
+      "Stub",
+      "Footnotes",
+      "Caption"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Footnotes."
+  },
+  {
+    "id": 1654,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "An ideal table should have a:",
+    "code": "",
+    "options": [
+      "Table Number",
+      "Secret code",
+      "Picture of the author",
+      "Price tag"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Table Number."
+  },
+  {
+    "id": 1655,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Sources of data\" in a table tell us:",
+    "code": "",
+    "options": [
+      "The total sum",
+      "Where the data was taken from",
+      "The date of today",
+      "The name of the reader"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Where the data was taken from."
+  },
+  {
+    "id": 1656,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Is \"Sales per month\" Time Series data?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No",
+      "Only in winter",
+      "Only in summer"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Yes."
+  },
+  {
+    "id": 1657,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Looking at your own school result card is:",
+    "code": "",
+    "options": [
+      "Primary Data",
+      "Secondary Data (for you)",
+      "Spatial Data",
+      "Time Series"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Secondary Data (for you)."
+  },
+  {
+    "id": 1658,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Population of Lahore\" is which type of data?",
+    "code": "",
+    "options": [
+      "Time Series",
+      "Spatial Data (Place)",
+      "Discrete",
+      "Continuous"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Spatial Data (Place)."
+  },
+  {
+    "id": 1659,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Primary data can be collected by:",
+    "code": "",
+    "options": [
+      "Human or Machine",
+      "Only animals",
+      "Only books",
+      "Only Google"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Human or Machine."
+  },
+  {
+    "id": 1660,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "What does \"Frequency\" mean?",
+    "code": "",
+    "options": [
+      "How big something is",
+      "How often something occurs",
+      "The color of data",
+      "The price of data"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: How often something occurs."
+  },
+  {
+    "id": 1661,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In a data set, frequency is the number of times a value \t.",
+    "code": "",
+    "options": [
+      "Disappears",
+      "Occurs/Repeats",
+      "Changes",
+      "Is deleted"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Occurs/Repeats."
+  },
+  {
+    "id": 1662,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "If Sam plays football 3 times in a week, the \"frequency\" for the week is:",
+    "code": "",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 3."
+  },
+  {
+    "id": 1663,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "What is used in a table to count frequencies (like marks)?",
+    "code": "",
+    "options": [
+      "Circles",
+      "Tally Marks",
+      "Stars",
+      "Pictures"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Tally Marks."
+  },
+  {
+    "id": 1664,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In a tally system, how many vertical lines are drawn for a frequency of 4?",
+    "code": "",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 4."
+  },
+  {
+    "id": 1665,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Frequency (f)\" in a table represents the \ttotal of tallies.",
+    "code": "",
+    "options": [
+      "Numerical",
+      "Alphabetical",
+      "Wrong",
+      "Hidden"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Numerical."
+  },
+  {
+    "id": 1666,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Data that is collected in its original form is called \tdata.",
+    "code": "",
+    "options": [
+      "Grouped",
+      "Raw (Ungrouped)",
+      "Finished",
+      "Final"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Grouped."
+  },
+  {
+    "id": 1667,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Arranging data from smallest to largest is called \torder.",
+    "code": "",
+    "options": [
+      "Ascending",
+      "Descending",
+      "Random",
+      "Backward"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Ascending."
+  },
+  {
+    "id": 1668,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "If raw data is 80, 70, 50, its ascending order is:",
+    "code": "",
+    "options": [
+      "80, 70, 50",
+      "50, 70, 80",
+      "70, 80, 50",
+      "50, 80, 70"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 50, 70, 80."
+  },
+  {
+    "id": 1669,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "A Discrete Frequency Distribution is used for \tvalues.",
+    "code": "",
+    "options": [
+      "Decimal",
+      "Specific/Distinct (like number of children)",
+      "Grouped",
+      "Invisible"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Specific/Distinct (like number of children)."
+  },
+  {
+    "id": 1670,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Discrete\" means the data points are \t.",
+    "code": "",
+    "options": [
+      "Connected",
+      "Separate/Individual",
+      "Meaningless",
+      "Grouped into ranges"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Separate/Individual."
+  },
+  {
+    "id": 1671,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Continuous frequency distribution refers to \tof values.",
+    "code": "",
+    "options": [
+      "Single points",
+      "Groups/Ranges",
+      "Names",
+      "Alphabetical lists"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Groups/Ranges."
+  },
+  {
+    "id": 1672,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The lowest and highest values included in a class are called:",
+    "code": "",
+    "options": [
+      "Class Ranges",
+      "Class Limits",
+      "Class Mid-points",
+      "Class Frequencies"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Class Limits."
+  },
+  {
+    "id": 1673,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In the class \"30-40\", the lowest value (30) is the:",
+    "code": "",
+    "options": [
+      "Upper class limit",
+      "Lower class limit (L)",
+      "Range",
+      "Frequency"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Lower class limit (L)."
+  },
+  {
+    "id": 1674,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In the class \"30-40\", the highest value (40) is the:",
+    "code": "",
+    "options": [
+      "Lower class limit",
+      "Upper class limit (U)",
+      "Mid-value",
+      "Total"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Upper class limit (U)."
+  },
+  {
+    "id": 1675,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which letter denotes the Lower Class Limit in statistics?",
+    "code": "",
+    "options": [
+      "L",
+      "U",
+      "C",
+      "R"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: L."
+  },
+  {
+    "id": 1676,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which letter denotes the Upper Class Limit in statistics?",
+    "code": "",
+    "options": [
+      "L",
+      "U",
+      "f",
+      "S"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: U."
+  },
+  {
+    "id": 1677,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The size of each grouping of data is called:",
+    "code": "",
+    "options": [
+      "Class Limit",
+      "Class Interval",
+      "Range",
+      "Footnote"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Class Interval."
+  },
+  {
+    "id": 1678,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The difference between Upper and Lower limits is called:",
+    "code": "",
+    "options": [
+      "Range",
+      "Width or Size of class (C)",
+      "Mid-point",
+      "Frequency"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Width or Size of class (C)."
+  },
+  {
+    "id": 1679,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Width or size of a class interval is denoted by:",
+    "code": "",
+    "options": [
+      "L",
+      "U",
+      "C",
+      "f"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: C."
+  },
+  {
+    "id": 1680,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "If a class is 10-15, its width (C) is:",
+    "code": "",
+    "options": [
+      "10",
+      "15",
+      "5",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 15."
+  },
+  {
+    "id": 1681,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The difference between the largest and smallest value is:",
+    "code": "",
+    "options": [
+      "Width",
+      "Range (R)",
+      "Mid-value",
+      "Frequency"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Range (R)."
+  },
+  {
+    "id": 1682,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Range is denoted by the letter:",
+    "code": "",
+    "options": [
+      "L",
+      "S",
+      "R",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: R."
+  },
+  {
+    "id": 1683,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The formula for Range is:",
+    "code": "",
+    "options": [
+      "$L + S$",
+      "Largest value - Smallest value ($L - S$)",
+      "$L \\div S$",
+      "$L \\times S$"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Largest value - Smallest value ($L - S$)."
+  },
+  {
+    "id": 1684,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In the data \"12, 25, 62\", what is the Range?",
+    "code": "",
+    "options": [
+      "12",
+      "62",
+      "50 ($62 - 12$)",
+      "74"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: 12."
+  },
+  {
+    "id": 1685,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The central point of a class interval is called:",
+    "code": "",
+    "options": [
+      "Range",
+      "Mid-value or Mid-point",
+      "Width",
+      "Frequency"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Mid-value or Mid-point."
+  },
+  {
+    "id": 1686,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The formula for Mid-value is:",
+    "code": "",
+    "options": [
+      "$L - U$",
+      "$(L + U) \\div 2$",
+      "$L \\times U$",
+      "$U - L$"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: $(L + U) \\div 2$."
+  },
+  {
+    "id": 1687,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "For a class \"20-30\", the mid-value is:",
+    "code": "",
+    "options": [
+      "20",
+      "30",
+      "25 ($50 \\div 2$)",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 25 ($50 \\div 2$)."
+  },
+  {
+    "id": 1688,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G0. For an \"Ideal\" frequency distribution, the number of classes should be between:",
+    "code": "",
+    "options": [
+      "1 to 5",
+      "5 to 15",
+      "50 to 100",
+      "0 to 2"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 5 to 15."
+  },
+  {
+    "id": 1689,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G1. A diagram that shows a relationship between two sets of numbers is a:",
+    "code": "",
+    "options": [
+      "Table",
+      "Graph",
+      "Note",
+      "List"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Graph."
+  },
+  {
+    "id": 1690,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G2. The center point of a graph where (0,0) is located is the:",
+    "code": "",
+    "options": [
+      "Corner",
+      "Origin",
+      "End",
+      "Quadrant"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Origin."
+  },
+  {
+    "id": 1691,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G3. How many Quadrants are there in a standard graph?",
+    "code": "",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 4."
+  },
+  {
+    "id": 1692,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G4. In the coordinates (6, 4), the first number (6) represents the:",
+    "code": "",
+    "options": [
+      "X-axis",
+      "Y-axis",
+      "Origin",
+      "Quadrant"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: X-axis."
+  },
+  {
+    "id": 1693,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G5. In the coordinates (6, 4), the second number (4) represents the:",
+    "code": "",
+    "options": [
+      "X-axis",
+      "Y-axis",
+      "Zero point",
+      "Title"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Y-axis."
+  },
+  {
+    "id": 1694,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G6. Quadrant I has which type of coordinates?",
+    "code": "",
+    "options": [
+      "Negative, Negative",
+      "Positive, Positive",
+      "Positive, Negative",
+      "Zero, Zero"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Positive, Positive."
+  },
+  {
+    "id": 1695,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G7. Which Quadrant contains negative values for both x and y?",
+    "code": "",
+    "options": [
+      "Quadrant I",
+      "Quadrant II",
+      "Quadrant III",
+      "Quadrant IV"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Quadrant I."
+  },
+  {
+    "id": 1696,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "G8. The horizontal line in a graph is the \taxis.",
+    "code": "",
+    "options": [
+      "X-axis",
+      "Y-axis",
+      "Z-axis",
+      "Center axis"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: X-axis."
+  },
+  {
+    "id": 1697,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "GG. The vertical line in a graph is the \taxis.",
+    "code": "",
+    "options": [
+      "X-axis",
+      "Y-axis",
+      "Straight axis",
+      "Side axis"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Y-axis."
+  },
+  {
+    "id": 1698,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which graph is best for data that changes \"continuously over time\"?",
+    "code": "",
+    "options": [
+      "Bar Graph",
+      "Line Graph",
+      "Pie Chart",
+      "Table"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Line Graph."
+  },
+  {
+    "id": 1699,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "A graph that uses \"Bars\" to compare different categories is a:",
+    "code": "",
+    "options": [
+      "Bar Graph",
+      "Line Graph",
+      "Pie Chart",
+      "Point Graph"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Bar Graph."
+  },
+  {
+    "id": 1700,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which chart is \"Circular\" and divided into slices?",
+    "code": "",
+    "options": [
+      "Bar Graph",
+      "Line Graph",
+      "Pie Chart",
+      "Square Chart"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Pie Chart."
+  },
+  {
+    "id": 1701,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Pie charts illustrate numerical \t.",
+    "code": "",
+    "options": [
+      "Proportion/Percentage",
+      "Speed",
+      "Distance",
+      "Time only"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Proportion/Percentage."
+  },
+  {
+    "id": 1702,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "To create a graph in Excel, you must first enter information in an \t.",
+    "code": "",
+    "options": [
+      "Excel Worksheet",
+      "Calculator",
+      "Painting App",
+      "Video Player"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Excel Worksheet."
+  },
+  {
+    "id": 1703,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Each \"Row\" and \"Column\" meeting point in Excel is a \t.",
+    "code": "",
+    "options": [
+      "Line",
+      "Cell",
+      "Page",
+      "Graph"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Cell."
+  },
+  {
+    "id": 1704,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Measures of Central Tendency\" help find the \tof data.",
+    "code": "",
+    "options": [
+      "End",
+      "Center/Average",
+      "Smallest value",
+      "Color"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Center/Average."
+  },
+  {
+    "id": 1705,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The three main measures are Mean, Median, and \t.",
+    "code": "",
+    "options": [
+      "Mode",
+      "Range",
+      "Width",
+      "Graph"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Mode."
+  },
+  {
+    "id": 1706,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The most frequent value in a data set is the \t.",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Total"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Mode."
+  },
+  {
+    "id": 1707,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The middle value of an ordered data set is the \t.",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Median."
+  },
+  {
+    "id": 1708,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The average value calculated by adding and dividing is the \t.",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Tally"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Mean."
+  },
+  {
+    "id": 1709,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Arithmetic Mean is simply called the \t.",
+    "code": "",
+    "options": [
+      "Mode",
+      "Mean (or Average)",
+      "Median",
+      "Range"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Mean (or Average)."
+  },
+  {
+    "id": 1710,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The formula for Mean is the sum of observations \tby their number.",
+    "code": "",
+    "options": [
+      "Multiplied",
+      "Divided",
+      "Subtracted",
+      "Added"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Divided."
+  },
+  {
+    "id": 1711,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In the formula $\\bar{x} = \\frac{\\sum x}{n}$, what does 'n' stand for?",
+    "code": "",
+    "options": [
+      "Name",
+      "Number of observations",
+      "Nominal data",
+      "New data"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Number of observations."
+  },
+  {
+    "id": 1712,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "What does the symbol $\\sum$ (Sigma) mean?",
+    "code": "",
+    "options": [
+      "Sum (Total)",
+      "Minus",
+      "Divide",
+      "Equal"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Sum (Total)."
+  },
+  {
+    "id": 1713,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "If the total sum is 30 and there are 5 numbers, what is the Mean?",
+    "code": "",
+    "options": [
+      "150",
+      "25",
+      "6",
+      "30"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 6."
+  },
+  {
+    "id": 1714,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In the Short-Cut method, 'A' stands for \tMean.",
+    "code": "",
+    "options": [
+      "Actual",
+      "Assumed (or Arbitrary)",
+      "Accurate",
+      "Advanced"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Assumed (or Arbitrary)."
+  },
+  {
+    "id": 1715,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "What is 'd' in the Short-Cut method?",
+    "code": "",
+    "options": [
+      "Data",
+      "Deviation ($x - A$)",
+      "Division",
+      "Distance"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Deviation ($x - A$)."
+  },
+  {
+    "id": 1716,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In grouped data, 'f' stands for \t.",
+    "code": "",
+    "options": [
+      "Final",
+      "Frequency",
+      "Fact",
+      "Form"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Frequency."
+  },
+  {
+    "id": 1717,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In grouped data, 'x' usually represents the \tof the class.",
+    "code": "",
+    "options": [
+      "Start",
+      "Mid-point",
+      "End",
+      "Total"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Mid-point."
+  },
+  {
+    "id": 1718,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Arithmetic Mean is affected by \tvalues.",
+    "code": "",
+    "options": [
+      "Only small",
+      "Only large",
+      "Every (all)",
+      "No"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Every (all)."
+  },
+  {
+    "id": 1719,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "What is the Median?",
+    "code": "",
+    "options": [
+      "The largest value",
+      "The value that divides the group into two equal parts",
+      "The sum of all values",
+      "The first value in a list"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: The value that divides the group into two equal parts."
+  },
+  {
+    "id": 1720,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Median splits data into how many equal parts?",
+    "code": "",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 2."
+  },
+  {
+    "id": 1721,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "To find the Median, the first step is to \tthe data.",
+    "code": "",
+    "options": [
+      "Delete",
+      "Arrange (Increasing or Decreasing order)",
+      "Multiply",
+      "Color"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Arrange (Increasing or Decreasing order)."
+  },
+  {
+    "id": 1722,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In the Median formula, if the number of values is \"Odd\", Median is the \t.",
+    "code": "",
+    "options": [
+      "First value",
+      "Middle value",
+      "Last value",
+      "Sum of values"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Middle value."
+  },
+  {
+    "id": 1723,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In the Median formula, if the number of values is \"Even\", Median is the \t.",
+    "code": "",
+    "options": [
+      "Mean of the two middle values",
+      "Smallest value",
+      "Largest value",
+      "Zero"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Mean of the two middle values."
+  },
+  {
+    "id": 1724,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "What is the symbol often used for Median?",
+    "code": "",
+    "options": [
+      "Mo",
+      "Md",
+      "$\\bar{x}$",
+      "R"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Md."
+  },
+  {
+    "id": 1725,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The formula for Median position is $(n + 1) / 2$ \t.",
+    "code": "",
+    "options": [
+      "Result",
+      "th item",
+      "Total",
+      "Deviation"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: th item."
+  },
+  {
+    "id": 1726,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Median is a type of \taverage.",
+    "code": "",
+    "options": [
+      "Mathematical",
+      "Positional",
+      "Hard",
+      "Fake"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Positional."
+  },
+  {
+    "id": 1727,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "For data \"4, 5, 6, 7, G\", what is the Median?",
+    "code": "",
+    "options": [
+      "4",
+      "6",
+      "9",
+      "7"
+    ],
+    "answer": 3,
+    "explanation": "The correct answer is Option D: 7."
+  },
+  {
+    "id": 1728,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The value that occurs \"most frequently\" is called the \t.",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Mode."
+  },
+  {
+    "id": 1729,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Mode is the actual value which has the \tconcentration of items.",
+    "code": "",
+    "options": [
+      "Lowest",
+      "Highest",
+      "Zero",
+      "Average"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Highest."
+  },
+  {
+    "id": 1730,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "For ungrouped data, Mode is often found by mere \t.",
+    "code": "",
+    "options": [
+      "Calculation",
+      "Inspection (Looking at it)",
+      "Drawing",
+      "Guessing"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Inspection (Looking at it)."
+  },
+  {
+    "id": 1731,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "The symbol for Mode used in slides is \t.",
+    "code": "",
+    "options": [
+      "Md",
+      "$M_o$",
+      "$\\bar{x}$",
+      "f"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: $M_o$."
+  },
+  {
+    "id": 1732,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Can there be more than one Mode in a distribution?",
+    "code": "",
+    "options": [
+      "Yes (Bimodal or Multimodal)",
+      "No (always one)",
+      "Only if it's even",
+      "Only if it's odd"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Yes (Bimodal or Multimodal)."
+  },
+  {
+    "id": 1733,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "If all numbers appear only once, is there a Mode?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No (No mode)",
+      "Every number is a mode",
+      "Zero is the mode"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: No (No mode)."
+  },
+  {
+    "id": 1734,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Mode focuses on \t.",
+    "code": "",
+    "options": [
+      "Position",
+      "Popularity/Frequency",
+      "Sum",
+      "Division"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Popularity/Frequency."
+  },
+  {
+    "id": 1735,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "When a data set has two modes, it is called \t.",
+    "code": "",
+    "options": [
+      "Unimodal",
+      "Bimodal",
+      "Trimodal",
+      "Multimodal"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Bimodal."
+  },
+  {
+    "id": 1736,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which one uses the middle position?",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Median."
+  },
+  {
+    "id": 1737,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which one uses the most repeated value?",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Total"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Mode."
+  },
+  {
+    "id": 1738,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which one involves adding all numbers?",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Mean."
+  },
+  {
+    "id": 1739,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "To find Median, data must be \t.",
+    "code": "",
+    "options": [
+      "Large",
+      "Ordered (Sorted)",
+      "Small",
+      "Colorful"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Ordered (Sorted)."
+  },
+  {
+    "id": 1740,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In \"1, 2, 2, 3, 100\", the Mode is \t.",
+    "code": "",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "100"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: 2."
+  },
+  {
+    "id": 1741,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "In \"1, 2, 3, 4, 5\", the Median is\t.",
+    "code": "",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: 3."
+  },
+  {
+    "id": 1742,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Which measure is best for \"Favorite Sport\"?",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode (Most popular)",
+      "Range"
+    ],
+    "answer": 2,
+    "explanation": "The correct answer is Option C: Mode (Most popular)."
+  },
+  {
+    "id": 1743,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Average Marks\" usually refers to the\t.",
+    "code": "",
+    "options": [
+      "Mean",
+      "Median",
+      "Mode",
+      "Range"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Mean."
+  },
+  {
+    "id": 1744,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Central Tendency means finding the \tof the data.",
+    "code": "",
+    "options": [
+      "Corner",
+      "Center",
+      "End",
+      "Start"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Center."
+  },
+  {
+    "id": 1745,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Is (0,0) always the Origin?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No",
+      "Only on the X-axis",
+      "Only on the Y-axis"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Yes."
+  },
+  {
+    "id": 1746,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Line graphs are for continuous data?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No",
+      "Only for names",
+      "Only for colors"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Yes."
+  },
+  {
+    "id": 1747,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "Each row and column meeting point in Excel is a:",
+    "code": "",
+    "options": [
+      "Line",
+      "Cell",
+      "Page",
+      "Graph"
+    ],
+    "answer": 1,
+    "explanation": "The correct answer is Option B: Cell."
+  },
+  {
+    "id": 1748,
+    "subject": "Computational Stats",
+    "sectionId": 8,
+    "sectionName": "Statistical Fundamentals & Central Tendency",
+    "question": "\"Caption\" is a Column heading?",
+    "code": "",
+    "options": [
+      "Yes",
+      "No",
+      "It's a row",
+      "It's a footnote"
+    ],
+    "answer": 0,
+    "explanation": "The correct answer is Option A: Yes."
   }
 ];
+
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = mcqsData;
+}
