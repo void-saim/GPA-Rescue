@@ -16,7 +16,7 @@
   2. **Computational Stats** (**500 MCQs**)
   - **Total Question Bank**: **1,598 MCQs**
 - **Architecture**: Plain Vanilla HTML5, CSS3 (Glassmorphism Dark UI), Modern JavaScript (ES6 Modules/Classes), zero external framework dependencies for runtime speed.
-- **Data Persistence**: Offline-First Local Storage (`js/mcqs.js`) paired with optional Supabase Cloud Sync (`js/supabase-config.js`).
+- **Data Persistence**: 100% Offline-First Local JS Dataset (`js/mcqs.js`) with zero cloud dependencies.
 
 ### 1.2 `TXT to mcqs.js Converter` (Standalone Utility App)
 - **Folder Path**: `/home/saim/Desktop/txt_to_mcqs_converter/`
