@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>GPA Rescue Admin - Developed By Saim</title>
-  <meta name="description" content="Admin Dashboard to upload and manage quiz MCQs via TXT files for Supabase and LocalStorage.">
+  <meta name="description" content="Admin Dashboard to upload and manage offline quiz MCQs from DOCX, TXT, and Aiken files.">
   
   <!-- Modern Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,8 +34,8 @@
       </div>
 
       <div class="header-controls">
-        <div id="connection-status" class="status-badge offline">
-          🟡 Checking Supabase...
+        <div id="connection-status" class="status-badge online">
+          🟢 Offline Local Storage
         </div>
 
         <a href="index.html" class="btn-secondary" style="text-decoration: none; padding: 8px 16px; font-size: 0.88rem;">
@@ -46,30 +46,20 @@
 
     <!-- Main Admin Container -->
     <main style="padding: 24px 0;">
-      <!-- Grid Row 1: Security & Supabase Settings -->
+      <!-- Grid Row 1: Offline Mode & Passkey Security -->
       <section class="glass-panel admin-card" style="margin-bottom: 24px;">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 20px;">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-bottom: 12px;">
           <div>
-            <h2 class="admin-section-title">🔑 Supabase Connection Settings</h2>
-            <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 12px;">
-              Connect your live Supabase database to sync questions cloud-wide.
+            <h2 class="admin-section-title">💾 Offline Local Storage</h2>
+            <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 10px;">
+              This app runs 100% locally via Python with no cloud dependencies (no Supabase or Vercel).
             </p>
-            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
-              <div>
-                <label style="display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 4px;">Project URL</label>
-                <input type="text" id="supabase-url" placeholder="https://xyz.supabase.co" class="admin-input">
-              </div>
-              <div>
-                <label style="display: block; font-size: 0.8rem; font-weight: 600; margin-bottom: 4px;">Anon Public Key</label>
-                <input type="password" id="supabase-key" placeholder="eyJhbGciOi..." class="admin-input">
-              </div>
+            <div style="font-size: 0.85rem; color: var(--text-muted); background: rgba(255,255,255,0.03); border: 1px solid var(--card-border); border-radius: 10px; padding: 12px 14px;">
+              Uploaded MCQs are saved automatically in <code>data/custom_mcqs.json</code> (or browser LocalStorage when opened without Python).
             </div>
-            <button id="btn-save-config" class="btn-primary" style="margin-top: 12px; height: 38px; padding: 0 16px; font-size: 0.85rem;">
-              Save & Connect Supabase
-            </button>
           </div>
 
-          <div style="border-left: 1px solid var(--border-glass); padding-left: 24px;">
+          <div style="border-left: 1px solid var(--card-border); padding-left: 24px;">
             <h2 class="admin-section-title">🔒 Admin Passkey Protection</h2>
             <p style="color: var(--text-muted); font-size: 0.88rem; margin-bottom: 12px;">
               Change your security passkey (Default: <code>admin123</code>).
@@ -101,11 +91,11 @@
         <!-- Dropzone -->
         <div id="dropzone" class="dropzone">
           <div style="font-size: 2.5rem; margin-bottom: 8px;">📄</div>
-          <div style="font-weight: 600; font-size: 1.05rem;">Click to browse or Drag & Drop .txt file here</div>
+          <div style="font-weight: 600; font-size: 1.05rem;">Click to browse or Drag & Drop .docx, .txt, or .aiken file here</div>
           <div style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">
-            Supports single or multi-subject TXT files (e.g. <code>sample_questions.txt</code>)
+            Supports Word (.docx), Aiken (.aiken / .txt), and single/multi-subject TXT files (e.g. <code>sample_questions.txt</code>)
           </div>
-          <input type="file" id="file-input" accept=".txt" style="display: none;">
+          <input type="file" id="file-input" accept=".docx,.txt,.aiken" style="display: none;">
         </div>
 
         <!-- Raw Text Box Fallback -->
@@ -242,9 +232,9 @@ Explanation: Brief explanation of why this answer is correct.
     </div>
   </div>
 
-  <!-- JavaScript Datasets & Application Logic -->
-  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <!-- JavaScript Datasets & Application Logic (100% Offline) -->
   <script src="js/mcqs.js"></script>
+  <script src="js/parser.js"></script>
   <script src="js/supabase-config.js"></script>
   <script src="js/admin.js"></script>
 </body>

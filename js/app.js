@@ -17,6 +17,8 @@ class UniversalQuizApp {
     this.timerSeconds = 60 * 60;
     this.timerInterval = null;
     this.isExamSubmitted = false;
+    this.studentParsedMcqs = [];
+    this.studentUploadFilename = '';
 
     this.initLocalStorage();
   }
@@ -78,7 +80,7 @@ class UniversalQuizApp {
     }
 
     selector.innerHTML = subjects.map(s => `
-      <option value="${s}" ${this.selectedSubject === s ? 'selected' : ''}>${s}</option>
+      <option value="${this.escapeHtml(s)}" ${this.selectedSubject === s ? 'selected' : ''}>${this.escapeHtml(s)}</option>
     `).join('');
 
     selector.onchange = async (e) => {
@@ -364,7 +366,7 @@ class UniversalQuizApp {
     if (brandSub) {
       brandSub.textContent = `${this.mcqs.length} MCQs Assessment`;
     }
-    if (brandIcon) {
+    if (brandIcon && brandIcon.tagName !== 'IMG') {
       if (this.selectedSubject.includes('C++')) brandIcon.textContent = 'C++';
       else if (this.selectedSubject.includes('Python')) brandIcon.textContent = '🐍';
       else if (this.selectedSubject.includes('JavaScript')) brandIcon.textContent = 'JS';
@@ -430,7 +432,7 @@ class UniversalQuizApp {
     const selectedOpt = this.userAnswers[qId];
     const hasAnswered = selectedOpt !== undefined;
 
-    const letterLabels = ['A', 'B', 'C', 'D'];
+    const letterLabels = ['A', 'B', 'C', 'D', 'E', 'F'];
 
     let codeSnippetHtml = '';
     if (q.code) {
@@ -756,6 +758,9 @@ class UniversalQuizApp {
       this.filterQuestions('all');
     });
 
+    // Student Upload & Generate MCQs Modal
+    this.setupUploadModalListeners();
+
     // Secret Admin Shortcut: Ctrl + Shift + A
     document.addEventListener('keydown', (e) => {
       if ((e.ctrlKey || e.metaKey) && e.shiftKey && (e.key === 'A' || e.key === 'a')) {
@@ -763,6 +768,285 @@ class UniversalQuizApp {
         this.promptAdminAccess();
       }
     });
+  }
+
+  setupUploadModalListeners() {
+    const modal = document.getElementById('upload-modal');
+    if (!modal) return;
+
+    const openBtn = document.getElementById('btn-open-upload');
+    const closeBtn = document.getElementById('btn-close-upload');
+    const dropzone = document.getElementById('student-dropzone');
+    const fileInput = document.getElementById('student-file-input');
+    const parseBtn = document.getElementById('btn-student-parse');
+    const clearBtn = document.getElementById('btn-student-clear');
+    const generateBtn = document.getElementById('btn-student-generate');
+    const rawInput = document.getElementById('student-raw-input');
+    const formatSelect = document.getElementById('student-format-select');
+
+    const closeModal = () => {
+      modal.style.display = 'none';
+    };
+
+    openBtn?.addEventListener('click', () => {
+      modal.style.display = 'flex';
+    });
+
+    closeBtn?.addEventListener('click', closeModal);
+
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    if (dropzone && fileInput) {
+      dropzone.addEventListener('click', () => fileInput.click());
+
+      dropzone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        dropzone.classList.add('drag-active');
+      });
+
+      dropzone.addEventListener('dragleave', () => {
+        dropzone.classList.remove('drag-active');
+      });
+
+      dropzone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        dropzone.classList.remove('drag-active');
+        if (e.dataTransfer.files && e.dataTransfer.files[0]) {
+          this.handleStudentUploadFile(e.dataTransfer.files[0]);
+        }
+      });
+
+      fileInput.addEventListener('change', (e) => {
+        if (e.target.files && e.target.files[0]) {
+          this.handleStudentUploadFile(e.target.files[0]);
+        }
+      });
+    }
+
+    parseBtn?.addEventListener('click', () => {
+      const text = rawInput?.value || '';
+      if (!text.trim()) {
+        this.showUploadStatus('Please upload a .docx, .txt, or .aiken file, or paste MCQ text above.', 'error');
+        return;
+      }
+      this.parseStudentUploadText(text);
+    });
+
+    formatSelect?.addEventListener('change', () => {
+      const text = rawInput?.value || '';
+      if (text.trim()) {
+        this.parseStudentUploadText(text);
+      }
+    });
+
+    clearBtn?.addEventListener('click', () => {
+      this.studentParsedMcqs = [];
+      this.studentUploadFilename = '';
+      if (rawInput) rawInput.value = '';
+      if (fileInput) fileInput.value = '';
+      const subjInput = document.getElementById('student-subject-input');
+      if (subjInput) subjInput.value = '';
+      const badge = document.getElementById('student-file-badge');
+      if (badge) {
+        badge.style.display = 'none';
+        badge.textContent = '';
+      }
+      const status = document.getElementById('student-parse-status');
+      if (status) status.style.display = 'none';
+      const preview = document.getElementById('student-preview-area');
+      if (preview) preview.innerHTML = '';
+      if (generateBtn) generateBtn.disabled = true;
+    });
+
+    generateBtn?.addEventListener('click', async () => {
+      await this.generateQuizFromUploadedMcqs();
+    });
+  }
+
+  async handleStudentUploadFile(file) {
+    if (!window.MCQParser) {
+      this.showUploadStatus('Parser module failed to load. Please refresh the page.', 'error');
+      return;
+    }
+
+    const badge = document.getElementById('student-file-badge');
+    const rawInput = document.getElementById('student-raw-input');
+    const subjInput = document.getElementById('student-subject-input');
+    const formatSelect = document.getElementById('student-format-select');
+
+    try {
+      this.showUploadStatus(`Reading ${file.name}...`, 'info');
+      const text = await window.MCQParser.extractTextFromFile(file);
+      this.studentUploadFilename = file.name;
+
+      if (rawInput) rawInput.value = text;
+      if (subjInput && !subjInput.value.trim()) {
+        subjInput.value = window.MCQParser.cleanSubjectFromFilename(file.name);
+      }
+
+      if (badge) {
+        badge.style.display = 'inline-flex';
+        badge.textContent = `📄 Loaded: ${file.name}`;
+      }
+
+      if (formatSelect && window.MCQParser.getFileExtension(file.name) === '.aiken') {
+        formatSelect.value = 'aiken';
+      }
+
+      this.parseStudentUploadText(text);
+    } catch (err) {
+      this.studentParsedMcqs = [];
+      this.renderStudentUploadPreview([], []);
+      this.showUploadStatus(`❌ ${err.message}`, 'error');
+    }
+  }
+
+  parseStudentUploadText(rawText) {
+    if (!window.MCQParser) return;
+
+    const subjInput = document.getElementById('student-subject-input');
+    const formatSelect = document.getElementById('student-format-select');
+    const overrideSubject = subjInput?.value?.trim() || '';
+    const defaultSubject = this.studentUploadFilename
+      ? window.MCQParser.cleanSubjectFromFilename(this.studentUploadFilename)
+      : 'My Uploaded Quiz';
+    const format = formatSelect?.value || 'auto';
+
+    const { questions, warnings, detectedFormat } = window.MCQParser.parse(rawText, {
+      format,
+      overrideSubject,
+      defaultSubject,
+      defaultSection: 'Uploaded'
+    });
+
+    this.studentParsedMcqs = questions;
+    this.renderStudentUploadPreview(questions, warnings);
+
+    const fmtLabel = detectedFormat === 'aiken' ? 'Aiken' : 'Standard TXT';
+    if (questions.length === 0) {
+      this.showUploadStatus(
+        `No valid MCQs detected (${fmtLabel}). Check the format guide below and make sure each question has at least 2 options and an ANSWER/Correct line.`,
+        'error'
+      );
+    } else if (warnings.length > 0) {
+      this.showUploadStatus(
+        `Parsed ${questions.length} MCQ${questions.length === 1 ? '' : 's'} (${fmtLabel}) with ${warnings.length} notice${warnings.length === 1 ? '' : 's'}. Review below or click "Generate & Start Quiz".`,
+        'warning'
+      );
+    } else {
+      this.showUploadStatus(
+        `✅ Ready! Parsed ${questions.length} MCQ${questions.length === 1 ? '' : 's'} (${fmtLabel} format). Click "Generate & Start Quiz" to begin.`,
+        'success'
+      );
+    }
+  }
+
+  showUploadStatus(message, type = 'info') {
+    const el = document.getElementById('student-parse-status');
+    if (!el) return;
+    el.style.display = 'block';
+    el.className = `upload-parse-status ${type}`;
+    el.textContent = message;
+  }
+
+  renderStudentUploadPreview(questions, warnings = []) {
+    const container = document.getElementById('student-preview-area');
+    const generateBtn = document.getElementById('btn-student-generate');
+    if (generateBtn) generateBtn.disabled = questions.length === 0;
+    if (!container) return;
+
+    const letterLabels = ['A', 'B', 'C', 'D', 'E', 'F'];
+    const maxPreview = 10;
+    let html = '';
+
+    if (warnings.length > 0) {
+      html += `
+        <div class="upload-warnings-box">
+          <strong>Parser notices:</strong>
+          <ul>
+            ${warnings.slice(0, 5).map(w => `<li>${this.escapeHtml(w)}</li>`).join('')}
+            ${warnings.length > 5 ? `<li>...and ${warnings.length - 5} more notice(s).</li>` : ''}
+          </ul>
+        </div>
+      `;
+    }
+
+    if (questions.length > 0) {
+      html += questions.slice(0, maxPreview).map((q, idx) => `
+        <div class="parsed-item-card" style="padding: 12px 14px;">
+          <div class="parsed-item-header" style="margin-bottom: 6px;">
+            <span class="chip-mini">${this.escapeHtml(q.subject || 'Uploaded Quiz')}</span>
+            <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600;">Q${idx + 1}</span>
+          </div>
+          <div style="font-weight: 600; font-size: 0.9rem; margin-bottom: 6px;">${this.escapeHtml(q.question)}</div>
+          <div class="preview-options-grid">
+            ${(q.options || []).map((opt, optIdx) => `
+              <div class="preview-opt ${optIdx === q.answer ? 'correct' : ''}">
+                <strong>${letterLabels[optIdx] || optIdx + 1}:</strong> ${this.escapeHtml(opt)}${optIdx === q.answer ? ' ✓' : ''}
+              </div>
+            `).join('')}
+          </div>
+          ${q.explanation ? `<div style="font-size: 0.78rem; color: var(--text-muted); margin-top: 6px;"><strong>Explanation:</strong> ${this.escapeHtml(q.explanation)}</div>` : ''}
+        </div>
+      `).join('');
+
+      if (questions.length > maxPreview) {
+        html += `<div class="upload-more-note">Showing first ${maxPreview} of ${questions.length} parsed MCQs.</div>`;
+      }
+    }
+
+    container.innerHTML = html;
+  }
+
+  async generateQuizFromUploadedMcqs() {
+    if (!this.studentParsedMcqs || this.studentParsedMcqs.length === 0) return;
+
+    const subjInput = document.getElementById('student-subject-input');
+    const overrideSubj = subjInput?.value?.trim();
+    const targetSubject = overrideSubj || this.studentParsedMcqs[0].subject || 'My Uploaded Quiz';
+
+    const normalized = this.studentParsedMcqs.map(q => ({
+      ...q,
+      subject: targetSubject
+    }));
+
+    const res = await window.quizDataManager.saveQuestions(normalized);
+    if (!res.success && !res.localSuccess) {
+      this.showUploadStatus(`❌ Could not save MCQs: ${res.error || 'LocalStorage quota exceeded'}`, 'error');
+      return;
+    }
+
+    // Switch directly to the newly uploaded quiz subject and reset quiz view
+    this.selectedSubject = targetSubject;
+    localStorage.setItem('quiz_selected_subject', targetSubject);
+    this.userAnswers = {};
+    this.bookmarks.clear();
+    this.isExamSubmitted = false;
+    this.stopTimer();
+    this.saveState();
+
+    // Ensure results screen is hidden and quiz view is shown
+    const quizView = document.getElementById('quiz-view');
+    const resultsView = document.getElementById('results-view');
+    if (quizView) quizView.style.display = 'block';
+    if (resultsView) resultsView.style.display = 'none';
+
+    // Close modal
+    const modal = document.getElementById('upload-modal');
+    if (modal) modal.style.display = 'none';
+
+    await this.populateSubjectDropdown();
+    const countSelector = document.getElementById('question-count-selector');
+    if (countSelector) {
+      countSelector.dataset.activeSubject = '';
+      countSelector.dataset.activeCount = '';
+    }
+    await this.loadQuestionsForSubject(this.selectedSubject);
+    this.renderHeader();
+    this.renderSectionChips();
+    this.filterQuestions('all');
   }
 
   promptAdminAccess() {

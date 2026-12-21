@@ -29,30 +29,20 @@ class AdminPortal {
   }
 
   loadSavedConfig() {
-    const urlInput = document.getElementById('supabase-url');
-    const keyInput = document.getElementById('supabase-key');
-    const defaultUrl = 'https://qpxfaqkvdwxzuyazsnnl.supabase.co';
-    const defaultKey = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InFweGZhcWt2ZHd4enV5YXpzbm5sIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODU5MDAwNzYsImV4cCI6MjEwMTQ3NjA3Nn0.ie2GzwkjDIx4tG7cTY2pS1sd_vjZy6SBFjqRNxJHQ9A';
-
-    const savedUrl = localStorage.getItem('quiz_supabase_url');
-    const savedKey = localStorage.getItem('quiz_supabase_key');
-
-    if (urlInput) urlInput.value = (savedUrl && savedUrl.startsWith('http')) ? savedUrl : defaultUrl;
-    if (keyInput) keyInput.value = (savedKey && savedKey.startsWith('eyJ')) ? savedKey : defaultKey;
-
     this.updateStatusBadge();
   }
 
-  updateStatusBadge() {
+  async updateStatusBadge() {
     const badge = document.getElementById('connection-status');
     if (!badge) return;
 
-    if (window.quizDataManager && window.quizDataManager.isSupabaseConnected()) {
+    const hasApi = window.quizDataManager && await window.quizDataManager.checkLocalApi();
+    if (hasApi) {
       badge.className = 'status-badge online';
-      badge.innerHTML = '🟢 Supabase Connected';
+      badge.innerHTML = '🟢 Offline Python Storage (data/custom_mcqs.json)';
     } else {
       badge.className = 'status-badge offline';
-      badge.innerHTML = '🟡 LocalStorage Mode (Offline)';
+      badge.innerHTML = '🟡 Offline Browser LocalStorage';
     }
   }
 
@@ -205,125 +195,35 @@ class AdminPortal {
     });
   }
 
-  handleFile(file) {
-    if (!file.name.endsWith('.txt')) {
-      alert('Please select a valid .txt file.');
-      return;
-    }
-
-    const reader = new FileReader();
-    reader.onload = (e) => {
-      const content = e.target.result;
+  async handleFile(file) {
+    try {
+      const content = await window.MCQParser.extractTextFromFile(file);
       document.getElementById('txt-raw-input').value = content;
-      this.parseTxtContent(content);
-    };
-    reader.readAsText(file);
+      this.parseTxtContent(content, file.name);
+    } catch (err) {
+      alert(err.message || 'Please select a valid .docx, .txt, or .aiken file.');
+    }
   }
 
   /**
-   * Universal TXT Parsing Engine
-   * Supports flexible formats:
-   * 1) Plain questions or Q: Question text
-   * 2) A. / A) / (A) / A - Option text
-   * 3) ANSWER: A / Correct: A / Ans: A
-   * 4) [Subject]: ... & [Section]: ...
+   * Delegates parsing to the shared Universal MCQParser (js/parser.js)
+   * supporting .docx, .txt, and Moodle Aiken format.
    */
-  parseTxtContent(rawText) {
-    const lines = rawText.split('\n');
-    const overrideSubject = document.getElementById('override-subject-input')?.value?.trim();
-    let currentSubject = overrideSubject || 'Generative AI';
-    let currentSection = 'General';
-    
-    const parsed = [];
-    let currentQ = null;
+  parseTxtContent(rawText, filename = '') {
+    const overrideSubject = document.getElementById('override-subject-input')?.value?.trim() || '';
+    const defaultSubject = filename
+      ? window.MCQParser.cleanSubjectFromFilename(filename)
+      : 'Generative AI';
+    const format = window.MCQParser.getFileExtension(filename) === '.aiken' ? 'aiken' : 'auto';
 
-    for (let i = 0; i < lines.length; i++) {
-      let line = lines[i].trim();
+    const { questions } = window.MCQParser.parse(rawText, {
+      format,
+      overrideSubject,
+      defaultSubject,
+      defaultSection: 'General'
+    });
 
-      if (!line || line.startsWith('#')) continue; // Skip empty lines and comments
-
-      // Subject header: [Subject]: ... or Subject: ... (only if not manually overridden)
-      if (line.match(/^\[?subject\]?\s*:/i)) {
-        if (!overrideSubject) {
-          currentSubject = line.substring(line.indexOf(':') + 1).trim();
-        }
-        continue;
-      }
-
-      // Section header: [Section]: ... or Section: ...
-      if (line.match(/^\[?section\]?\s*:/i)) {
-        currentSection = line.substring(line.indexOf(':') + 1).trim();
-        continue;
-      }
-
-      // Delimiter between questions
-      if (line === '---') {
-        if (currentQ && currentQ.question && currentQ.options.length > 0) {
-          parsed.push(currentQ);
-          currentQ = null;
-        }
-        continue;
-      }
-
-      // Answer line: ANSWER: A, Answer: A, Correct: A, ANS: A
-      if (currentQ && line.match(/^(correct|answer|ans)(\s+answer)?\s*:/i)) {
-        const ansVal = line.substring(line.indexOf(':') + 1).trim().toUpperCase();
-        if (ansVal.startsWith('A') || ansVal === '1') currentQ.answer = 0;
-        else if (ansVal.startsWith('B') || ansVal === '2') currentQ.answer = 1;
-        else if (ansVal.startsWith('C') || ansVal === '3') currentQ.answer = 2;
-        else if (ansVal.startsWith('D') || ansVal === '4') currentQ.answer = 3;
-        
-        parsed.push(currentQ);
-        currentQ = null;
-        continue;
-      }
-
-      // Explanation line
-      if (currentQ && line.match(/^explain(ation)?\s*:/i)) {
-        currentQ.explanation = line.substring(line.indexOf(':') + 1).trim();
-        continue;
-      }
-
-      // Option line: A. Option, A) Option, (A) Option, A - Option
-      const optMatch = line.match(/^(\(?([A-D1-4])\)?[\)\.-])\s*(.+)/i);
-      if (currentQ && optMatch) {
-        const optionText = optMatch[3].trim();
-        currentQ.options.push(optionText);
-        continue;
-      }
-
-      // If current question already has 4 options, push it and start fresh
-      if (currentQ && currentQ.options.length >= 4) {
-        parsed.push(currentQ);
-        currentQ = null;
-      }
-
-      // Question line or continuation
-      if (!currentQ) {
-        const cleanedQ = line.replace(/^(Q\d*[:.]|\d+[\).])\s*/i, '').trim();
-        currentQ = {
-          subject: currentSubject,
-          sectionName: currentSection,
-          question: cleanedQ,
-          options: [],
-          answer: 0,
-          explanation: '',
-          code: ''
-        };
-      } else if (currentQ.options.length === 0) {
-        if (line.startsWith('```') || currentQ.code || line.includes(';') || line.includes('{')) {
-          currentQ.code = (currentQ.code ? currentQ.code + '\n' : '') + line.replace(/```[a-z]*/g, '');
-        } else {
-          currentQ.question += ' ' + line;
-        }
-      }
-    }
-
-    if (currentQ && currentQ.question && currentQ.options.length > 0) {
-      parsed.push(currentQ);
-    }
-
-    this.parsedQuestions = parsed;
+    this.parsedQuestions = questions;
     this.renderParsedPreview();
   }
 
@@ -448,12 +348,10 @@ class AdminPortal {
       }
 
       let msg = '';
-      if (supabaseSuccess && localSuccess) {
-        msg = `✅ Successfully uploaded ${totalCount} questions live to Supabase Cloud & Local Storage!`;
-      } else if (localSuccess) {
-        msg = `✅ Uploaded ${totalCount} questions to Local Storage.\n\n⚠️ Supabase Notice: ${supabaseErrorMsg || 'Cloud insert failed or offline'}`;
+      if (localSuccess) {
+        msg = `✅ Saved ${totalCount} questions locally offline!`;
       } else {
-        msg = `ℹ️ Upload finished. Cloud/Local response: ${supabaseErrorMsg || 'Saved'}`;
+        msg = `ℹ️ Save response: ${supabaseErrorMsg || 'Completed'}`;
       }
 
       alert(msg);

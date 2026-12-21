@@ -1,0 +1,5 @@
+# GPA Rescue runs offline using only Python's standard library!
+# Optional packages:
+#   python-docx -> enhanced Word (.docx) extraction (built-in zipfile XML parser is used automatically if omitted)
+#   pyinstaller -> build standalone executables for Windows (.exe) or Linux binary
+python-docx>=1.1.0

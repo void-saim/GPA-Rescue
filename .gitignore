@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# PyInstaller builds
+build/
+dist/
+*.spec
+
+# Local user-uploaded quiz storage
+data/custom_mcqs.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
